@@ -347,7 +347,7 @@
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **vermutet:** **R1** Installationsrechner\n> \n> **Bezug**\n> → **sa3-medium**: dieselbe Brücke aus Max\n\n## sa3-sfx-matrix\n![[review/wwww/specs/wwww-main/review/bilder/schema-sfx.svg]]\n\nWie färbt ein Material dieselbe Handlung? Zeilen sind Handlungen, Spalten Materialien, jede Zelle ein Klang aus Stable Audio 3 Small-SFX.\n\n| | metallic | wooden | glass |\n|---|---|---|---|\n| **falling** | [▶](file:///C:/Users/nolte/Desktop/zaehlen/sa3-sfx-matrix/ausgaben/matrix/20260929093410/r0_c0_00001.flac) | [▶](file:///C:/Users/nolte/Desktop/zaehlen/sa3-sfx-matrix/ausgaben/matrix/20260929093410/r0_c1_00001.flac) | [▶](file:///C:/Users/nolte/Desktop/zaehlen/sa3-sfx-matrix/ausgaben/matrix/20260929093410/r0_c2_00001.flac) |\n| **scraping** | [▶](file:///C:/Users/nolte/Desktop/zaehlen/sa3-sfx-matrix/ausgaben/matrix/20260929093410/r1_c0_00001.flac) | [▶](file:///C:/Users/nolte/Desktop/zaehlen/sa3-sfx-matrix/ausgaben/matrix/20260929093410/r1_c1_00001.flac) | [▶](file:///C:/Users/nolte/Desktop/zaehlen/sa3-sfx-matrix/ausgaben/matrix/20260929093410/r1_c2_00001.flac) |\n\n**Stand:** läuft, in Max gespielt am 29. und 30.09.\n**Live:** `max\\sa3-sfx-matrix.maxpat`. Beim Öffnen sind die sechs Klänge vom 29.09. geladen, ein Klick auf eine Zelle spielt sie. Vorher den Lautsprecher im Patch einschalten. `go` rechnet neu und braucht Comfy.\n\n> [!danger] Frage an dich\n> Gehört der Vergleich in die Installation, etwa als Antwort auf das Material im Raum, Hafer und Holz? Oder ist er ein Werkzeug für die Vorproduktion?",
 			"x": 5285,
-			"y": 2134,
+			"y": 2194,
 			"width": 760,
 			"height": 1572,
 			"color": "5"
@@ -385,7 +385,7 @@
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **vermutet:** **R1** Installationsrechner · **M2** Besucher-Handys\n> \n> **Bezug**\n> → **modelle**: verstärkt ihre Schwächen\n> ← **artefakte-digital**: das Gegenstück zu den Modellen\n> \n> **Motive, klingt an:** Polaritäten, Dopplung, Symmetrie, Zwilling · Feedback, Kopplung\n\n**[[review/wwww/specs/wwww-installation/artefakte.md|artefakte]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-artefakte.svg]]\n\n![[review/wwww/specs/wwww-installation/artefakte.md#^blick]]",
 			"x": 5285,
-			"y": 3952,
+			"y": 4012,
 			"width": 760,
 			"height": 1882
 		},
