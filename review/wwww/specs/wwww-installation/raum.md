@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, raum, aufbau]
 created: 2026-11-02
 topic: 'Wie wwww ohne eigenen Raum auskommt -- der Raum entsteht durch Verhalten, drei Aufstellungen passen sich der zugewiesenen Flaeche an, Klang und Bild bleiben begrenzt'
-verification: 'Entscheidungen vom Nutzer am 2026-11-02, nach der Kritik des Professors vom Review. Masse der Aufstellungen aus aufbau.json. Preise und Akustik sind Schaetzungen von Claude aus dem Gedaechtnis, nichts gemessen, nichts gebaut. Die Bild-Prototypen werden in den kommenden Tagen getestet.'
+verification: 'Entscheidungen vom Nutzer am 2026-11-02, nach der Kritik des Professors vom Review. Masse der Aufstellungen aus aufbau.json. Preise und Akustik sind Schaetzungen von Claude aus dem Gedaechtnis, nichts gemessen, nichts gebaut. Die Bild-Prototypen werden in den kommenden Tagen getestet. Die Kacheln naehen: Vorschlag von Claude am 2026-11-29 aus der Anleitung der Pfaff, nicht ausprobiert.'
 ---
 
 # Raum — der Raum entsteht durch Verhalten
@@ -71,6 +71,26 @@ Zwei Rahmen aus Dachlatten, 200 × 110 cm, und vier Ratschengurte um beide. Das 
 - **Die Füllung entscheidet über das Gewicht.** Ein Bag hat 1,1 m³. Mit Hafer wären das grob 500 kg, geschätzt mit 0,5 kg pro Liter. Stroh, Laub, Holzwolle oder Papierschnipsel wiegen einen Bruchteil.
 - **Hoch oder quer.** Hochkant, 200 cm hoch auf 50 cm Fuß, kann er kippen. Quer, 110 cm hoch, steht er sicher und trägt den Kranz, aber der Klang geht darüber hinweg.
 
+## Die Kacheln nähen
+
+Vorschlag von Claude am 2026-11-29, aus der Anleitung der [[Pfaff FreeStyle 1522]]. Nichts davon ist an Papier und Plastik ausprobiert.
+
+**Gewebt wird von Hand, die Maschine hält die Streifen nur fest.** Erst die Kachel über und unter weben, dann ringsum und durch die Fläche nähen. Jedes Nadelloch perforiert das Papier, und Löcher dicht beieinander werden zur Reißlinie. Deshalb lange Stiche und keine Naht doppelt.
+
+| Was | Wie |
+|---|---|
+| Nadel | 130/705 H-PCL, Stärke 90–110: für Kunststoff und Folie geschnitten. Sie wird schneller stumpf als bei Stoff |
+| Transport | Obertransport ein. Plastik klebt sonst unter dem Fuß, und die Lagen verschieben sich. Klebt es trotzdem: Teflonfuß 93-036 917-91 als Sonderzubehör |
+| Stich | Geradstich E, Länge 4–6 mm, Spannung zuerst 4, an der Probe nachstellen |
+| Fixieren | Klammern statt Stecknadeln, ein Nadelloch bleibt im Plastik |
+| Anfang und Ende | nicht rückwärts nähen, das verdoppelt die Löcher. Die Fäden lang lassen und hinten verknoten |
+| Rand | einmal ringsum mit Geradstich, 5 mm vom Rand. Dann mit Zickzack E, Breite 5, Länge 2,5 überstechen, oder mit Schrägband einfassen. Der Schrägbandeinfasser ist Sonderzubehör. Das Band wird 2,5 cm breit gekauft und legt sich ringsum gefaltet um die Kante |
+| Fläche | Nähte durch die Fläche, etwa alle 10 cm, damit die Streifen in der Mitte nicht wandern. Am Rand der Kachel beginnen, nicht in der Mitte |
+| Fenster 85 × 55 mm | wie Richelieu in der Anleitung (S. 46): die Kontur zweimal mit Geradstich, Länge etwa 2,5, dann 2 mm innen ausschneiden, dann mit dichtem Zickzack, Breite 3–4, über die Schnittkante |
+| Langsam | den Schieber am Pedal auf halbe Geschwindigkeit |
+
+**Ein Rand mit Schrägband macht die Kachel um etwa 1 cm größer.** Bei 56 × 36 cm passt sie dann noch in die Eurokiste von 60 × 40 cm, wenn die Kiste innen mindestens 57 × 37 cm misst.
+
 ## Die Abgrenzung des Klangs
 
 Der Klang ist grundlegend entgrenzend. Die drei Wege lassen sich verbinden. Die Preise sind Richtwerte aus dem Gedächtnis.
@@ -116,5 +136,6 @@ Empfehlung von Claude, vom Nutzer in der Change-Liste am 2026-11-02 bestätigt.
 - Füllung der Big Bags, hoch oder quer.
 - Welcher Weg den Klang begrenzt: Testen mit dem 15-€-Aufbau.
 - Welcher Bild-Prototyp trägt.
+- Welche Stichlänge das Papier hält: eine Probekachel mit 3, 4,5 und 6 mm nebeneinander, zwanzigmal geknickt.
 - Die Kabelwege in den drei Plänen, sie sind noch gerade Linien.
 - Wo die verbundenen LEDs L1 liegen: Die Big Bags stehen nicht mehr nebeneinander. Heute liegen sie auf der Insel in der Ecke zwischen zwei Bags, in Bahn und Ecke bei einem Bag.
