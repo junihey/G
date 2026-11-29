@@ -84,23 +84,32 @@ Festgelegt am 2026-11-29. Die Uhrzeiten unten sind ein Beispiel.
 | Teil | Was es ist | Wo es klingt |
 |---|---|---|
 | **Netz B** | das FDN aus `fdn.md` mit 16 Leitungen. Es läuft immer vorwärts und rechnet nie zurück. | Genelec 1–3 |
-| **Netz A** | eine Kopie von Netz B, die nur beim Kollaps entsteht. Es läuft zurück, gibt die Wiederkehr aus, läuft anders vorwärts und speist sich dann in Netz B ein. | vierter Lautsprecher |
+| **Netz A** | eine Kopie von Netz B, die nur beim Kollaps entsteht. Es läuft zurück, gibt die Wiederkehr aus, läuft anders vorwärts bis zum Kollaps nach seiner eigenen Uhr, hält dort an und wird in Netz B umgefüllt. | vierter Lautsprecher |
 | **Vierter Lautsprecher** | spielt die 16 Leitungen von Netz A zusammengemischt. Sonst schweigt er. | sein Ort ist offen |
 
 **Ein Beispiel:** Eine Besucherin an Punkt 2 hört weit. RT2 antwortet mit 2 s, die Stimmen-Leitung ist 3 s lang, die Nachhallzeit 60 s.
 
-| Uhr | Netz B, Genelec 1–3 | Netz A, vierter Lautsprecher |
-|---|---|---|
-| 0:00–0:02 | Die Antwort läuft in ihre Stimmen-Leitung. | gibt es nicht |
-| 0:06–0:08 | Echo 2 auf Genelec 1, dem Genelec von Punkt 2 | gibt es nicht |
-| 0:09 bis etwa 1:00 | Die Antwort versinkt im Teppich, erst die Höhen, dann die Tiefen. | gibt es nicht |
-| 4:00–4:40 | Kollaps: Fangen, Auflösen, Halten | gibt es nicht |
-| 4:40 | taut auf: `d` sinkt, das Tor öffnet sich | Max kopiert die 16 Leitungen. |
-| 4:40–8:30 | lebt weiter: Die Handys antworten, Antworten versinken. | läuft **exakt** zurück. Die Antworten treten rückwärts aus dem Rauschen. |
-| 8:30–8:40 | lebt weiter | läuft **mit Fehlern** zurück, die letzten 10 s vor dem Ziel |
-| 8:40–8:42 | lebt weiter | **Wiederkehr**, verfälscht nach der Stärke der Fehler |
-| 8:42–12:42 | lebt weiter | läuft so lange vorwärts, wie es zurückgelaufen ist, mit anderem `d` und anderem Echo. Die Antworten, die nach 0:02 kamen, speist es aus der Aufzeichnung des Tors in ihrem Takt neu ein. |
-| 12:42–12:52 | nimmt den ganzen Inhalt von Netz A auf | wird über eine Rampe von 10 s in Netz B umgefüllt und ist danach leer |
+**Netz A hat zwei Uhren.** Die echte Uhr im Raum läuft immer vorwärts. Die Uhr in Netz A sagt, bei welchem Zeitpunkt sein Teppich gerade steht: Beim Rücklauf läuft sie rückwärts.
+
+| Echte Uhr | Uhr in Netz A | Netz B, Genelec 1–3 | Netz A, vierter Lautsprecher |
+|---|---|---|---|
+| 0:00–0:02 | — | Die Antwort läuft in ihre Stimmen-Leitung. | gibt es nicht |
+| 0:06–0:08 | — | Echo 2 auf Genelec 1, dem Genelec von Punkt 2 | gibt es nicht |
+| 0:09 bis etwa 1:00 | — | Die Antwort versinkt im Teppich, erst die Höhen, dann die Tiefen. | gibt es nicht |
+| 4:00–4:40 | — | Kollaps: Fangen, Auflösen, Halten | gibt es nicht |
+| 4:40 | 4:40 | taut auf: `d` sinkt, das Tor öffnet sich | Max kopiert die 16 Leitungen. |
+| 4:40 → 8:30 | 4:40 → 0:12 | lebt weiter: Die Handys antworten, Antworten versinken. | läuft **exakt** zurück. Die Antworten treten rückwärts aus dem Rauschen. |
+| 8:30 → 8:40 | 0:12 → 0:02 | lebt weiter | läuft **mit Fehlern** zurück, die letzten 10 s vor dem Ziel. Der Rücklauf verschwimmt. |
+| 8:40 | 0:02 | lebt weiter | kehrt um |
+| 8:40 → 8:42 | 0:02 → 0:04 | lebt weiter | **Wiederkehr**, verfälscht nach der Stärke der Fehler |
+| 8:42 → 12:42 | 0:04 → 4:40 | lebt weiter | läuft vorwärts, mit anderem `d` und anderem Echo. Die Antworten, die damals zwischen 0:02 und 4:40 kamen, speist es aus der Aufzeichnung des Tors neu ein, jede zu ihrer alten Uhrzeit. Man hört dieselben 4½ Minuten noch einmal, aber anders. |
+| 12:42 | 4:40 | — | Netz A ist wieder beim Kollaps angekommen, nach seiner eigenen Uhr, aber bei einem anderen 4:40. Es hält an. |
+| 12:42 → 12:52 | steht bei 4:40 | Der stehende Klang von Netz A fließt herein und wird lauter. | hält, wird leiser und ist am Ende aus |
+| ab 12:52 | — | Der andere Teppich von 4:40 liegt über dem von jetzt und versinkt mit der Nachhallzeit von Netz B. | schweigt bis zum nächsten Kollaps |
+
+**Neue Fehler entstehen nur beim Zurücklaufen.** Ein Fehler heißt, dass der Schritt zurück nicht zum Schritt vorwärts passt. Ab 8:42 rechnet Netz A nur vorwärts. Es startet aber vom falschen 0:02, und dieser Fehler klingt im Vorwärtslauf mit der Nachhallzeit ab wie alles im Netz. Anderes `d` und anderes Echo sind keine Fehler, sondern andere Einstellungen.
+
+**Warum das andere 4:40 anders ist:** Netz A startete von einem leicht falschen 0:02, die Antworten zerflossen mit anderem `d` und erklangen mit anderen Echos. Sein Teppich zeigt, wie der Raum um 4:40 hätte klingen können.
 
 **Warum Netz B weiterlebt:** Stünde es während des Rücklaufs still, antwortete die Installation minutenlang nicht auf die Handys.
 
@@ -110,7 +119,14 @@ Festgelegt am 2026-11-29. Die Uhrzeiten unten sind ein Beispiel.
 
 **Was man hört:** Minutenlang läuft der Rücklauf klar. Kurz vor dem Ziel verschwimmt er. Die Antwort kommt verschmiert, gläsern oder körnig zurück, je nach Baustein. Netz A findet das Ziel trotzdem, denn es sucht das Fenster über den Sample-Zähler, nicht über den Klang.
 
-**Das Umfüllen:** Die Rampe überträgt nicht ein Stück Audio, sondern den ganzen Inhalt von Netz A. Bei jedem Sample wandert ein Teil jeder Leitung von A in die gleichnamige Leitung von B. Am Ende der Rampe ist A leer, und alles, was in A noch nachklingt, liegt in B. Dort klingt es mit der Nachhallzeit von B weiter ab wie jede Antwort. Was A vor mehr als einer Nachhallzeit gespielt hat, ist in seinen Leitungen schon um 60 dB leiser. Vor allem das Ende der zweiten Fassung kommt also in B an. Die Länge der Rampe, im Beispiel 10 s, bestimmt nur, wie weich das geschieht. Die Lautheitskompensation am Ausgang fängt den Pegel ab. Das Umfüllen wird aufgezeichnet, damit der nächste Kollaps mit Abzug exakt läuft: bei 10 s, 16 Leitungen und Float64 rund 60 MB, gerechnet. Es geht nicht durch das Tor, denn das sperrte die Stimmen-Leitung des Raums gut 12 s lang für das Raummikrofon.
+**Das Umfüllen:** Es überträgt einen einzigen Moment, das 4:40 von Netz A, nicht die letzten 10 s.
+
+1. Netz A kommt bei seinem 4:40 an und hält an, wie beim Halten im Kollaps. Die Dämpfung ist dafür umgangen (`fdn.md`). Der Klang dieses Moments steht still und klingt weiter.
+2. 10 s lang fließt dieser stehende Klang in die gleichnamigen Leitungen von Netz B. Dort wird er lauter, in Netz A leiser.
+3. Danach ist Netz A aus, und der vierte Lautsprecher schweigt.
+4. In Netz B versinkt der Moment mit der Nachhallzeit von B wie jede Antwort.
+
+Der stehende Klang ist kein kurzes Stück Audio. Er enthält das Nachklingen von allem, was Netz A vorher gespielt hat, das Neuere lauter, das Ältere leiser. Was älter als eine Nachhallzeit ist, ist schon 60 dB leiser. In B kommt also vor allem die letzte Minute der zweiten Fassung an, zusammengezogen in einem Klang. Die 10 s bestimmen nur, wie weich das geschieht. Die Lautheitskompensation am Ausgang fängt den Pegel ab. Das Umfüllen wird aufgezeichnet, damit der nächste Kollaps mit Abzug exakt läuft: bei 10 s, 16 Leitungen und Float64 rund 60 MB, gerechnet. Es geht nicht durch das Tor, denn das sperrte die Stimmen-Leitung des Raums gut 12 s lang für das Raummikrofon.
 
 ---
 
