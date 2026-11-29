@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, wwww-rnbo, kommunikation]
 created: 2026-09-27
 topic: 'Wer mit wem spricht -- Handys, Installationsrechner, Mikrofon, Kamera, Beamer und Genelecs, und die drei Schleifen dazwischen'
-verification: 'Abschnitt "Festgelegt" im Gespraech am 2026-09-27 vom Nutzer beschrieben, "Das Raummikrofon" und "Was wo laeuft" am 2026-10-15 vom Nutzer bestaetigt, der Hinweis auf den Blaettern und die Umstehenden am 2026-11-24; Abschnitt "Vorgeschlagen" nicht bestaetigt; nichts davon gebaut'
+verification: 'Abschnitt "Festgelegt" im Gespraech am 2026-09-27 vom Nutzer beschrieben, "Das Raummikrofon" und "Was wo laeuft" am 2026-10-15 vom Nutzer bestaetigt, der Hinweis auf den Blaettern und die Umstehenden am 2026-11-24, der vierte Lautsprecher am 2026-11-29; Abschnitt "Vorgeschlagen" nicht bestaetigt; nichts davon gebaut'
 nutzt:
   - "[[Apple Mac mini]]"
   - "[[Kurokesu C3]]"
@@ -63,6 +63,7 @@ Festgelegt im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Nichts davon is
 | **Kurokesu C3** | Kamera am Installationsrechner, filmt das Beamerbild |
 | **Beamer** | zeigt das Bild des Installationsrechners |
 | **Drei Genelec** | geben den Klang des Installationsrechners aus |
+| **Vierter Lautsprecher** | spielt Netz A, nur beim Kollaps; sonst schweigt er (`teppich.md`, „Raum und Zeit“). An Out 4 des iD14. Festgelegt am 2026-11-29. |
 
 **Alle Handys senden**, die der Besucher und das feste. Bestätigt am 2026-09-27.
 
@@ -78,6 +79,7 @@ Festgelegt im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Nichts davon is
 | Kurokesu C3 | Installationsrechner | Video | USB |
 | Installationsrechner | Beamer | Bild | Videoausgang |
 | Installationsrechner | drei Genelec | Klang | Audio-Interface |
+| Installationsrechner | vierter Lautsprecher | Klang von Netz A | Audio-Interface, Out 4 |
 
 ### Die drei Schleifen
 
@@ -100,6 +102,8 @@ Festgelegt am 2026-10-15.
 **Die Grundregel:** Das Mikrofon geht nie laufend auf die Genelecs. Sein Klang kommt nur in **Fängen** ins Netz: Das Tor des FDN öffnet sich für einen Atemzug (3,33 s) und schließt sich wieder.
 
 **Der Raum-Anteil** ist der Teil des Mikrofonsignals, den die Genelecs nicht erklären. Max weiß, was auf die Genelecs geht. FluCoMa misst die Lautheit dieses Ausgangs und die des Mikrofons. Einmal im leeren Raum eingemessen, sagt der Ausgang voraus, wie laut das Mikrofon ohne Menschen wäre. Ein Beispiel: Erwartet sind −30 dB, gemessen werden −22 dB. Die 8 dB darüber kommen von Menschen.
+
+**Seit dem 2026-11-29 gehört der vierte Lautsprecher dazu.** Der Ausgang, mit dem der Raum-Anteil rechnet, ist die Summe aus den Genelec und dem vierten Lautsprecher. Sonst hielte das Mikrofon den Rücklauf von Netz A für Menschen und finge ihn.
 
 | Abzweig | Was passiert | Wohin | Wann |
 |---|---|---|---|
