@@ -30,6 +30,7 @@ Stand 2026-11-29. **Nichts davon ist gebaut.**
 >   T3 --> G3[Genelec 3]
 >   T3 -.->|Kollaps: Kopie| A[Netz A<br/>die Zeit]
 >   A --> V[vierter<br/>Lautsprecher]
+>   A -.->|Rampe| T3
 > ```
 
 ^blick
@@ -99,7 +100,7 @@ Festgelegt am 2026-11-29. Die Uhrzeiten unten sind ein Beispiel.
 | 8:30–8:40 | lebt weiter | läuft **mit Fehlern** zurück, die letzten 10 s vor dem Ziel |
 | 8:40–8:42 | lebt weiter | **Wiederkehr**, verfälscht nach der Stärke der Fehler |
 | 8:42–12:42 | lebt weiter | läuft so lange vorwärts, wie es zurückgelaufen ist, mit anderem `d` und anderem Echo. Die Antworten, die nach 0:02 kamen, speist es aus der Aufzeichnung des Tors in ihrem Takt neu ein. |
-| 12:42–12:52 | nimmt die Einspeisung auf | wird über eine Rampe in Netz B eingespeist und verschwindet |
+| 12:42–12:52 | nimmt den ganzen Inhalt von Netz A auf | wird über eine Rampe von 10 s in Netz B umgefüllt und ist danach leer |
 
 **Warum Netz B weiterlebt:** Stünde es während des Rücklaufs still, antwortete die Installation minutenlang nicht auf die Handys.
 
@@ -109,7 +110,7 @@ Festgelegt am 2026-11-29. Die Uhrzeiten unten sind ein Beispiel.
 
 **Was man hört:** Minutenlang läuft der Rücklauf klar. Kurz vor dem Ziel verschwimmt er. Die Antwort kommt verschmiert, gläsern oder körnig zurück, je nach Baustein. Netz A findet das Ziel trotzdem, denn es sucht das Fenster über den Sample-Zähler, nicht über den Klang.
 
-**Die Einspeisung:** Die 16 Leitungen von Netz A laufen über eine Rampe von einigen Sekunden in die 16 gleichnamigen von Netz B. Die Lautheitskompensation am Ausgang fängt den Pegel ab. Die Einspeisung wird aufgezeichnet, damit der nächste Kollaps mit Abzug exakt läuft. Sie geht nicht durch das Tor, denn sie sperrte sonst die Stimmen-Leitung des Raums gut 12 s lang für das Raummikrofon.
+**Das Umfüllen:** Die Rampe überträgt nicht ein Stück Audio, sondern den ganzen Inhalt von Netz A. Bei jedem Sample wandert ein Teil jeder Leitung von A in die gleichnamige Leitung von B. Am Ende der Rampe ist A leer, und alles, was A erinnert und neu gemacht hat, liegt in B. Dort klingt es mit der Nachhallzeit von B ab wie jede Antwort. Die Länge der Rampe, im Beispiel 10 s, bestimmt nur, wie weich das geschieht. Die Lautheitskompensation am Ausgang fängt den Pegel ab. Das Umfüllen wird aufgezeichnet, damit der nächste Kollaps mit Abzug exakt läuft: bei 10 s, 16 Leitungen und Float64 rund 60 MB, gerechnet. Es geht nicht durch das Tor, denn das sperrte die Stimmen-Leitung des Raums gut 12 s lang für das Raummikrofon.
 
 ---
 
@@ -223,7 +224,7 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Das Raummikrofon geht nur in Fängen durchs Tor ins Netz, nie laufend** (`kommunikation.md`). Nach einem Fang fängt das Tor erst wieder, wenn sein letztes Echo verklungen ist.
 - **Netz B rechnet nie zurück.** Ein Kollaps läuft in seiner Kopie, Netz A.
 - **Fehler nur in Netz A**, nur beim Zurücklaufen, nur in den Teppich-Leitungen, nur in den letzten Sekunden vor dem Ziel.
-- **Netz A geht nie laufend in Netz B**, nur einmal pro Kollaps über die Rampe, und die Einspeisung wird aufgezeichnet.
+- **Netz A geht nie laufend in Netz B**, nur einmal pro Kollaps über die Rampe, und das Umfüllen wird aufgezeichnet.
 - **Der Raum-Anteil rechnet auch den vierten Lautsprecher mit** (`kommunikation.md`). Sonst fängt das Tor Netz A.
 - **Out 4 am iD14 ist der vierte Lautsprecher.** Für die Performance schaltet der Patch der Installation Out 4 auf die Summe (`specs\wwww-performance\setup.md`).
 
@@ -242,6 +243,9 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Wo der vierte Lautsprecher steht.** In der Performance steht er außerhalb des Dreiecks der Genelec, hinter dem Saxophon-Mikrofon (`specs\wwww-performance\setup.md`).
 - **Ob der Mac mini zwei Netze zugleich schafft**, neben RT2, AFTER und SA3. Gemessen wird das in Schritt 6 des Bauplans in `fdn.md`.
 - **Wie stark `ε` ist, wie lang das Stück mit Fehlern vor dem Ziel und wie lang die Rampe.** Erst hörbar, wenn Netz A läuft.
+- **Ob eine Antwort beim Versinken von ihrem Genelec in die anderen beiden wandert.** Mit einer festen Vertauschung geht das nicht, denn eine Stimmen-Leitung gehört einem Modell, nicht einem Punkt. Zwei Wege, beide mit einem Konflikt:
+  - Die Stimmen-Leitung bleibt beim Versinken leise offen, und die Auskopplung führt sie vom Genelec ihres Punkts zu den anderen beiden. Die Auskopplung berührt den Zustand nicht, der Rücklauf bleibt also exakt (Teil 4 §12). Das bricht aber die Festlegung, dass nur ein Echo hörbar ist.
+  - Die Winkel zwischen Stimme und Teppich hängen vom Punkt ab, den das Tor aufzeichnet. Das geht nur, solange eine Stimmen-Leitung nicht zwei Antworten von verschiedenen Punkten zugleich trägt.
 - **Was der Teppich tut, wenn lange keine Antwort kommt:** verklingen oder in den Freeze gehen.
 - **Wer den Kollaps auslöst**, offen in `fdn.md`.
 - **Wie lange jedes Modell zum Versinken braucht**, und was das Versinken einer Antwort startet.

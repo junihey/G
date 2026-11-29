@@ -38,7 +38,7 @@ Festgelegt im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Nichts davon is
 >   B -->|Licht| RAUM
 >   RAUM -->|Licht| K[Kurokesu C3]
 >   K -->|Video| R
->   R -->|Klang| G[drei Genelec]
+>   R -->|Klang| G[drei Genelec<br/>und vierter Lautsprecher]
 >   G -->|Schall| RAUM
 >   RAUM -->|Schall| M[Raummikrofon]
 >   M -->|Audio| R

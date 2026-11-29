@@ -52,6 +52,24 @@ Stand 2026-11-29. **Nichts davon ist gebaut.**
 
 ---
 
+## Woraus gebaut wird
+
+| Quelle | Was übernommen wird |
+|---|---|
+| `gen~.gigaverb.maxpat` in `C:\Program Files\Cycling '74\Max 9\examples\gen\` | der Aufbau eines FDN in `gen~`: Leitungen, Hadamard-Matrix, Tiefpass und Gain pro Leitung (Teil 1 §9) |
+| Signalsmith, „Let's Write A Reverb“ (Geraint Luff, 2021) | Diffusor, frühe Reflexionen, Modulation, Shelf |
+| `learning\max-msp\noise-invertierbarkeit.md` | welche Rechnung umkehrbar ist und wie stark eine Umkehrung Fehler verstärkt |
+| `learning\max-msp\fdn-1` bis `fdn-7` | die Erklärungen hinter jeder Entscheidung hier |
+
+Was davon gelesen ist, steht in der Tabelle „Quellen“ am Ende.
+
+**Was die Vorlagen nicht konnten und dieses Netz kann:**
+
+- `gen~.gigaverb` mischt mit einer festen Hadamard-Matrix mal 0,5. Sie hat keinen Regler und keinen Rückwärtslauf (Teil 1 §9). Hier sind alle Winkel `d` · 45°, und das Netz läuft zurück.
+- Signalsmith setzt einen festen Householder in die Schleife. Einen Weg vom Hall zum Rauschen hat sein Hall nicht. Hier führt der Regler `d` diesen Weg.
+
+---
+
 ## Festgelegt
 
 | Was | Wie | Erklärt in |
