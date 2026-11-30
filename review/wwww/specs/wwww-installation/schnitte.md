@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, wwww-threejs, schnitte, versuch]
 created: 2026-10-23
 topic: 'Harte Schnitte in Handy-Audio, Installations-Audio und Bild-Schleife -- woran der Besucher hoert und sieht, welche seiner Aktionen welchen Algorithmus ausloest'
-verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe.'
+verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt.'
 ---
 
 # Schnitte — woran man die Algorithmen hört
@@ -73,17 +73,23 @@ Eine Aktion schneidet in allen drei Kanälen zugleich, mit derselben Stufe.
 
 In der Installation wird eingefügt statt ausgespart. Der Teppich ist rauschartig, darin verschwindet eine 4-ms-Lücke (S. 23).
 
-Im Bild wirkt der Schnitt auf das ganze Bild (Nutzer, 2026-10-23), solange wenig im Raum geschieht. Wie es sich bei mehr Aktionen in Streifen teilt, steht weiter unten. Ein Bild dauert bei 60 fps 16,7 ms. Klick, Pop und Bruch werden deshalb alle zu einem Bild Pause, das Bild unterscheidet nur drei Stufen:
+Im Bild wirkt der Schnitt auf das ganze Bild (Nutzer, 2026-10-23), solange wenig im Raum geschieht. Wie es sich bei mehr Aktionen in Streifen teilt, steht weiter unten. Ein Beamerbild dauert bei 60 Hz 16,7 ms. Kürzer kann das Bild nichts zeigen. Klick, Pop und Bruch werden deshalb alle zu einem Bild Pause, das Bild unterscheidet nur drei Stufen.
 
-| Stufe | Pause der Kamera |
-|---|---|
-| Klick, Pop, Bruch | 1 Bild |
-| Splitter | 5 Bilder |
-| Atemzug | 200 Bilder |
+**Die Pause steht seit 2026-11-30 in Millisekunden, nicht in Bildern.** Die Bildrate ist nicht gemessen. Läuft Jitter neben Magenta RT2 nur mit 40 Bildern pro Sekunde, dauerten „200 Bilder“ 5 s statt 3,33 s. Die Spalte „bei 60 Hz“ ist nur die Umrechnung.
 
-Nach Schwarz braucht die Schleife einen **Keim**, aus dem sie wieder wächst: Licht im Raum, Menschen im Bild, oder ein Rest, den der Rechner beimischt. Ohne Keim sieht die Kamera einen schwarzen Beamer und bleibt schwarz.
+| Stufe | Länge im Klang | Pause im Bild | bei 60 Hz |
+|---|---|---|---|
+| Klick, Pop, Bruch | 1, 4, 20 ms | ein Beamerbild, das kürzeste, was das Bild kann | 1 Bild |
+| Splitter | 80 ms | 80 ms | 5 Bilder |
+| Atemzug | 3,33 s | 3,33 s | 200 Bilder |
+
+Nach Schwarz braucht die Schleife einen **Keim**, aus dem sie wieder wächst: Licht im Raum, Menschen im Bild, oder ein Rest, den der Rechner beimischt. Ohne Keim sieht die Kamera einen schwarzen Beamer und bleibt schwarz. wwww hat keinen dunklen Raum (`raum.md`), dort ist das Raumlicht immer ein Keim.
 
 Die Variante **Halten** wäre: Die Kamera friert ihr letztes Bild ein, statt Schwarz zu zeigen. Das Bild steht still und läuft danach weiter, es baut sich aber nicht neu auf. Sie ist nicht gewählt und bleibt als Vergleich im Test.
+
+Die Variante **Zurücksetzen**, vorgeschlagen am 2026-11-30: Der Beamer zeigt Schwarz, der Speicher in Jitter wird geleert, aber die Kamera schaut weiter zu. Endet die Pause, beginnt die Schleife mit dem Bild, das die Kamera genau in diesem Moment sieht. Ein Beispiel: Ein Fang vom Raummikrofon, 3,33 s Schwarz. Eine Besucherin steht vor der Wand. Am Ende der Pause sieht die Kamera die Wand, das Raumlicht und ihren Umriss, und das Feedback wächst aus ihrem Umriss neu. Wie eine Tafel, die gewischt wird, während jemand davorsteht: Das erste neue Bild darauf ist sein Schatten. Beim Vergessen dagegen sieht die Schleife den Raum während der Pause nicht. Sie ist nicht gewählt und bleibt als Vergleich im Test.
+
+**Jeder Schnitt ist eine Messung,** vom Nutzer am 2026-11-30. In jedem schwarzen Bild sieht die Kamera die Wand ohne Projektion: nur Raumlicht und Menschen. Daraus kommen der Wert für das Raumlicht und das Bild, gegen das der Bild-Anteil rechnet. Die Schleife eicht sich so bei jeder Aktion neu. Einzelheiten in `bild-schleife.md`, „Jeder Schnitt ist eine Messung“.
 
 **Die Menge der Aktionen im Raum teilt das Bild in senkrechte Streifen** (Nutzer, 2026-10-23). Gezählt werden die Aktionen der letzten 10 s aus allen drei Quellen: Handys, Kamera, Raummikrofon. Gezählt wird nicht, wie viele Handys verbunden sind. Eine Aktion in 10 s: ihr Schnitt pausiert das ganze Bild. Vier Aktionen: das Bild hat vier Streifen, und jeder Schnitt pausiert nur einen. Je mehr im Raum geschieht, desto feiner wird das Bild geteilt.
 
@@ -92,7 +98,7 @@ Was als eine Aktion zählt:
 | Quelle | eine Aktion ist |
 |---|---|
 | Handy | ein Schnitt der Leiter: Tap, Wischen, Feldgrenze, Schütteln, Boost |
-| Kamera | die Bewegung im Bild steigt über eine Schwelle, mit Hysterese wie bei der Feldgrenze |
+| Kamera | der **Bild-Anteil** steigt über eine Schwelle, mit Hysterese wie bei der Feldgrenze. Der Bild-Anteil ist das Kamerabild minus das Bild, das Max an den Beamer geschickt hat: Was übrig bleibt, tut der Raum dazu. Zwei Kamerabilder nacheinander abzuziehen, reicht nicht, denn das Feedback bewegt sich von selbst (`bild-schleife.md`, „Der Bild-Anteil“). Geändert am 2026-11-30, davor: „die Bewegung im Bild“. |
 | Raummikrofon | der Raum-Anteil steigt über die Schwelle aus `kommunikation.md`, auch wenn das Tor nach einem Fang noch gesperrt ist |
 
 Wegmarken und Ratsche zählen nicht. Sie schneiden nur auf dem Handy und kämen auf Dutzende pro Sekunde.
@@ -143,7 +149,7 @@ Ob die Übertragung von Pulsaren auf Lücken in einem laufenden Klang trägt, is
 - **Welcher Streifen pausiert.** Reihum von links nach rechts, oder nach der Stelle, an der die Kamera die Bewegung sieht. Die zweite Lösung gibt es nur für die Kamera, Handy und Mikrofon haben keine Stelle im Bild. Offen.
 - **Welche Stufe die Kamera schneidet.** In der Leiter fehlt sie noch. Vorschlag: Splitter, 80 ms, weil der ganze Körper handelt.
 - **Wofür die Helligkeit dient.** Unter 2 ms ist sie als Merkmal frei. Vorschlag: eine Unterstufe innerhalb des Klicks, etwa Tap auf ein Werk gegen Tap auf ein Lesezeichen.
-- **Gleichzeitigkeit.** Beamer und Kamera verzögern das Bild. Wie weit ein Schnitt im Bild hinter dem im Klang liegen darf, damit beide als ein Ereignis gelten, ist nicht gemessen.
+- **Gleichzeitigkeit.** Beamer und Kamera verzögern das Bild. Wie weit ein Schnitt im Bild hinter dem im Klang liegen darf, damit beide als ein Ereignis gelten, ist nicht gemessen. Ein Beispiel: Braucht ein Umlauf 5 Beamerbilder, kommt das Schwarz 83 ms nach dem Schnitt im Klang. Die Umlaufzeit misst der Blink-Test in `bild-schleife.md`, „Zeit im Kreis“.
 
 ## Nicht verfolgt
 

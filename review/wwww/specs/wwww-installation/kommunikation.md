@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, wwww-rnbo, kommunikation]
 created: 2026-09-27
 topic: 'Wer mit wem spricht -- Handys, Installationsrechner, Mikrofon, Kamera, Beamer und Genelecs, und die drei Schleifen dazwischen'
-verification: 'Abschnitt "Festgelegt" im Gespraech am 2026-09-27 vom Nutzer beschrieben, "Das Raummikrofon" und "Was wo laeuft" am 2026-10-15 vom Nutzer bestaetigt, der Hinweis auf den Blaettern und die Umstehenden am 2026-11-24, der vierte Lautsprecher am 2026-11-29; Abschnitt "Vorgeschlagen" nicht bestaetigt; nichts davon gebaut'
+verification: 'Abschnitt "Festgelegt" im Gespraech am 2026-09-27 vom Nutzer beschrieben, "Das Raummikrofon" und "Was wo laeuft" am 2026-10-15 vom Nutzer bestaetigt, der Hinweis auf den Blaettern und die Umstehenden am 2026-11-24, der vierte Lautsprecher am 2026-11-29, "Alle Steuerstroeme" am 2026-11-30 aus allen Specs zusammengetragen (nur die mit F sind bestaetigt); Abschnitt "Vorgeschlagen" sonst nicht bestaetigt; nichts davon gebaut'
 nutzt:
   - "[[Apple Mac mini]]"
   - "[[Kurokesu C3]]"
@@ -46,7 +46,7 @@ Festgelegt im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Nichts davon is
 
 ^blick
 
-**Verwandt:** `specs\wwww-threejs\steuerung.md` (welche Gesten es gibt), `zaehlen\wwww\ARCHITEKTUR.md` (Rechner, Pfade, Ports), `specs\wwww-installation\modelle.md` (welche Modelle wwww auf welchem Rechner nimmt), `zaehlen\MODELLE.md` (welches Modell auf welchem Rechner laufen kann), `specs\wwww-installation\schnitte.md` (wie Handy, Kamera und Raummikrofon in Klang und Bild schneiden; ein Versuch).
+**Verwandt:** `specs\wwww-threejs\steuerung.md` (welche Gesten es gibt), `zaehlen\wwww\ARCHITEKTUR.md` (Rechner, Pfade, Ports), `specs\wwww-installation\modelle.md` (welche Modelle wwww auf welchem Rechner nimmt), `zaehlen\MODELLE.md` (welches Modell auf welchem Rechner laufen kann), `specs\wwww-installation\schnitte.md` (wie Handy, Kamera und Raummikrofon in Klang und Bild schneiden; ein Versuch), `specs\wwww-installation\bild-schleife.md` (die Bild-Schleife: Schichten, Feedback, Kamera, Menschen erkennen).
 
 ---
 
@@ -148,7 +148,8 @@ Festgelegt am 2026-10-15, RAM, GPU und CPU ergänzt am 2026-10-16. Bei jedem Wer
 | FDN in `gen~` mit Tor | Max | der Teppich, die Fänge | wenige MB, die Delay-Puffer | – | Audio-Thread, ungemessen |
 | FluCoMa | Max | Messen, Raum-Anteil, Strukturwahl für AFTER | gering | – | gering |
 | `node.script` | Max | WebSocket, packt OSC aus | gering | – | gering |
-| Jitter | Max | Beamer, Kamera, Bild-Schleife, Historie am Rand | in Max enthalten | laufend | gering |
+| Jitter | Max | Beamer, Kamera, Bild-Schleife, Historie am Rand (`bild-schleife.md`) | in Max enthalten | laufend | gering |
+| `jit.vis.body`, `jit.vis.bgsubtract` | Max, Paket Vision | erkennen Menschen vor der Kamera, Masken für die Schatten; etwa 5 Durchgänge pro Sekunde, seit 2026-11-30 | ungemessen | `@engine apple`, Last ungemessen | ungemessen |
 | Magenta RT2 Small (`mrt2~`) | Max | spielt die ☉ als Stil-Vorgaben, gewichtet nach der Zahl der Handys pro Punkt | ~1 GB, gemessen | laufend über MLX; laut README hält `mrt2~` die GPU absichtlich wach, damit sie nicht heruntertaktet | Max 25–28 %, gemessen |
 | RAVE v2, AFTER (`nn~`) | Max | verwandeln die Fänge | je 0,1–0,5 GB, geschätzt | – | RAVE nur bei Fängen, AFTER pro Phrase, ungemessen |
 | SA3 Small Music (MLX) | neben Max | antwortet auf jeden ☉ | 1,5–2,1 GB, gemessen | ein Stoß pro ☉: 30 s Audio in 1,06 s, gemessen | gering |
@@ -232,6 +233,100 @@ Der Installationsrechner hat drei Eingänge und drei Ausgänge. Jede Schleife ve
 
 Die Diagonale sind die drei Schleifen selbst. Außer den beiden festgelegten Einträgen sind alle Einträge Beispiele.
 
+### Alle Steuerströme
+
+Zusammengetragen am 2026-11-30 aus allen Specs von wwww. Ein Steuerstrom ist ein Wert, der an einer Stelle entsteht und an einer anderen etwas verändert. Ein Beispiel: Der Pinch auf dem Handy erzeugt die Hörweite, und die Hörweite wählt im Teppich, als wievieltes Echo eine Antwort hörbar wird.
+
+Die vier Orte, an denen gerechnet wird:
+
+| Ort | Was dort läuft |
+|---|---|
+| **Handy** | three.js mit Welt und Gesten, RNBO und RAVE v1 für den eigenen Klang |
+| **Max, Klang** | FDN und Teppich, Magenta RT2, AFTER, SA3, FluCoMa, das Tor für das Raummikrofon |
+| **Max, Jitter** | die Bild-Schleife mit Beamer und Kamera (`bild-schleife.md`) |
+| **Browser auf dem Mac mini** | der three.js-Zwilling auf V4 |
+
+**F** heißt festgelegt, **V** Vorschlag oder Beispiel, **neu** am 2026-11-30 vorgeschlagen. Alle drei Arten stehen hier, damit nichts verloren geht. Bestätigt ist nur F.
+
+**Auf dem Handy**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| Standpunkt in three.js | RNBO | welche Felder klingen | F | `steuerung.md` |
+| Blickrichtung, Hörweite, Lauschen | RNBO | Gewicht unter diesen Feldern | F | `steuerung.md` |
+| zwei Finger | RNBO | Parameter 1 bis 3, als Versatz oder fest | F | `steuerung.md` |
+| Schütteln | RNBO | Streuung | F | `steuerung.md` |
+| Position | RNBO | Parameter über eine FluCoMa-Regression als JSON | V | „Wo gerechnet wird“ |
+| z1–z4 oder eine Quelle aus RNBO | RAVE v1 | Klangfarbe | F | `modelle.md` |
+| jede Aktion | Klang des Handys | eine Lücke, so lang wie ihre Stufe | V, Versuch | `schnitte.md` |
+| Fliegen, Gyro | Klang des Handys | Wegmarken und Ratsche, nur auf dem Handy | V, Versuch | `schnitte.md` |
+
+**Vom Handy zu Max**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| alle Handys | Max | Position, Blick, Gesten, z1–z4, Klangmerkmale, per OSC | F | „Die Flüsse“ |
+| Zahl der Handys pro Punkt | Magenta RT2 | Gewichte der Stil-Vorgaben | F | „Die drei Schleifen“ |
+| ☉ | SA3 Small | ein Sample als Antwort | F | `modelle.md` |
+| ☉ | Magenta RT2 | die Stil-Vorgaben selbst | F | `modelle.md` |
+| Hörweite | Teppich | das Echo `k`, in dem eine Antwort hörbar wird | F | `teppich.md` |
+| Geste | Klang | öffnet ihn | F | „Das Raummikrofon“, `raum.md` |
+| Zahl der Handys pro Punkt | Teppich | Verteilung auf die Leitungen | V | `fdn.md` |
+| Handy-Daten | AFTER | Wahl der Struktur über `fluid.kdtree~` | V | „Verbindungen zwischen den Schleifen“ |
+| jede Aktion | FDN | ein Impuls in der Länge ihrer Stufe | V, Versuch | `schnitte.md` |
+
+**Vom Handy zu Jitter**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| ☉ und ☽ | Beamerbild, Rand | Historie, außerhalb des Kamerabilds | F | `kette-entwurf.md` |
+| gekaufte Erinnerung ✶ | Beamerbild | läuft im gewählten Atemzug wieder | F | `kette-entwurf.md` |
+| jede Aktion | Beamer | Schwarz in der Länge ihrer Stufe, bei vielen Aktionen nur ein Streifen | V, Versuch | `schnitte.md` |
+| Positionen der Handys | Beamerbild | Punkte im Bild | V | „Verbindungen zwischen den Schleifen“ |
+
+**Vom Handy zum Zwilling**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| Standpunkt und Blick von M1 | Zwilling auf V4 | dieselbe Welt, einen Atemzug hinterher | F | `steuerung.md` |
+| ☽ | Zwilling auf V4 | das Ziel der Abweichung | F | `steuerung.md` |
+| jeder Atemzug | Zwilling auf V4 | ein Schritt auf das Ziel zu | F | `steuerung.md` |
+
+**Vom Raummikrofon**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| Raum-Anteil über der Schwelle | Teppich | ein Fang durchs Tor, roh oder durch RAVE v2 oder AFTER | F | „Das Raummikrofon“ |
+| Lautheit, spektrale Form | FDN, RT2, Jitter, Handys (`/raum/merkmale`), ☽ | laufendes Messen | F; was Jitter damit tut, ist offen | „Das Raummikrofon“ |
+| Transkription | ☽ | zwei bis vier Sätze alle 240 s | F | `modelle.md` |
+| Raumlautstärke | Klang | nur der Pegel, mit Obergrenze; startet nichts | F | `raum.md` |
+| Lautheit | Nachhallzeit im FDN | lauter Raum, kürzere Fahne | V | `fdn.md` |
+| Lautheit | z4 auf allen Handys | | V | „Verbindungen zwischen den Schleifen“ |
+| Lautheit | Jitter | Stärke des Feedbacks | V | „Verbindungen zwischen den Schleifen“ |
+
+**Von der Kamera**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| jemand ist da | Klang | öffnet ihn | F | `raum.md` |
+| jemand ist da | Klang | erkannt mit `jit.vis.body`, Gegenprobe mit dem Bild-Anteil | neu | `bild-schleife.md` |
+| Bild-Anteil über der Schwelle | Schnitte | eine Kamera-Aktion | neu | `schnitte.md` |
+| Masken aus `jit.vis.bgsubtract` | Jitter, Shade | die Menschen als Schatten im Bild | F | `bild-schleife.md` |
+| schwarzes Bild eines Schnitts | Jitter | Raumlicht und das Bild des leeren Raums, die Schleife eicht sich neu | F | `bild-schleife.md` |
+| Bewegung im Bild | FDN `d` | viel Bewegung, mehr Auflösung | V | `fdn.md` |
+| Bewegung im Bild | alle Handys | Streuung, wie beim Schütteln | V | „Verbindungen zwischen den Schleifen“ |
+| Menschen im Bild | AFTER | `guidance_structure` | V | „Verbindungen zwischen den Schleifen“ |
+
+**Von Max zurück**
+
+| Von | Nach | Was | Stand | Wo |
+|---|---|---|---|---|
+| Ausgang von RT2, gemessen mit FluCoMa | alle Handys | verschiebt z4 oder das Licht in three.js | F als Beispiel | „Die drei Schleifen“ |
+| Kollaps: Fangen, Auflösen, Halten, Zurückholen | Jitter | Schnitt, Zerfließen, stehendes Bild, Bilder rückwärts | neu | `bild-schleife.md`, „Der Kollaps im Bild“ |
+| Kategorie einer Kante im Granit-Atlas | Schnitt-Leiter | die Art der Verwandlung wird hörbar | V | `granit-projektion.md` |
+
+**Die Lücke darin:** Vom Klang zum Bild läuft fast nichts. Nur die Lautheit des Raums wirkt als Vorschlag auf das Feedback. Der Kollaps ist das stärkste Ereignis im Klang und hat im Bild bisher kein Gegenstück. Der Eintrag „neu“ oben ist der Vorschlag dafür.
+
 ---
 
 ## Was für den Bau gilt
@@ -239,7 +334,8 @@ Die Diagonale sind die drei Schleifen selbst. Außer den beiden festgelegten Ein
 - **Das Mikrofon hört die Genelecs.** Geht sein Signal laufend auf die Genelecs, pfeift es oder schaukelt sich auf. Es geht nur in Fängen durchs Tor ins Netz, nie laufend auf die Genelecs.
 - **Nach einem Fang fängt das Tor erst wieder, wenn das letzte Echo des Fangs verklungen ist.** Bei einer Stimmen-Leitung von 4 s und Echo 3 sind das gut 12 s. Sonst fängt das Mikrofon sein eigenes Echo.
 - **Ein Fang wird nie als Datei gespeichert**, wie der Wortlaut der Transkription.
-- **Die Kamera sieht den Beamer.** Die Bild-Schleife ist gewollt. Ohne Dämpfung im Rechner läuft sie in Weiß oder Schwarz.
+- **Die Kamera sieht den Beamer.** Die Bild-Schleife ist gewollt. Ohne Dämpfung im Rechner läuft sie in Weiß oder Schwarz. Wie gedämpft wird, steht in `bild-schleife.md`.
+- **Die Kamera sieht auch ihr eigenes Feedback.** Jede Veränderung im Bild als Aktion zu zählen, hieße: Die Installation startet sich selbst. Gezählt werden deshalb Menschen über `jit.vis.body` und der Bild-Anteil (`bild-schleife.md`, „Menschen erkennen“).
 
 ## Bewusst nicht drin
 
@@ -257,4 +353,6 @@ Die Diagonale sind die drei Schleifen selbst. Außer den beiden festgelegten Ein
 - **Ob der Klang der Handy-Seite in Max ankommt.** Gemeint ist, was RNBO und RAVE auf dem Handy erzeugen, kein Mikrofon. Das Max-Objekt `jweb~` gibt den Klang einer Webseite als Signal aus, zwei Kanäle pro Objekt. Zwei Wege: Der Installationsrechner lädt die Seite selbst in `jweb~` und spielt sie mit den OSC-Daten des Handys nach, ohne Audio im WLAN. Oder das Handy schickt seinen Klang, dann gilt die Zeile „Audio vom Handy zum Rechner“ unter „Bewusst nicht drin“. Nicht geplant, eingetragen am 2026-10-15.
 - **Die Werte für den Raum-Anteil:** Schwelle und Einmessung, erst vor Ort messbar. Ob Stimmen über den Teppich hinausragen, hängt vor allem davon ab, wie laut die Genelecs spielen.
 - **Kugel oder Grenzfläche**, und welches Gerät.
+- **Welche Steuerströme mit V und neu gebaut werden.** Die Liste steht unter „Alle Steuerströme“.
+- **Ob der Kollaps ein Gegenstück im Bild bekommt.** Vorgeschlagen am 2026-11-30 in `bild-schleife.md`.
 - **Ob das Tor auch fängt, wenn der Raum-Anteil plötzlich fällt**, also wenn alle verstummen. Dann verschluckt der Teppich auch den leeren Raum. Vorgeschlagen am 2026-10-15, nicht bestätigt.

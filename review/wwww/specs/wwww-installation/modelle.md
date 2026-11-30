@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, wwww-rnbo, modelle]
 created: 2026-09-27
 topic: 'Welche Modelle wwww nimmt, auf welchem der drei Rechner, und welches Motiv jedes traegt'
-verification: 'Abschnitt "Festgelegt" vom Nutzer im Gespraech am 2026-09-27; Abschnitt "Vorgeschlagen" aus derselben Sitzung, nicht bestaetigt; jede Zeile von zaehlen\MODELLE.md gegen specs\wwww-main\raw\20260808 context infos.md gehalten; "Festgelegt" am 2026-10-15 vom Nutzer ergaenzt; Speicher von RT2 Small und SA3 Small am 2026-10-13 auf dem Mac mini gemessen (specs\wwww-main\kette-entwurf.md), Groessen der Sprachmodelle am 2026-10-15 ueber die Hugging-Face-API, mrt2~ ohne Signal-Eingang laut examples/max/mrt_tilde.mm'
+verification: 'Abschnitt "Festgelegt" vom Nutzer im Gespraech am 2026-09-27; Abschnitt "Vorgeschlagen" aus derselben Sitzung, nicht bestaetigt; jede Zeile von zaehlen\MODELLE.md gegen specs\wwww-main\raw\20260808 context infos.md gehalten; "Festgelegt" am 2026-10-15 vom Nutzer ergaenzt; Speicher von RT2 Small und SA3 Small am 2026-10-13 auf dem Mac mini gemessen (specs\wwww-main\kette-entwurf.md), Groessen der Sprachmodelle am 2026-10-15 ueber die Hugging-Face-API, mrt2~ ohne Signal-Eingang laut examples/max/mrt_tilde.mm; SAM 3 nur offline am 2026-11-30 vom Nutzer'
 ---
 
 # Modelle — was wwww auf welchem Rechner rechnet
@@ -47,8 +47,9 @@ Ausgearbeitet im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Außer dem P
 | Installationsrechner | **RAVE v2**, **AFTER** (`nn~`) | in Max; verwandeln die Fänge vom Raummikrofon (`kommunikation.md`, „Das Raummikrofon“) |
 | Installationsrechner | Transkription und Sprachmodell für den ☽ | lokal, ohne Internet; welche Modelle, entscheidet der Test unter „Was offen ist“ |
 | Vorproduktion | **SA3 Medium**, **ACE-Step** | nicht live; ACE-Step passt mit mindestens 6 GB nicht neben den Rest in 16 GB |
+| Vorproduktion | **SAM 3** | nur offline: rechnet einmal am PC die Masken der Fotos für die Projektion (`bild-schleife.md`, „Die Schichten des Bilds“). Nie live: am Kamerabild bräuchte es gut 5 GB Grafikspeicher, und der Mac mini steht schon bei 13,5 bis 14,5 von 16 GB. Ein Zusatz, nicht Teil der ersten Fassung. |
 
-Die Zeile Handy gilt seit 2026-09-27, alle anderen seit 2026-10-15.
+Die Zeile Handy gilt seit 2026-09-27, SAM 3 seit 2026-11-30, alle anderen seit 2026-10-15.
 
 ---
 
@@ -113,7 +114,7 @@ Die Zeile Handy gilt seit 2026-09-27, alle anderen seit 2026-10-15.
 | kein Motiv fragt danach | RVC, Applio, DDSP-SVC (tauschen die Stimme und lassen die Wörter stehen, das Motiv Vokale will das Gegenteil); ACE-Step Lego (keine Begleitspur gesucht); ACE-Step Complete (als Gegenstück zu Extract denkbar, eine Stimme bekommt eine ganze Begleitung, Auflösen gegen Materialisieren, aber schwach) |
 | nicht verfügbar | archiviert: Seed-VC, so-vits-svc, DDSP-VST. Nur Paper oder ohne Gewichte: LiveBand, StreamMusicGen, Diff-A-Riff, StemGen, MusicGen-Stem, SingSong |
 | Werkzeug ohne Klangrolle | Essentia, CLAP, AudioSep, allin1; die Codecs EnCodec, Music2Latent, DAC |
-| zu groß für die 16 GB des Mac mini neben dem Rest | ACE-Step live; es bleibt in der Vorproduktion |
+| zu groß für die 16 GB des Mac mini neben dem Rest | ACE-Step live; es bleibt in der Vorproduktion. SAM 3 live am Kamerabild; es rechnet nur die Masken der Fotos vorab. Ob jemand vor der Kamera steht, erkennt `jit.vis.body` (`bild-schleife.md`, „Menschen erkennen“). |
 
 ---
 

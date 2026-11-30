@@ -1,0 +1,327 @@
+---
+tags: [spec, wwww-installation, jitter, bild-schleife, kamera, beamer]
+created: 2026-11-30
+topic: 'Die Bild-Schleife von wwww -- Beamer, Wand, Kurokesu C3 und Jitter auf dem Mac mini: was das Bild zeigt, wie das Feedback rechnet, wie die Kamera Menschen erkennt und was vor dem Bau getestet wird'
+verification: 'Im Gespraech am 2026-11-30 entwickelt. "Vom Nutzer" sind Entscheidungen aus diesem Gespraech und aus raw\20260810 info.md. Kette, Startwerte und Kamera-Regeln aus der Recherche zum Video-Feedback in zaehlen\quellen\input\, nicht nachgeprueft. Daten von C3 und ViewSonic aus den Handbuechern in katalog\dateien\geraete\. Objekte jit.vis.* aus den Referenzseiten des Pakets Vision in Documents\Max 9\Packages\Vision\docs\. Bild-Anteil, Schnitte als Messung, Speicherrechnung und Kollaps im Bild von Claude vorgeschlagen. Nichts gebaut, nichts gemessen, nichts gesehen.'
+---
+
+# Bild-Schleife — Beamer, Wand, Kamera und Jitter
+
+Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entscheiden die Tests und die Technik, die du bekommst.
+
+> [!abstract] Die Kamera filmt, was der Beamer zeigt, und Jitter gibt es verwandelt zurück
+> Jeder Umlauf mischt das Kamerabild in das nächste Beamerbild. Knapp über der Verstärkung 1 entstehen Muster, darunter erlischt das Bild. Max weiß, was es projiziert. Was die Kamera darüber hinaus sieht, ist der Raum: Menschen, Schatten, Licht. Jedes schwarze Bild eines Schnitts misst den Raum neu.
+>
+> ```mermaid
+> flowchart TD
+>   S["Schichten:<br/>Fotos, Formen, Shade,<br/>Tiefe, Pixelation"] --> M[Mischung]
+>   SP["Speicher:<br/>das letzte Bild"] --> M
+>   M --> MAP["Mapping<br/>auf die Fläche"]
+>   MAP --> B[Beamer]
+>   B -->|Licht| W((Wand<br/>und Menschen))
+>   W --> K[Kurokesu C3]
+>   K --> E["Entzerrung,<br/>Raumlicht ab"]
+>   E --> M
+>   E --> BA["Bild-Anteil:<br/>Kamera minus<br/>gesendetes Bild"]
+>   BA --> SCH[Schnitte, Klang]
+> ```
+
+^blick
+
+**Was hier steht:** die Varianten des Aufbaus, die Schichten des Bilds, wie das Feedback rechnet, wie Kamera und Beamer eingestellt werden, wie die Kamera Menschen erkennt, und was vor dem Bau getestet wird.
+
+**Was hier nicht steht:** wer mit wem spricht und welche Steuerströme zwischen Handy, Klang und Bild laufen. Das steht in `kommunikation.md`, „Alle Steuerströme“. Wie die Schnitte klingen, steht in `schnitte.md`. Der Granit-Atlas als Wanderung steht in `granit-projektion.md`.
+
+**Verwandt:** `kommunikation.md` (die drei Schleifen, die Steuerströme), `schnitte.md` (Schnitte in Klang und Bild), `granit-projektion.md` (die Fotos des Atlas als Übergänge), `raum.md` (die drei Bild-Prototypen, die Aktivierung), `aufbau.json` (Beamer V1, Kamera V2, Fläche V3, Bildschirm V4), `specs\wwww-threejs\steuerung.md` („Der Zwilling auf V4“), `specs\wwww-main\kette-entwurf.md` (die Historie am Rand).
+
+---
+
+## Woraus gebaut wird
+
+| Quelle | Was übernommen wird |
+|---|---|
+| `raw\20260810 info.md`, deine erste Notiz | Feedback digital und analog mit der C3, Presets nach Themen, eine 3D-Fläche mit `jit.geom`, Mapping mit Voronoi, die Layer Voronoi · Konzept · Feedback, die Konzepte Shade und Pixelation |
+| `zaehlen\quellen\input\compass_artifact_wf-21dbd8b7-…_text_markdown video feedback.md`, die Recherche zum Video-Feedback | das Modell der Schleife, die Kette, die Startwerte, Automatiken aus, Belichtung zum Takt des Beamers, Blink-Test, Homografie, photometrische Kalibrierung, Moiré |
+| `zaehlen\virilio-kamera` | ein laufender Jitter-Patch mit der C3: alles in einem `jit.gl.pix`, das Nachbild als Textur, die ins nächste Bild zurückläuft, `float16` statt 8 Bit, die Sperre gegen die virtuelle Kamera von OBS |
+| `zaehlen\max-bausteine\tiefe` | `tiefe.linien`, `.licht`, `.nebel`, `.unschaerfe` auf Foto und Depth Map |
+| `zaehlen\max-bausteine\vektorfiguren` | Flächen, Linien und Punkte von Hand über ein Foto gelegt, mit Überblendung zwischen zwei Ständen |
+| `Desktop\E in C importieren\OEß Äther O Niere\Neuer Ordner (2)\Neuer Ordner\volume passes and jit.gl.videoplane to jit.geom\jit.geom.crop5.maxhelp` | Fotos als Textur auf einer Fläche aus `jit.geom` |
+| Paket Vision in Max 9 | `jit.vis.body`, `jit.vis.bgsubtract`, `jit.vis.segment` |
+| `zaehlen\sam3-osc` | Masken per Textprompt, nur offline |
+
+**Was die Vorlagen falsch machten und die Bild-Schleife nicht:**
+
+- Die Recherche empfiehlt, möglichst dunkel zu arbeiten. wwww hat keinen dunklen Raum (`raum.md`). Das Raumlicht wird deshalb gemessen und abgezogen, nicht vermieden.
+- Die Recherche zieht für Interaktion zwei aufeinanderfolgende Kamerabilder voneinander ab. In einer Feedback-Schleife bewegt sich das Bild aber von selbst, der Unterschied wäre immer groß. Hier zählt der Bild-Anteil: das Kamerabild minus das Bild, das Max gesendet hat.
+- `virilio-kamera` führt das Nachbild nur digital zurück, die Kamera sieht dort keinen Beamer. Hier laufen beide Schleifen zugleich: die digitale im Speicher und die optische durch den Raum.
+- `schnitte.md` zählte die Pausen in Bildern bei 60 Bildern pro Sekunde. Die Bildrate ist nicht gemessen. Die Pausen stehen deshalb in Millisekunden.
+
+---
+
+## Vom Nutzer
+
+| Was | Seit |
+|---|---|
+| Die Kurokesu C3 filmt das Bild des Beamers, wer dazwischen durchläuft, greift ein. | 2026-09-27 |
+| Die Kamera startet den Klang, wenn jemand da ist. | 2026-11-02 |
+| Die Variante entscheiden die Tests und die Technik, die du bekommst. Filmt die Kamera Beamer und Bildschirm zugleich, braucht der three.js-Zwilling einen zweiten Bildschirm. | 2026-11-30 |
+| Die Schichten aus Fotos, Formen, Shade, Tiefe und Pixelation passen, sie werden weiter getestet. | 2026-11-30 |
+| SAM 3 läuft nur offline, als Vorbereitung am PC, nie live. Es ist ein Zusatz, nicht Teil der ersten Fassung. | 2026-11-30 |
+| Die Menschen werden erkannt, und die Bilder werden trotzdem voneinander abgezogen, weil auch Menschen im Feedback weiterlaufen. Die Masken von `jit.vis.bgsubtract` werden zu Schatten. | 2026-11-30 |
+| Automatiken der Kamera aus, beide Stufen gegen das Tageslicht, Prüfung auf Flackern, sobald der Beamer da ist. | 2026-11-30 |
+| Jedes schwarze Bild eines Schnitts ist eine Messung des Raums. | 2026-11-30 |
+
+---
+
+## Was eine Feedback-Schleife ist
+
+Die Kamera filmt die Wand. Jitter verändert das Kamerabild ein wenig und schickt es an den Beamer. Der Beamer wirft es an die Wand, und die Kamera filmt es wieder. Jeder Umlauf wiederholt dieselbe Veränderung.
+
+**Die Verstärkung entscheidet alles.** Sie ist das Produkt aus Helligkeit des Beamers, Reflexion der Wand, Blende und Belichtung der Kamera und dem Regler in Jitter.
+
+| Verstärkung | Was passiert |
+|---|---|
+| unter 1 | Jedes Bild ist etwas dunkler als das vorige. Das Bild erlischt. |
+| knapp über 1 | Kleine Unterschiede wachsen, bis eine Grenze sie stoppt. Hier entstehen Streifen, Spiralen, Flecken und Tunnel. |
+| weit über 1 | Alles läuft in Weiß und bleibt dort kleben. |
+
+**Es gibt zwei Gedächtnisse.** Das eine ist die Wand: Das letzte Bild steht dort noch, wenn die Kamera filmt. Das andere ist der Speicher in Jitter, ein `jit.gl.slab`, der das letzte Bild beimischt. Ihre Wirkung multipliziert sich.
+
+**Ein Beispiel:** Jitter zoomt jedes Bild um 2 % heran und dreht es um 1°. Eine Hand im Licht wird dann zu einer Spirale, die nach außen wandert. Beim Zoom unter 1 entsteht der Tunnel aus Bildern im Bild.
+
+## Die Varianten des Aufbaus
+
+Entschieden wird nach den Tests (`raum.md`, „Die Abgrenzung des Bilds“).
+
+| Variante | Was die Kamera filmt | Was es braucht |
+|---|---|---|
+| **Beamer allein** | die Projektion auf eine Wand, einen Big Bag oder in eine Ecke | Beamer V1, Fläche V3 |
+| **Bildschirm allein** | den Bildschirm, wie bisher für V4 vorgeschlagen | einen eigenen Bildschirm, denn V4 zeigt den Zwilling |
+| **Beamer und Bildschirm** | der Beamer projiziert auch über den Bildschirm, die Kamera filmt beides | **einen zweiten Bildschirm für den three.js-Zwilling** |
+| **Schaukasten** | die Milchfolie eines Tetraeders, von innen projiziert | Tetraeder, Folie |
+
+**Bei Beamer und Bildschirm** laufen zwei Schleifen in einem Kamerabild. Der Bildschirm leuchtet selbst, die Wand wirft nur zurück. Beide sind verschieden hell, und eine feste Belichtung muss zu beiden passen. Ob das geht, zeigt der Test.
+
+## Die Schichten des Bilds
+
+Was der Beamer zeigt, entsteht aus Schichten. Die Reihenfolge folgt deiner Notiz vom 10.08. und deiner Beschreibung vom 30.11. **Alles wird getestet.**
+
+| Schicht | Was sie tut | Womit |
+|---|---|---|
+| 1 · Material | Fotos aus der Veröffentlichung „Herz Wasserstoff“ liegen als Textur auf einer 3D-Fläche. | `jit.geom`, Vorlage `jit.geom.crop5.maxhelp` |
+| 2 · Formen | In den Fotos werden Flächen angelegt oder Formen gefunden. | `vektorfiguren` von Hand; Masken von SAM 3, offline vorab gerechnet |
+| 3 · Effekt der Formen | Die Formen werden verändert oder wechseln in einen Vordergrund. | Jitter |
+| 4 · **Shade** | Im Vordergrund sind die Formen unsichtbar. Nur eine Lichtquelle wirft ihren Schatten auf das Bild. Die Schatten der Menschen kommen dazu, aus den Masken von `jit.vis.bgsubtract`. | `jit.gl.light` mit Schatten, ungeprüft |
+| 5 · Tiefe | Linien, Licht, Nebel und Unschärfe nach der Depth Map | `max-bausteine\tiefe` |
+| 6 · **Pixelation** | Das Bild zerfällt in Blöcke. | `jit.gl.pix` |
+| 7 · Feedback | Das zurückgeführte Kamerabild mischt sich dazu. | siehe „Wie das Feedback rechnet“ |
+| 8 · Mapping | Das ganze Bild wird auf die unebene Fläche verteilt, etwa in eine Ecke, als Zellen wie bei Voronoi. | ein verformbares Gitter, eine Entzerrung pro Ebene |
+| Rand | die Historie ☉ ☽, außerhalb des Kamerabilds | `kette-entwurf.md` |
+
+**Das Mapping steht in deiner Notiz als Layer 1, hier als letzter Schritt.** Technisch kommt es zuletzt: Erst wenn das Bild fertig ist, wird es auf die Form der Fläche verteilt.
+
+**Die Formen in den Fotos findet nicht `jit.vis.segment`.** Das Objekt ist auf Menschen trainiert: Person, Haut, Haare, Kleidung. In Fotos einer Publikation findet es kaum etwas. Die Formen kommen deshalb aus `vektorfiguren` oder aus SAM 3.
+
+**SAM 3 nur offline.** Die Fotos stehen vorher fest. SAM 3 rechnet ihre Masken einmal auf dem PC, und sie liegen danach als Dateien neben den Fotos. Auf dem Mac mini kostet das nichts. Live bräuchte SAM 3 gut 5 GB Grafikspeicher, und der Mac mini steht schon bei 13,5 bis 14,5 von 16 GB (`kommunikation.md`, „Was wo läuft“).
+
+**Der Granit-Atlas** läuft laut `granit-projektion.md` ebenfalls in der Projektion. Ob er eine Schicht im Material ist oder die ganze Projektion, ist dort offen.
+
+## Wie das Feedback rechnet
+
+Die Kette nach der Recherche:
+
+1. **Kamera** liefert ein Bild, `jit.grab`.
+2. **Entzerrung:** Die Kamera sieht die Fläche schräg. Eine Homografie verzerrt ihr Bild so, dass es Pixel für Pixel auf dem Beamerbild liegt.
+3. **Raumlicht ab:** Der Wert aus dem letzten schwarzen Bild wird abgezogen, siehe „Tageslicht“.
+4. **Farbe, Filter, Geometrie:** Farbton drehen, Unschärfe, Zoom, Drehung, Verschiebung.
+5. **Mischung mit dem Speicher:** ein Teil neues Kamerabild, ein Teil letztes Bild.
+6. **Weicher Begrenzer:** `tanh` statt hartem Abschneiden, sonst bleibt Weiß kleben.
+7. **Schichten dazu, Mapping, Beamer.**
+
+In Jitter: `jit.grab` → `jit.gl.pix` → leeres `jit.gl.slab` als Speicher → Ausgabe. Texturen in `float16`. Mit 8 Bit bleibt laut `virilio-kamera` ein Rest, der nie verschwindet.
+
+**Startwerte aus der Recherche,** einer nach dem anderen über die Grenze schieben:
+
+| Regler | Startwert | Was er tut |
+|---|---|---|
+| Nachleuchten | 0,85–0,95 | wie lange ein altes Bild nachwirkt |
+| Zoom | 1,01–1,03 | über 1 strömt das Bild nach außen, unter 1 entsteht ein Tunnel |
+| Drehung | 0,5–3° pro Bild | Spiralen |
+| Farbton | 1–3° pro Bild | Farben wandern |
+| Unschärfe | 1–3 Pixel | weiche Flecken; zu viel macht alles grau |
+| Verstärkung | knapp um 1 | Grenze zwischen Erlöschen und Muster |
+
+**Alle Regler werden geglättet,** etwa mit `jit.slide`. Ein Sprung im Zoom oder in der Verstärkung wirft die Schleife in einen ganz anderen Zustand.
+
+**Sicherheit:** Höchstens drei Lichtblitze pro Sekunde, nach der Regel 2.3.1 der WCAG. Ein zeitlicher Glättungsfilter sichert das ab.
+
+## Kamera und Beamer einstellen
+
+### Automatiken aus
+
+**Warum:** Die Kamera regelt Belichtung, Verstärkung und Weißabgleich sonst selbst. In der Schleife ist das eine zweite, versteckte Regelung. Wird das Feedback heller, blendet die Kamera ab. Wird es dunkler, hellt sie auf. Die Schleife kippt dann nicht dort, wo du sie eingestellt hast, sondern pulsiert langsam.
+
+**Was aus muss:**
+
+| Gerät | Einstellung | Wert |
+|---|---|---|
+| C3 | Belichtung | manuell, siehe „Belichtung und Takt“ |
+| C3 | Verstärkung (Gain) | 0 |
+| C3 | Weißabgleich | manuell, auf die Farbtemperatur des Beamers |
+| C3 | Schärfung, Backlight-Kompensation, HDR/WDR | aus |
+| C3 | Gamma | neutral |
+| C3 | Anti-Flicker | aus, wenn die Belichtung manuell ist |
+| Beamer | dynamischer Kontrast, Auto-Iris | aus |
+| Beamer | Bildmodus | Standard oder Kino, nicht „Dynamisch“ |
+
+**Wie:** Die C3 speichert ihre letzten Einstellungen in der Kamera selbst. Du stellst sie einmal ein, egal an welchem Rechner. Am PC geht das über OBS: Videoaufnahmegerät, „Video konfigurieren“, dort Belichtung und Weißabgleich von „Auto“ auf „Manuell“. Auf dem Mac ginge es über eine UVC-App wie CameraController. Die ist nicht geprüft.
+
+**Zu prüfen:** ob die Werte nach dem Abstecken bleiben, und ob sie am Mac gelten.
+
+### Belichtung und Takt
+
+**Was der Beamer tut:** Ein DLP-Beamer wie der ViewSonic LS740HD zeigt jedes Bild als schnelle Folge von Rot, Grün und Blau, mehrmals hintereinander. Das Auge mischt die Farben. Bei 60 Hz dauert ein Beamerbild 16,7 ms.
+
+**Was die Kamera tut:** Die C3-462 belichtet Zeile für Zeile, jede etwas später als die vorige, mit **Rolling Shutter**. Jede Zeile sammelt Licht für die eingestellte Belichtungszeit.
+
+**Die Regel:** Die Belichtungszeit umfasst genau ein ganzes Beamerbild oder ein Vielfaches davon. Dann sammelt jede Zeile alle Farben gleich oft, und es gibt keine Streifen.
+
+| Belichtung | bei 60 Hz | Ergebnis |
+|---|---|---|
+| 2 ms | ein Bruchteil eines Beamerbilds | Streifen: jede Zeile erwischt eine andere Farbe |
+| 25 ms | 1,5 Beamerbilder | Streifen: ein halbes Bild zählt doppelt |
+| 16,7 ms oder 33,3 ms | genau 1 oder 2 Beamerbilder | keine Streifen |
+
+- **Wird das Bild zu hell,** schließt du die Blende oder setzt einen Graufilter davor. Die Belichtungszeit bleibt.
+- **Kamera und Beamer laufen mit derselben Bildrate.** Wandern Streifen langsam, laufen die beiden Takte minimal auseinander. Ein zeitlicher Glättungsfilter dämpft das.
+- **Die Einheit der Kamera** ist 100 µs: 16,7 ms ist der Wert 167, 33,3 ms der Wert 333.
+- **Lampen im Ausstellungsraum** flackern am 50-Hz-Netz mit 100 Hz, also alle 10 ms. 16,7 ms passt nicht dazu, die Lampen würden im Bild pulsieren. Läuft der Beamer mit 50 Hz und belichtet die Kamera 20 ms, passt beides. Der LS740HD nimmt 23 bis 120 Hz an.
+- **Ohne Farbrad** gibt es das Problem nicht: ein LCD- oder 3-Chip-Beamer. Oder eine Kamera mit Global Shutter, die C3-234.
+
+### Der Beamer
+
+Im Katalog liegt der ViewSonic LS740HD: Laser, 1-Chip-DMD, also DLP, 1920 × 1080, HDMI 1.4, 23 bis 120 Hz, Projektionsverhältnis 1,13 bis 1,47 (100 Zoll aus 2,50 m). Mit V1 ist er noch nicht verbunden. Die Absprache mit Uwe Gönnert über einen Tageslicht-Beamer steht aus (`aufbau.json`).
+
+### Entzerrung und Farbe einmessen
+
+- **Homografie:** Jitter projiziert ein Schachbrett, die Kamera findet die Ecken, daraus entsteht die Abbildung Kamera → Beamer. Danach heißt Zoom 1 wirklich „unverändert“. Die Recherche nennt OpenCV `findHomography`. Die Rechnung läuft einmal vorab, Jitter wendet sie nur an.
+- **Photometrische Kalibrierung:** Jitter projiziert Grautöne von 0 bis 255, die Kamera misst, wie hell sie jeden sieht. Daraus entsteht eine Tabelle, die beide Kurven ausgleicht. Erst dann ist Verstärkung 1 wirklich 1, und erst dann lässt sich das gesendete Bild mit dem Kamerabild vergleichen.
+- **Moiré:** Pixel des Beamers und Pixel der Kamera überlagern sich zu Wellenmustern. Minimal unscharf stellen oder 0,5–1 Pixel Unschärfe vor der Rechnung.
+
+## Tageslicht ausgleichen
+
+wwww hat keinen dunklen Raum. Das hat zwei Folgen.
+
+- **Es hilft:** Nach einem Schnitt braucht die Schleife einen Keim, aus dem sie wieder wächst (`schnitte.md`). Das Raumlicht ist dieser Keim, immer.
+- **Es schadet:** Raumlicht hebt jedes Schwarz an. Das Feedback läuft eher in Grau. Fensterlicht ändert sich über den Tag, also auch der Punkt, an dem die Schleife kippt.
+
+**Zwei Stufen:**
+
+1. **Einmal von Hand, beim Aufbau:** Blende oder Graufilter so einstellen, dass die Schleife bei Verstärkung 1 in Jitter knapp unter der Selbsterregung bleibt. Dann ist der Regler in Jitter ein feiner Regler um 1 herum.
+2. **Laufend in Jitter:** Jitter zieht das gemessene Raumlicht vom Kamerabild ab und passt die Verstärkung langsam nach, über Minuten, mit festen Grenzen. Das ist dieselbe Arbeit wie die Automatik der Kamera, aber langsam und von dir bestimmt.
+
+### Jeder Schnitt ist eine Messung
+
+Bei jedem Schnitt zeigt der Beamer Schwarz (`schnitte.md`). Die Kamera sieht in diesem Moment die Wand ohne Projektion: nur Raumlicht und Menschen. Daraus kommen zwei Werte:
+
+- **das Raumlicht,** für die zweite Stufe oben;
+- **das Bild des leeren Raums,** gegen das der Bild-Anteil rechnet.
+
+Die Schleife eicht sich so bei jeder Aktion neu, ohne eigenes Einmessen. **Ein Beispiel:** Am Nachmittag scheint Sonne auf die Wand. Beim nächsten Tap ist das Bild für ein Beamerbild schwarz, und die Kamera misst: Die Wand ist heller als am Morgen. Jitter senkt die Verstärkung ein Stück, und das Feedback läuft nicht in Weiß.
+
+**Wenn lange niemand handelt,** gibt es keine Schnitte und keine Messung. Dann setzt Jitter selbst ein schwarzes Bild, etwa einmal pro Minute. Ob das auffällt, zeigt der Test.
+
+## Menschen erkennen
+
+**Das Problem:** Die Kamera soll den Klang starten, wenn jemand da ist. Sie filmt aber das Feedback, und das bewegt sich von selbst. Würde jede Veränderung zählen, startete die Installation sich selbst. Das widerspricht `raum.md`: Nur Interaktion öffnet den Klang.
+
+Der Teppich liegt teilweise zwischen Kamera und Fläche. Wer darauf steht oder durchläuft, ist im Bild.
+
+### `jit.vis.body` — ist jemand da?
+
+`jit.vis.body` aus dem Paket Vision sucht Menschen, keine Bewegung. Es meldet bis zu 6 Personen mit je 19 Gelenkpunkten. Für die Regel genügt: mehr als 0 Personen heißt, jemand ist da.
+
+- `@engine apple` nutzt das Vision-Framework von macOS.
+- Es muss nicht 60-mal pro Sekunde laufen. Für „jemand ist da“ reichen etwa 5 Durchgänge.
+- **Ein Risiko:** Das Feedback wirft das Bild der Menschen wieder an die Wand. Dann sieht die Kamera dort projizierte Menschen. Dagegen hilft der Bild-Anteil.
+
+### Der Bild-Anteil — was der Raum dazutut
+
+**Das Gegenstück zum Raum-Anteil des Mikrofons.** Beim Mikrofon weiß Max, was auf die Genelecs geht, und zählt nur, was darüber hinaus zu hören ist. Beim Bild weiß Max, was es an den Beamer geschickt hat.
+
+**Die Rechnung:** Kamerabild, entzerrt und ohne Raumlicht, minus das gesendete Bild. Was übrig bleibt, ist der Raum: Menschen, ihre Schatten, Licht.
+
+**Ein Beispiel:** Max projiziert eine rote Spirale. Die Kamera sieht die rote Spirale und einen dunklen Umriss darin. Nach dem Abziehen bleibt nur der Umriss. Der Bild-Anteil steigt, wenn jemand durchläuft. Er steigt nicht, wenn die Spirale sich dreht. Auch Menschen, die als Abbild im Feedback weiterlaufen, fallen weg, denn sie sind Teil des gesendeten Bilds.
+
+**Warum nicht zwei Kamerabilder nacheinander:** Das wäre ein Differenzbild. Es misst jede Veränderung, auch die des Feedbacks selbst, und wäre deshalb immer groß.
+
+**Zwei Bedingungen:**
+
+- Kamerabild und gesendetes Bild liegen deckungsgleich: Homografie und photometrische Kalibrierung.
+- Verglichen wird mit dem richtigen gesendeten Bild. Braucht ein Umlauf 5 Bilder, vergleicht Max mit dem Bild von vor 5 Bildern. Deshalb hängt der Bild-Anteil am Blink-Test.
+
+**Wofür der Bild-Anteil gebraucht wird:**
+
+1. **Die Kamera-Aktion in `schnitte.md`:** Steigt der Bild-Anteil über eine Schwelle, zählt das als eine Aktion, mit Hysterese wie bei der Feldgrenze. Sie löst einen Schnitt aus und zählt bei den Streifen mit.
+2. **Die Gegenprobe zu `jit.vis.body`:** Meldet `jit.vis.body` eine Person, aber der Bild-Anteil bleibt klein, war es wahrscheinlich ein projizierter Mensch.
+
+Der Bild-Anteil ist ein Durchgang in `jit.gl.pix` und kostet fast nichts.
+
+### Die Masken für Shade
+
+`jit.vis.bgsubtract` gibt eine Maske aus: 255, wo eine Person ist, 0 sonst. Diese Maske wird in Schicht 4 zum Schatten. Die Menschen im Raum erscheinen so als Schatten im Bild, neben den Schatten der Formen aus den Fotos.
+
+## Zeit im Kreis
+
+Alles im Kreis kostet Zeit: Die Kamera belichtet, der USB-Bus überträgt, Jitter rechnet, der Beamer zeigt das Bild. Die Recherche schätzt 3 bis 6 Bilder, gemessen ist nichts.
+
+- **Die Zeit formt das Bild.** Braucht ein Umlauf 83 ms, erscheint eine Hand nach 83 ms an der Wand, ihr Abbild im Abbild nach 166 ms. Bei 50 ms liefen Spiralen und Tunnel schneller.
+- **Die Zeit trennt Klang und Bild.** Ein Tap schneidet den Klang sofort, das Schwarz im Bild kommt 83 ms später. Ob das noch ein Ereignis ist, zeigt erst ein Versuch (`schnitte.md`, „Gleichzeitigkeit“).
+- **Die Last verändert die Zeit.** Fällt Jitter neben Magenta RT2 auf 40 statt 60 Bilder pro Sekunde, wird jede Bewegung im Feedback langsamer.
+
+**Der Blink-Test:** Jitter schickt ein weißes Bild an den Beamer und zählt, nach wie vielen Kamerabildern die Helligkeit springt. Mehrmals wiederholen, den Mittelwert nehmen.
+
+## Der Kollaps im Bild
+
+Ein Vorschlag, eingetragen in `kommunikation.md`, „Alle Steuerströme“. Der Kollaps im Teppich hat vier Zustände (`fdn.md`, „Kollaps“). Jeder bekommt ein Gegenstück im Bild:
+
+| Teppich | Bild |
+|---|---|
+| Fangen: das Tor ist kurz offen | ein Schnitt, der Beamer zeigt Schwarz |
+| Auflösen: `d` steigt | das Nachleuchten und die Unschärfe steigen, das Bild zerfließt |
+| Halten: Freeze | der Speicher friert ein, die Kamera wird nicht mehr beigemischt, das Bild steht |
+| Zurückholen: Netz A läuft rückwärts | gespeicherte Bilder laufen rückwärts |
+
+**Der Speicher dafür ist knapp.** Netz A läuft minutenlang zurück. Ein Bild pro Atemzug (3,33 s) über 5 Minuten sind 90 Bilder. Bei 960 × 540 und 8 Bit sind das rund 190 MB, bei 1920 × 1080 rund 750 MB. Gerechnet, nicht gemessen.
+
+## Was getestet wird
+
+| Test | Wann | Was er entscheidet |
+|---|---|---|
+| Flackern: weiße Fläche, Belichtung 2 ms, dann 16,7 und 33,3 ms, dann Beamer auf 50 Hz mit 20 ms | sobald der Beamer da ist | ob die Belichtung reicht oder ein anderer Beamer oder die C3-234 nötig ist |
+| Automatik bleibt aus: C3 am PC einstellen, abstecken, am Mac anstecken | jetzt möglich | ob OBS am PC genügt |
+| Blink-Test | sobald Kamera und Beamer stehen | Umlaufzeit, Vergleich für den Bild-Anteil |
+| Grafikkarte: `jit.vis.body` und `jit.vis.bgsubtract` mit 5 Durchgängen pro Sekunde, neben dem Feedback | auf dem Mac mini | ob die Menschenerkennung neben Magenta RT2 passt |
+| Last mit allem: der Test aus `handoffs\2026-10-16-wwww-prototyp-mac-last.md`, mit dem Feedback statt eines Testbilds | auf dem Mac mini | ob die Bildrate hält |
+| projizierte Menschen: jemand läuft durch, das Feedback wiederholt ihn | mit Kamera und Beamer | ob die Gegenprobe mit dem Bild-Anteil nötig ist |
+| die drei Bild-Prototypen und Beamer mit Bildschirm | nach der Technik | welche Variante |
+| Shade: unsichtbares Objekt mit Schatten in `jit.gl.light` | jetzt möglich | ob Shade in Jitter so geht |
+| Schichten mit einem Foto aus „Herz Wasserstoff“ | jetzt möglich | ob die Reihenfolge trägt |
+
+## Was für den Bau gilt
+
+- **Ohne Dämpfung läuft die Schleife in Weiß oder Schwarz.** Ein Nachleuchten unter 1 bleibt immer im Pfad, dazu ein weicher Begrenzer und eine Taste zum Zurücksetzen.
+- **Die Historie liegt außerhalb des Kamerabilds.** Der Ausschnitt der Kamera ist fest.
+- **SAM 3 läuft nie auf dem Mac mini.**
+- **Keine Automatik regelt in der Schleife,** weder in der Kamera noch im Beamer.
+
+## Was offen ist
+
+- Welche Variante: Beamer, Bildschirm, beide, Schaukasten.
+- Welcher Beamer, und ob er ein Farbrad hat.
+- Welches Objektiv an der C3: Die Brennweite folgt aus Abstand und Größe der Fläche.
+- Wo das Kamerabild in den Schichten dazukommt: über allem oder unter Tiefe und Pixelation.
+- Welche Regler an Handys, Mikrofon und Kamera hängen. Die Vorschläge stehen in `kommunikation.md`.
+- Ob der Granit-Atlas eine Schicht ist oder die ganze Projektion.
+- Ob der Kollaps im Bild gebaut wird.
+- Welcher Streifen bei mehreren Aktionen pausiert (`schnitte.md`, „Offen“). Mit dem Bild-Anteil weiß die Kamera, wo die Bewegung war.
