@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-threejs, wwww-rnbo, steuerung]
+tags: [spec, wwww-handy, wwww-handy, steuerung]
 created: 2026-09-27
 topic: 'Wie der Spieler auf dem Handy durch den latenten Raum fliegt und wie das den RNBO-Klang steuert'
 verification: 'im Gespräch festgelegt am 2026-09-27, noch nicht gebaut'
@@ -9,7 +9,7 @@ verification: 'im Gespräch festgelegt am 2026-09-27, noch nicht gebaut'
 
 Festgelegt im Gespräch am 2026-09-27, Zeile für Zeile bestätigt. **Nichts davon ist gebaut.**
 
-**Grundlage:** `raw\20260927 threejs controls und gesten.md` (die Controls und Gesten von three.js) und `specs\wwww-rnbo\raw\20260907 three.js controls an rnbo koppeln.md` (wie ein Wert aus three.js bei RNBO ankommt).
+**Grundlage:** `raw\20260927 threejs controls und gesten.md` (die Controls und Gesten von three.js) und `specs\wwww-handy\raw\20260907 three.js controls an rnbo koppeln.md` (wie ein Wert aus three.js bei RNBO ankommt).
 
 > [!abstract] Ein Finger bewegt, zwei Finger formen den Klang, das Handy selbst schaut
 > Der Standpunkt entscheidet, welche Felder klingen, die Blickrichtung gewichtet unter ihnen. Daraus wird die Mischung der Presets, die RNBO auf dem Handy spielt. Festgelegt am 2026-09-27, nichts gebaut.
@@ -50,7 +50,7 @@ Festgelegt im Gespräch am 2026-09-27, Zeile für Zeile bestätigt. **Nichts dav
 
 In einem 3D-Koordinatensystem liegen Punkte des latenten Raums. Jeder Punkt trägt eine Position, einen Radius und ein RNBO-Preset als Vektor aus `normalizedValue`-Werten. Um jeden Punkt liegt ein kugelförmiges Feld.
 
-**Über den Arbeiten wird die Kugel zur Säule** mit demselben Radius, nach oben je Stockwerk ein Viertel leiser. Festgelegt am 2026-11-11 in `specs\wwww-rnbo\aufstieg.md`.
+**Über den Arbeiten wird die Kugel zur Säule** mit demselben Radius, nach oben je Stockwerk ein Viertel leiser. Festgelegt am 2026-11-11 in `specs\wwww-handy\aufstieg.md`.
 
 **Sichtbar ist der Punkt, als schwaches Licht.** Die Hülle der Kugel leuchtet nur auf, wenn der Spieler eintritt oder das Echolot sie trifft.
 
@@ -68,7 +68,7 @@ Die Grenze hat eine Hysterese: Eintritt bei 0,95 des Radius, Austritt bei 1,05. 
 
 **Der Standpunkt entscheidet, welche Felder klingen.** Ein Feld ist nur hörbar, wenn der Spieler in seiner Kugel ist.
 
-**Auf einer Ebene schweigt alles**, auch die Felder. Zwischen den Ebenen laufen sie durch ein verschachteltes Allpass-Netz, an den Arbeiten klingen sie pur. Festgelegt am 2026-11-11 in `specs\wwww-rnbo\aufstieg.md`.
+**Auf einer Ebene schweigt alles**, auch die Felder. Zwischen den Ebenen laufen sie durch ein verschachteltes Allpass-Netz, an den Arbeiten klingen sie pur. Festgelegt am 2026-11-11 in `specs\wwww-handy\aufstieg.md`.
 
 **Die Blickrichtung gewichtet unter diesen Feldern.** Das Feld, auf das der Spieler schaut, wird präsenter. Sie macht nie ein Feld hörbar, in dem er nicht steht.
 

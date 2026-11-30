@@ -129,8 +129,8 @@ Offen. Keine Zeile ist entschieden. Wird eine entschieden, steht die Entscheidun
 |---|---|
 | `wwww-installation` | Längen der 16 Leitungen im FDN (`fdn.md`); der Atemzug von 3,33 s als Takt des Teppichs |
 | `wwww-performance` | Tonhöhen oder Stimmung aus den Verhältnissen; Abschnitte nach synodischen Perioden |
-| `wwww-rnbo` | Verhältnisse als Parameter eines Patches |
-| `wwww-threejs` | Umläufe und Begegnungen als Bewegung im Raum |
+| `wwww-handy` | Verhältnisse als Parameter eines Patches |
+| `wwww-handy` | Umläufe und Begegnungen als Bewegung im Raum |
 | `wwww-workshop` | die Rechnung selbst als Material zum Ausprobieren |
 
 ## Quellen

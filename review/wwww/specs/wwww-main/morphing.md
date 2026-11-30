@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-main, wwww-installation, wwww-threejs, morphing]
+tags: [spec, wwww-main, wwww-installation, wwww-handy, morphing]
 created: 2026-11-04
 topic: 'Was aus der Anleitung zum Makro-Morphing noch in wwww passt -- Gruppenkurven und Glaettung auf dem Handy, gebackene Tabellen fuer Versinken und d auf dem Installationsrechner'
 verification: 'Der Abgleich mit den Specs ist am 2026-11-04 gegen deren Text gemacht. Alle Vorschlaege stammen aus derselben Sitzung und sind nicht bestaetigt, nichts ist gebaut oder gehoert. Festgelegt ist nur, dass der Nutzer die Werte der Gruppenkurven am Ende justiert. Die Aussagen der Anleitung sind nicht einzeln geprueft. Die Lesart von sample() stuetzt sich auf ein mitgeliefertes Max-Beispiel, nicht auf die Referenz.'
@@ -26,9 +26,9 @@ Stand 2026-11-04. **Alles hier ist ein Vorschlag, nichts ist gebaut oder gehört
 
 **Was hier steht:** was aus der Anleitung noch fehlt, wo jeder Parameter gebacken oder gerechnet wird und welche Widersprüche dabei aufgefallen sind.
 
-**Was hier nicht steht:** wie Morphing funktioniert. Das erklärt die Anleitung `specs\wwww-rnbo\raw\makro-morphing-maxmsp (2).md`. Die Datei ohne `(2)` ist derselbe Text ohne deine Markierungen.
+**Was hier nicht steht:** wie Morphing funktioniert. Das erklärt die Anleitung `specs\wwww-handy\raw\makro-morphing-maxmsp (2).md`. Die Datei ohne `(2)` ist derselbe Text ohne deine Markierungen.
 
-**Verwandt:** `specs\wwww-threejs\steuerung.md` (die Mischung auf dem Handy), `specs\wwww-installation\teppich.md` (das Versinken), `specs\wwww-installation\fdn.md` (der Regler `d`), `specs\wwww-installation\kommunikation.md` (was wo läuft), `learning\max-msp\fdn-7-bau-in-gen.md` (Glätten im FDN).
+**Verwandt:** `specs\wwww-handy\steuerung.md` (die Mischung auf dem Handy), `specs\wwww-installation\teppich.md` (das Versinken), `specs\wwww-installation\fdn.md` (der Regler `d`), `specs\wwww-installation\kommunikation.md` (was wo läuft), `learning\max-msp\fdn-7-bau-in-gen.md` (Glätten im FDN).
 
 ---
 

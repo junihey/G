@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-installation, wwww-rnbo, kommunikation]
+tags: [spec, wwww-installation, wwww-handy, kommunikation]
 created: 2026-09-27
 topic: 'Wer mit wem spricht -- Handys, Installationsrechner, Mikrofon, Kamera, Beamer und Genelecs, und die drei Schleifen dazwischen'
 verification: 'Abschnitt "Festgelegt" im Gespraech am 2026-09-27 vom Nutzer beschrieben, "Das Raummikrofon" und "Was wo laeuft" am 2026-10-15 vom Nutzer bestaetigt, der Hinweis auf den Blaettern und die Umstehenden am 2026-11-24, der vierte Lautsprecher am 2026-11-29, "Alle Steuerstroeme" am 2026-11-30 aus allen Specs zusammengetragen (nur die mit F sind bestaetigt); Abschnitt "Vorgeschlagen" sonst nicht bestaetigt; nichts davon gebaut'
@@ -46,7 +46,7 @@ Festgelegt im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Nichts davon is
 
 ^blick
 
-**Verwandt:** `specs\wwww-threejs\steuerung.md` (welche Gesten es gibt), `zaehlen\wwww\ARCHITEKTUR.md` (Rechner, Pfade, Ports), `specs\wwww-installation\modelle.md` (welche Modelle wwww auf welchem Rechner nimmt), `zaehlen\MODELLE.md` (welches Modell auf welchem Rechner laufen kann), `specs\wwww-installation\schnitte.md` (wie Handy, Kamera und Raummikrofon in Klang und Bild schneiden; ein Versuch), `specs\wwww-installation\bild-schleife.md` (die Bild-Schleife: Schichten, Feedback, Kamera, Menschen erkennen).
+**Verwandt:** `specs\wwww-handy\steuerung.md` (welche Gesten es gibt), `zaehlen\wwww\ARCHITEKTUR.md` (Rechner, Pfade, Ports), `specs\wwww-installation\modelle.md` (welche Modelle wwww auf welchem Rechner nimmt), `zaehlen\MODELLE.md` (welches Modell auf welchem Rechner laufen kann), `specs\wwww-installation\schnitte.md` (wie Handy, Kamera und Raummikrofon in Klang und Bild schneiden; ein Versuch), `specs\wwww-installation\bild-schleife.md` (die Bild-Schleife: Schichten, Feedback, Kamera, Menschen erkennen).
 
 ---
 
@@ -112,7 +112,7 @@ Festgelegt am 2026-10-15.
 | Fangen | ein Atemzug Mikrofonklang durchs Tor | Teppich, in der Stimmen-Leitung des Raums | wenn der Raum-Anteil über eine Schwelle steigt |
 | Verwandeln | derselbe Fang durch RAVE v2 oder AFTER, dann durchs Tor | Teppich: RAVE in der Leitung des Raums, AFTER in seiner eigenen | wie beim Fangen |
 
-Die Transkription entscheidet pro Atemzug, nicht pro Stück. Singt SA3 und niemand spricht, wird nichts transkribiert. Was das für den ☽ heißt, steht in `specs\wwww-main\kette-entwurf.md`, Teil 2.
+Die Transkription entscheidet pro Atemzug, nicht pro Stück. Singt SA3 und niemand spricht, wird nichts transkribiert. Was das für den ☽ heißt, steht in `specs\wwww-netz\kette-entwurf.md`, Teil 2.
 
 **Was den Klang öffnet,** festgelegt am 2026-11-02: Interaktion, also eine Geste am Handy oder jemand auf dem Teppich. Das Mikrofon zählt nur, solange jemand dort steht. Die Raumlautstärke regelt nur den Pegel und startet nichts, sonst lösen die Nachbarn der Gruppenausstellung aus (`raum.md`, „Aktivierung“).
 
@@ -129,7 +129,7 @@ Festgelegt am 2026-10-15, RAM, GPU und CPU ergänzt am 2026-10-16. Bei jedem Wer
 | Was | Wozu | RAM | GPU | CPU |
 |---|---|---|---|---|
 | RNBO | der Klang des Handys | wenige MB, geschätzt | – | AudioWorklet, ungemessen |
-| RNBO-Patches mit `fft~` und `ifft~` | spektrale Patches; die Wunschliste steht in `specs\wwww-rnbo\raw\20260808 infos allgemein.md` unter „fft“ | wenige MB, geschätzt | – | steigt mit FFT-Größe und Überlappung, ungemessen |
+| RNBO-Patches mit `fft~` und `ifft~` | spektrale Patches; die Wunschliste steht in `specs\wwww-handy\raw\20260808 infos allgemein.md` unter „fft“ | wenige MB, geschätzt | – | steigt mit FFT-Größe und Überlappung, ungemessen |
 | RAVE v1 als ONNX | Klangfarbe, gesteuert über z1–z4 oder eine Quelle aus RNBO | Modell im Prototyp 4,4 MB, ein Dummy | – | läuft als WASM auf der CPU; 10 % auf dem Desktop gemessen, auf dem Handy ungemessen |
 | Loris | spielt Teiltöne ab, die vorab am PC analysiert wurden | gering | – | steigt mit der Zahl der Teiltöne, ungemessen |
 | three.js | die Welt, die 12 Punkte, die Gesten | gering | laufend | gering |
@@ -155,7 +155,7 @@ Festgelegt am 2026-10-15, RAM, GPU und CPU ergänzt am 2026-10-16. Bei jedem Wer
 | SA3 Small Music (MLX) | neben Max | antwortet auf jeden ☉ | 1,5–2,1 GB, gemessen | ein Stoß pro ☉: 30 s Audio in 1,06 s, gemessen | gering |
 | Transkription | neben Max | Raummikrofon → Text für den ☽ | Whisper 1,61 GB; Apple unbekannt | Whisper: ein Stoß alle 30 s; Apple unbekannt | gering |
 | Sprachmodell für den ☽ | neben Max | alle 240 s zwei bis vier Sätze | Qwen 3.5 in 4 Bit: 0,63, 1,72 oder 3,03 GB | ein Stoß alle 240 s, geschätzt einige Sekunden | gering |
-| three.js im Browser | neben Max | der Zwilling auf dem Bildschirm V4: die Welt von M1, einzelne Objekte mit anderen Parametern (`specs\wwww-threejs\steuerung.md`, „Der Zwilling auf V4“), seit 2026-10-30 | ~0,3–0,5 GB, geschätzt | laufend | gering |
+| three.js im Browser | neben Max | der Zwilling auf dem Bildschirm V4: die Welt von M1, einzelne Objekte mit anderen Parametern (`specs\wwww-handy\steuerung.md`, „Der Zwilling auf V4“), seit 2026-10-30 | ~0,3–0,5 GB, geschätzt | laufend | gering |
 | Caddy | Linux-VM | liefert die Seite aus, leitet `/ws` an Max | 3 GB für die VM, mit dem Schalter für die Ausstellung | – | gering |
 | **zusammen** | | | **~13,5–14,5 GB von 16**, geschätzt | | |
 
@@ -281,8 +281,8 @@ Die vier Orte, an denen gerechnet wird:
 
 | Von | Nach | Was | Stand | Wo |
 |---|---|---|---|---|
-| ☉ und ☽ | Beamerbild, Rand | Historie, außerhalb des Kamerabilds | F | `kette-entwurf.md` |
-| gekaufte Erinnerung ✶ | Beamerbild | läuft im gewählten Atemzug wieder | F | `kette-entwurf.md` |
+| ☉ und ☽ | Beamerbild, Rand | Historie, außerhalb des Kamerabilds | F | `specs\wwww-netz\kette-entwurf.md` |
+| gekaufte Erinnerung ✶ | Beamerbild | läuft im gewählten Atemzug wieder | F | `specs\wwww-netz\kette-entwurf.md` |
 | jede Aktion | Beamer | Schwarz in der Länge ihrer Stufe, bei vielen Aktionen nur ein Streifen | V, Versuch | `schnitte.md` |
 | Positionen der Handys | Beamerbild | Punkte im Bild. Anmerkung: Die Punkte liefen durch die Schleife und vervielfachten sich; das Bild gehörte dann den Handys statt dem Raum. | V | „Verbindungen zwischen den Schleifen“ |
 | Wischen, das Echolot | Jitter, Keim | ein Ring in die Schleife; mit Zoom über 1 wandert er nach außen wie eine Schallwelle | neu | `bild-schleife.md`, „Was die Regler bewegt“ |

@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-threejs, verraeumlichung]
+tags: [spec, wwww-handy, verraeumlichung]
 created: 2026-10-04
 topic: 'Wie die Zeichnung räumlich wird: ein Vorschritt, vier Wege, eine Voxel-Ansicht, und welche Modelle dafür in Frage kommen'
 verification: 'im Gespräch festgelegt am 2026-10-04, Größen über die Hugging-Face-API gemessen am selben Tag, nichts davon gebaut'
@@ -32,16 +32,7 @@ Festgelegt im Gespräch am 2026-10-04. **Nichts davon ist gebaut.**
 
 ## Die Reihenfolge
 
-| Schritt | Was | Hängt ab von |
-| --- | --- | --- |
-| 0 | **Quadratisch erweitern:** FLUX.1 Fill malt oben 1558 px dazu, aus 4096 × 2538 wird 4096 × 4096. Die Masken der Ebenen werden nach oben verlängert. Ergebnis in `web\layers-quadrat\`. | — |
-| 1 | **Tiefenkarte allein:** ein Mesh aus der Tiefenkarte von Depth Anything V2. | 0 |
-| 2 | **Schalen:** jede Ebene gewölbt mit ihrem Ausschnitt der Tiefenkarte. | 0, 1 |
-| 3 | **Objekte:** einzelne freigestellte Ebenen, zuerst `roehren`, durch einen Bild-zu-3D-Generator. | 0 |
-| 4 | **Generierte Welt:** ein begehbarer Raum als Gaussian Splats. | 0 |
-| 5 | **Voxel:** Pixelblöcke als Würfel auf der Tiefe der Tiefenkarte, Körnung per Regler. Mit Schritt 0 ein Würfel von etwa 128 × 128 × 128. | 0, 1 |
-
-Der Würfel aus allen Ebenen ist eine Einstellung: sechs Ebenen über eine Bildbreite ergeben einen Abstand von 0,2 Bildbreiten.
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „Verräumlichung“ (`C\CLAUDE.md`, Regel 15).
 
 ---
 

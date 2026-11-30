@@ -152,16 +152,7 @@ Alle Einträge sind Beispiele.
 
 ### Reihenfolge des Baus
 
-1. Leitungen und Butterfly, `d` und Freeze. Test: Energie des Zustands über 10 Minuten.
-2. Allpässe, Vorzeichen, Dämpfung. Damit gehen Echo, Resonator, Hall und Wolke aus Teil 5 §4.
-3. Diffusor und frühe Reflexionen. Der Signalsmith-Hall ist der Vergleichsklang.
-4. Kollaps zuerst als Probe mit `buffer~`: Wolke aufnehmen, rückwärts abspielen, hören, ob die Geste trägt.
-5. Erst dann der Rückwärtsschritt im `gen~`.
-6. Zwei Netze: Netz B im Halten nach Netz A kopieren, beide zugleich auf dem Mac mini laufen lassen, neben RT2, AFTER und SA3, und die Last messen. Danach die Fehler-Bausteine in Netz A, einen nach dem anderen.
-7. Färbung, Kopplung, Streuung, Senken.
-8. Zuletzt das komplexe Netz und das Integer-Netz.
-
-Die Tests stehen in Teil 7 §9.
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „FDN“ (`C\CLAUDE.md`, Regel 15).
 
 ---
 
@@ -186,7 +177,7 @@ Die Tests stehen in Teil 7 §9.
 
 ## Was offen ist
 
-- **Wer Fangen und Zurückholen auslöst:** eine Geste, ein Zeitplan oder beides. „Zeit drehen“ ist in `specs\wwww-threejs\steuerung.md` schon abgelehnt, das Drehen gehört dort Parameter 3.
+- **Wer Fangen und Zurückholen auslöst:** eine Geste, ein Zeitplan oder beides. „Zeit drehen“ ist in `specs\wwww-handy\steuerung.md` schon abgelehnt, das Drehen gehört dort Parameter 3.
 - **Welche Varianten die Installation zeigt und wann sie wechseln.**
 - **Ob `Data` in `gen~` 64 Bit speichert.** Davon hängt ab, wie genau der Rückwärtslauf ist.
 - **Ob `gen~` bitweise Operatoren hat.** Das Integer-Netz braucht sie.
@@ -197,7 +188,7 @@ Die Tests stehen in Teil 7 §9.
 | Quelle | Wofür | Stand |
 |---|---|---|
 | Signalsmith, „Let's Write A Reverb“ (Geraint Luff, 2021) | Diffusionsschritt, Householder in der Schleife, frühe Reflexionen, Modulation, Shelf | gelesen, PDF in `zaehlen\quellen\scans\mathe\` |
-| `learning\max-msp\noise-invertierbarkeit.md` mit dem Chat vom 20.09.2026 in `specs\wwww-rnbo\raw\20260808 infos allgemein.md` | Umkehrbarkeit, Freeze, Rauschen | gelesen |
+| `learning\max-msp\noise-invertierbarkeit.md` mit dem Chat vom 20.09.2026 in `specs\wwww-handy\raw\20260808 infos allgemein.md` | Umkehrbarkeit, Freeze, Rauschen | gelesen |
 | `gen~.gigaverb.maxpat` in `C:\Program Files\Cycling '74\Max 9\examples\gen\` | ein fertiges FDN in `gen~` (Teil 1 §9) | geöffnet, Verbindungen verfolgt |
 | arXiv 2210.14015, Bharath u. a., „Design of Discrete-time Matrix All-Pass Filters Using Subspace Nevanlinna Pick Interpolation“ | frequenzabhängige orthogonale Matrizen nach Maß | Abstract gelesen |
 | `ccrma.stanford.edu/~jos/pasp/Feedback_Delay_Networks_FDN.html` | FDN, unitäre Matrix | aus Überlegung 1, nicht gelesen |

@@ -82,7 +82,7 @@ Etwas ist doppelt, die Dopplung bricht, und der Bruch vervielfacht sich. Die Not
 | Symmetrie | Oben und unten zeigen dasselbe. | `M1` hängt über dem Teppich, `V4` liegt darunter | Ort festgelegt |
 | Zwilling | Man sieht sich doppelt. | Stillhalten an `M1`: beide Bilder sind gleich | Ort festgelegt |
 | Polarität | Die Dopplung bricht: zwischen Sonne und Mond, und im Doppelgänger zwischen Luzifer und Ahriman. | Der Besucher spielt `M1`, ein ☽ aus dem Raum setzt das Ziel von `V4` | Ort festgelegt, die Lesart als Polarität von Claude |
-| Kaleidoskop | Der Bruch vervielfacht sich: Alles zersplittert, und daraus entsteht Neues. | in der Welt von `wwww-threejs`: ferne Arbeiten falten sich zu Blüten; weitere Orte siehe „Was offen ist“ | ein Ort festgelegt, weitere offen |
+| Kaleidoskop | Der Bruch vervielfacht sich: Alles zersplittert, und daraus entsteht Neues. | in der Welt von `wwww-handy`: ferne Arbeiten falten sich zu Blüten; weitere Orte siehe „Was offen ist“ | ein Ort festgelegt, weitere offen |
 
 **Die beiden Webseiten als `M1` und `V4`, ein Vorschlag von Claude.** Die Notiz in `motive.md`, dort noch ohne Ort, beschreibt zwei Seiten: Bricht auf der einen die Durchdringung der Ebenen, verdichten sich auf der anderen Elemente aus dem Umkreis. `M1` und `V4` könnten dieses Paar sein. Heute weicht `V4` aber nur ab und verhält sich nicht gegenläufig. Es bräuchte eine neue Regel: Was sich an `M1` auflöst, verdichtet sich auf `V4`. Dann wäre der Doppelgänger das Gegenteil des Spielers, und die Polarität von Luzifer und Ahriman würde am Zwilling sichtbar. Dem Nutzer gefällt die Richtung, am 2026-11-04 auf später vertagt. Nicht entschieden. Zu klären bleibt:
 
@@ -100,7 +100,7 @@ Die Frage „Was ist deine Arbeit?“ hat eine Antwort: der Übergang. Das Syste
 
 **Die Arbeit lehrt durch Schnitte.** Die Pausen sind die Schnitte: Jede Aktion schneidet zugleich in den Klang des Handys, in die Installation und ins Bild, und die Länge des Schnitts sagt, welche Aktion es war. So wird wahrnehmbar, was sonst gleichmäßig läuft: Das FDN wiederholt den Schnitt als Echos, das Feedback des Bildes baut sich neu auf. Daran gewinnen die Besucher ein Bewusstsein über alle Algorithmen. Die Schnitte selbst sind noch ein Versuch (`specs\wwww-installation\schnitte.md`).
 
-**Im Stillhalten erkennt man sich.** An `M1` glaubt man in diesem Moment, sich erkannt zu haben. Aber das Ich hat sich schon neu gesetzt, und was man sieht, ist der Doppelgänger. Der Ort dafür ist der Zwilling: `V4` läuft `M1` einen Atemzug hinterher und ist erst gleich, wenn man still hält (`specs\wwww-threejs\steuerung.md`).
+**Im Stillhalten erkennt man sich.** An `M1` glaubt man in diesem Moment, sich erkannt zu haben. Aber das Ich hat sich schon neu gesetzt, und was man sieht, ist der Doppelgänger. Der Ort dafür ist der Zwilling: `V4` läuft `M1` einen Atemzug hinterher und ist erst gleich, wenn man still hält (`specs\wwww-handy\steuerung.md`).
 
 ## Die Zusammenarbeit als Form
 
@@ -121,7 +121,7 @@ Wie der Nutzer sie wiedergibt.
 
 ## Was offen ist
 
-**Wo das Kaleidoskop entsteht.** Der Nutzer nennt am 2026-11-04 die Handys `M1` und `M2`, etwa in den einzelnen Arbeiten von Peter und Johannes, die Projektion, den Bildschirm `V4` und den Klang. Wie, ist noch nicht entschieden. In den Arbeiten gilt zusätzlich `originale.md`: Das Original bleibt ein trennbarer Teil. Ein Ort steht seit dem 2026-11-10 fest: In der Welt von `wwww-threejs` falten sich die fernen Arbeiten um ihren eigenen Mittelpunkt, je weiter man von der klaren Luft einer Arbeit entfernt ist. Beim Ankommen laufen die Kopien zu einer Arbeit zusammen (`specs\wwww-threejs\welt.md`).
+**Wo das Kaleidoskop entsteht.** Der Nutzer nennt am 2026-11-04 die Handys `M1` und `M2`, etwa in den einzelnen Arbeiten von Peter und Johannes, die Projektion, den Bildschirm `V4` und den Klang. Wie, ist noch nicht entschieden. In den Arbeiten gilt zusätzlich `originale.md`: Das Original bleibt ein trennbarer Teil. Ein Ort steht seit dem 2026-11-10 fest: In der Welt von `wwww-handy` falten sich die fernen Arbeiten um ihren eigenen Mittelpunkt, je weiter man von der klaren Luft einer Arbeit entfernt ist. Beim Ankommen laufen die Kopien zu einer Arbeit zusammen (`specs\wwww-handy\welt.md`).
 
 **Wie weit die Angst geht.** Die Angst gehört zu Ahriman. Noch nicht entschieden ist, ob und wie sie erlebbar wird. Die Möglichkeiten, von Claude vorgeschlagen:
 

@@ -34,7 +34,7 @@ Stand 2026-10-12. **Nichts davon ist gebaut.**
 | 1 · Atem-Kette | `specs\wwww-main\kette.md`, neu |
 | 2 · Prompt-Historie | `specs\wwww-installation\historie.md`, neu |
 | 3 · Edition | `specs\wwww-main\edition.md`, neu |
-| 4 · Ergänzungen | `kommunikation.md`, `steuerung.md`, `modelle.md`, `zahlen.md` |
+| 4 · Ergänzungen | `kommunikation.md`, `steuerung.md`, `modelle.md`, `specs\wwww-main\zahlen.md` |
 
 ---
 ---
@@ -49,7 +49,7 @@ Stand 2026-10-12. **Nichts davon ist gebaut.**
 
 **Was hier nicht steht:** was in die Einträge hineinkommt. Das regelt `specs\wwww-installation\historie.md`. Was Besucher kaufen können, regelt `edition.md`.
 
-**Verwandt:** `zahlen.md` (25.920 und der Atemzug von 3,33 s), `specs\wwww-installation\teppich.md` (der Teppich entsteht aus dem, was er verschluckt; die Kette auch, nur vergisst sie nichts), `zaehlen\wwww\ARCHITEKTUR.md` (die Installation hat kein Internet).
+**Verwandt:** `specs\wwww-main\zahlen.md` (25.920 und der Atemzug von 3,33 s), `specs\wwww-installation\teppich.md` (der Teppich entsteht aus dem, was er verschluckt; die Kette auch, nur vergisst sie nichts), `zaehlen\wwww\ARCHITEKTUR.md` (die Installation hat kein Internet).
 
 ### Festgelegt
 
@@ -133,7 +133,7 @@ Ein Eintrag lässt sich aus der Historie entfernen, etwa ein beleidigender Promp
 |---|---|
 | Spur als Edition: eine Karte des eigenen Flugs als Token | am 2026-10-12 verworfen, die Edition in `edition.md` ersetzt sie |
 | Schichten im Beamerbild: jeder Block als sichtbare Schicht | am 2026-10-12 verworfen |
-| Herkunft der Originale, also Scan, Bildbeschreibung und Erweiterung als Hash verankert | nicht gewählt. Passt zu `originale.md`, falls es später gebraucht wird. |
+| Herkunft der Originale, also Scan, Bildbeschreibung und Erweiterung als Hash verankert | nicht gewählt. Passt zu `specs\wwww-main\originale.md`, falls es später gebraucht wird. |
 | eigener, handelbarer Token oder Coin | fällt in der EU unter MiCA und lädt zur Spekulation ein |
 | Abstimmen per Token, etwa über die 12 Motive | Jeder Besucher bräuchte Wallet und Internet im Raum. |
 | Personendaten in der Kette | Die DSGVO verlangt Löschen auf Wunsch. Aus der Kette lässt sich nichts löschen. |
@@ -154,7 +154,7 @@ Ein Eintrag lässt sich aus der Historie entfernen, etwa ein beleidigender Promp
 
 **Was hier steht:** das Textfeld auf dem Handy, die zwei Arten von Einträgen und wie der ☽ entsteht.
 
-**Was hier nicht steht:** wie die Einträge belegt werden. Das regelt `specs\wwww-main\kette.md`. Wo das Textfeld auf dem Bildschirm liegt, regelt `specs\wwww-threejs\steuerung.md`.
+**Was hier nicht steht:** wie die Einträge belegt werden. Das regelt `specs\wwww-main\kette.md`. Wo das Textfeld auf dem Bildschirm liegt, regelt `specs\wwww-handy\steuerung.md`.
 
 **Verwandt:** `kommunikation.md` (OSC, Raummikrofon, FluCoMa-Messungen), `modelle.md` (welches Modell wo rechnet), `teppich.md` (wohin die Antworten der Modelle gehen).
 
@@ -265,7 +265,7 @@ Nichts davon ist auf dem Mac mini gemessen.
 
 **Was hier nicht steht:** wie die Erfahrung belegt wird. Das regelt `kette.md`.
 
-**Verwandt:** `kette.md` (Code und Quittungsseite), `specs\wwww-installation\historie.md` (☉ und ☽), `specs\wwww-threejs\steuerung.md` (der Knopf „Erinnerung").
+**Verwandt:** `kette.md` (Code und Quittungsseite), `specs\wwww-installation\historie.md` (☉ und ☽), `specs\wwww-handy\steuerung.md` (der Knopf „Erinnerung").
 
 ### Festgelegt
 
@@ -422,7 +422,7 @@ Vier neue Zeilen unter den bestehenden:
 | `/handy/<id>/erinnerung` | Position x y z, Blick x y z |
 | `/historie/eintrag` | ☉ oder ☽, Zeit, Text, an alle Handys |
 
-### `specs\wwww-threejs\steuerung.md`
+### `specs\wwww-handy\steuerung.md`
 
 Ein neuer Abschnitt nach „Wo bin ich?":
 

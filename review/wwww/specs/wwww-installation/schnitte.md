@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-installation, wwww-threejs, schnitte, versuch]
+tags: [spec, wwww-installation, wwww-handy, schnitte, versuch]
 created: 2026-10-23
 topic: 'Harte Schnitte in Handy-Audio, Installations-Audio und Bild-Schleife -- woran der Besucher hoert und sieht, welche seiner Aktionen welchen Algorithmus ausloest'
 verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt; Zuruecksetzen statt Vergessen vom Nutzer gewaehlt.'
@@ -27,7 +27,7 @@ Stand 2026-10-23. **Alles hier ist ein Versuch.** Nichts ist gebaut, nichts geh√
 
 **Was hier steht:** welche Schnittl√§ngen es gibt, wie jeder Kanal schneidet und wie die Dauer-Algorithmen Fliegen und Gyro schneiden.
 
-**Was hier nicht steht:** die Gesten selbst. Die stehen in `specs\wwww-threejs\steuerung.md`. Die drei Schleifen stehen in `kommunikation.md`.
+**Was hier nicht steht:** die Gesten selbst. Die stehen in `specs\wwww-handy\steuerung.md`. Die drei Schleifen stehen in `kommunikation.md`.
 
 **Quelle:** Curtis Roads, *Microsound*, MIT Press 2002, in `zaehlen\quellen\scans\mathe\`.
 

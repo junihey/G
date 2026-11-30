@@ -25,7 +25,7 @@ Stand 2026-11-12. **Nichts davon ist gebaut.**
 
 **Was hier steht:** wie die Startseite auf Prod aussieht und was jede Geste tut.
 
-**Was hier nicht steht:** der Discord-Teil hinter der Wurst, der steht in `discord.md`. Wie Agenten die Seite lesen, steht in `webmcp.md`. Die Ausstellung selbst steht in `specs\wwww-threejs\`.
+**Was hier nicht steht:** der Discord-Teil hinter der Wurst, der steht in `discord.md`. Wie Agenten die Seite lesen, steht in `webmcp.md`. Die Ausstellung selbst steht in `specs\wwww-handy\`.
 
 **Verwandt:** `archive\handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md`, Abschnitt 14 (alle Möglichkeiten), `review\skizzen\startseite.html` (die Skizze), `review\skizzen\kalligrafie.html` (die Federn), `specs\wwww-main\originale.md` (das Galerie-Schild).
 
@@ -77,11 +77,11 @@ Die Länge der Züge schwankt zwischen dem 0,4- und 2,2-fachen ihres Grundmaßes
 | wischen nach links oder rechts | die Vorschau der Ausstellung öffnet sich am Rand |
 | zoomen, mit zwei Fingern oder dem Mausrad | die ganze Fläche wird größer oder kleiner |
 
-Das E ist kein Hover mehr. Ein Tipp geht am Rechner, am Handy und mit der Tastatur gleich. Die Gedichte des Hefts gibt es noch nicht (`konzept.md`).
+Das E ist kein Hover mehr. Ein Tipp geht am Rechner, am Handy und mit der Tastatur gleich. Die Gedichte des Hefts gibt es noch nicht (`specs\wwww-main\konzept.md`).
 
 ## Die Vorschau
 
-**Eine eigene, ganz einfache three.js-Szene**, nicht die Ausstellung. Links ein schwarzer Raum wie auf julianniklasheynert.com, rechts ein weißer Raum wie auf julianniklasheynert.xyz. In beiden hängt die Galerie der Scans, jeder mit Markierung und Galerie-Schild aus `originale.md`. Links und rechts zeigen also beide die Ausstellung, in verschiedenen Ausschnitten.
+**Eine eigene, ganz einfache three.js-Szene**, nicht die Ausstellung. Links ein schwarzer Raum wie auf julianniklasheynert.com, rechts ein weißer Raum wie auf julianniklasheynert.xyz. In beiden hängt die Galerie der Scans, jeder mit Markierung und Galerie-Schild aus `specs\wwww-main\originale.md`. Links und rechts zeigen also beide die Ausstellung, in verschiedenen Ausschnitten.
 
 **Sie lädt erst nach dem ersten Wischen.** Die Startseite selbst lädt ohne three.js, wie `webmcp.md` es verlangt. Die Kamera wandert, damit sich der Loop nie ganz wiederholt.
 

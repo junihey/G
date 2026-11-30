@@ -2,7 +2,7 @@
 tags: [spec, wwww-main, daten, datenbank]
 created: 2026-11-25
 topic: 'Welche Daten wwww hat und wo jede Art ihre eine Quelle hat -- Postgres mit Hono und Drizzle, die Timecode-Tabellen, Werke, Konten und Dateien, und der Weg vom Vault bis zu three.js und RNBO'
-verification: 'Aus dem Gespraech vom 2026-11-24 und 2026-11-25, wortgetreu in raw\20261124 datenbank-gespraech.md. Postgres + Hono + Drizzle hat der Nutzer am 2026-11-25 gewaehlt. Die Antworten auf seine sieben Fragen nahm er mit "klingt alles gut" an. Tabellen, Spalten, Projektstruktur, Workflow und Sperren hat Claude vorgeschlagen, einzeln bestaetigt ist davon nichts. Ohne Gespraech von Claude ergaenzt und im Text markiert: Zustimmung und Widerruf aus vereinbarung.md, englische Namen in der Datenbank, die Trennung von original und public im Dateispeicher, Abschnitte ohne Ende, die Compose-Profile, die three.js-Struktur nach Lektion 26 mit Vite und TypeScript. Die Zahlen zu timecode.ods hat Claude am 2026-11-25 mit einem Skript gezaehlt. Versionen und Groessen am 2026-11-24 und 2026-11-25 auf npm und Docker Hub gemessen, die Felder von Better Auth aus dessen Quelltext auf GitHub. Gebaut ist nur der Prototyp zaehlen\wwww-daten-prototyp. Er bestaetigt Schema, Rollen, Importe und das Gate des Woerterbuchs.'
+verification: 'Aus dem Gespraech vom 2026-11-24 und 2026-11-25, wortgetreu in raw\20261124 datenbank-gespraech.md. Postgres + Hono + Drizzle hat der Nutzer am 2026-11-25 gewaehlt. Die Antworten auf seine sieben Fragen nahm er mit "klingt alles gut" an. Tabellen, Spalten, Projektstruktur, Workflow und Sperren hat Claude vorgeschlagen, einzeln bestaetigt ist davon nichts. Ohne Gespraech von Claude ergaenzt und im Text markiert: Zustimmung und Widerruf aus specs\wwww-main\vereinbarung.md, englische Namen in der Datenbank, die Trennung von original und public im Dateispeicher, Abschnitte ohne Ende, die Compose-Profile, die three.js-Struktur nach Lektion 26 mit Vite und TypeScript. Die Zahlen zu timecode.ods hat Claude am 2026-11-25 mit einem Skript gezaehlt. Versionen und Groessen am 2026-11-24 und 2026-11-25 auf npm und Docker Hub gemessen, die Felder von Better Auth aus dessen Quelltext auf GitHub. Gebaut ist nur der Prototyp zaehlen\wwww-daten-prototyp. Er bestaetigt Schema, Rollen, Importe und das Gate des Woerterbuchs.'
 ---
 
 # Daten — jede Art hat genau eine Quelle
@@ -36,14 +36,14 @@ Stand 2026-11-25. **Nichts davon ist gebaut.** Entschieden ist der Stack: Postgr
 | Quelle | Was übernommen wird |
 |---|---|
 | `raw\20261124 datenbank-gespraech.md`, das Gespräch vom 2026-11-24 und 2026-11-25 | alle Entscheidungen, die Tabellen, die Projektstruktur, der Workflow, die Sperren |
-| `specs\wwww-rnbo\raw\timecode CSV SQL\`: neun CSV-Dateien und `timecode.ods` | die Klang-Tabellen und ihre Namen. Die Einordnung hängt am Zeitabschnitt, sie trägt Gewichte, Messwerte stehen getrennt von Urteilen, und `process` ist die Brücke zu den Patches. Die rund 200 Tags sind der Rohstoff des Vokabulars. |
+| `specs\wwww-handy\raw\timecode CSV SQL\`: neun CSV-Dateien und `timecode.ods` | die Klang-Tabellen und ihre Namen. Die Einordnung hängt am Zeitabschnitt, sie trägt Gewichte, Messwerte stehen getrennt von Urteilen, und `process` ist die Brücke zu den Patches. Die rund 200 Tags sind der Rohstoff des Vokabulars. |
 | `raw\Datenbank.md`, Lerndokument vom August 2026 | die Felder für Dateien aus Teil 6: Format, Größe, Vorschaubild, Punkte und Ausdehnung bei 3D, Kanäle bei Audio. Die Regel, Bytes von Metadaten zu trennen. Sensorwerte gehören in einen WebSocket, nicht in die Datenbank. |
 | `raw\Backend-Grundlagen.md` | die Regel für Migrationen aus Teil 4: Claude erzeugt sie, der Nutzer wendet sie an. Ein Typ ist eine Behauptung, keine Prüfung (Teil 3). |
 | der eingefügte Text vom 2026-11-24 zu BaaS, R2 und three.js | Meshopt, KTX2 und Opus. Die Frage, ob Echtzeit nötig ist. |
 | die eingefügte Projektstruktur vom 2026-11-24 | die Trennung von Logik, Erfahrung und Wissen, `src/Experience/` nach Lektion 26, das erzeugte Manifest, Shader in eigenen Dateien |
 | die eingefügten Texte vom 2026-11-25 zu Echtzeit, zu den Punkten ① bis ⑥ und zu den Risiken mit KI | die Ebenen 1 und 2, pg-boss, pgvector, die Liste der Risiken |
-| `vereinbarung.md`, `originale.md`, `discord.md` | der Widerruf, die Bildbeschreibung als Pflicht, Werk und Digitalisat getrennt, die Stufen 1, 3, 7 und 12 |
-| `learning\threejs\aufbau-einer-anwendung.md`, `specs\wwww-threejs\raw\three.js-journey\` | der Aufbau von `src/Experience/` |
+| `specs\wwww-main\vereinbarung.md`, `specs\wwww-main\originale.md`, `discord.md` | der Widerruf, die Bildbeschreibung als Pflicht, Werk und Digitalisat getrennt, die Stufen 1, 3, 7 und 12 |
+| `learning\threejs\aufbau-einer-anwendung.md`, `specs\wwww-handy\raw\three.js-journey\` | der Aufbau von `src/Experience/` |
 
 **Was die Vorlagen falsch machten:**
 
@@ -91,7 +91,7 @@ Stand 2026-11-25. **Nichts davon ist gebaut.** Entschieden ist der Stack: Postgr
 | Zod | 4.6.7 | prüft jede Eingabe und jedes JSON vor dem Schreiben |
 | pg-boss | 12.39.0 | Jobs: die Fassungen nach einem Upload, die Erinnerungen nach 1, 3, 7 und 12 Tagen |
 | Vite und TypeScript | 8.3.8 · 7.0.2 | baut die Seite, prüft die Typen |
-| three.js | 0.187.0, bisher 0.160.0 in `site\vendor\` | die Szene, mit WebGL. `specs\wwww-threejs\welt.md` braucht kein WebGPU. |
+| three.js | 0.187.0, bisher 0.160.0 in `site\vendor\` | die Szene, mit WebGL. `specs\wwww-handy\welt.md` braucht kein WebGPU. |
 | RNBO.js, `@rnbo/js` | 1.4.6 | spielt den Patch im Browser. Die Version muss zu der passen, mit der exportiert wurde. |
 
 **Postgres 19 ist die neueste Hauptversion.** Ein Wechsel der Hauptversion braucht später `pg_dump` und eine Wiederherstellung. Deshalb beginnt wwww auf der neuesten. Die Version steht fest im Tag, wie bei `caddy:2.10-alpine`.
@@ -161,7 +161,7 @@ erDiagram
 - **Die vier Gewichte dürfen leer sein**, denn das Formular hat sie nicht erfasst. Wo sie gesetzt sind, liegen `intensity`, `dominance` und `confidence` zwischen 0 und 1, `polarity` zwischen −1 und 1.
 - **`meta_geist` hat genau ein Ziel**, einen Abschnitt oder ein Digitalisat. Ein `CHECK` erzwingt das.
 - **Die Bildbeschreibung eines Werks ist Pflicht und darf nicht leer sein.**
-- **Zustimmung und Widerruf stehen in `contributions`**, bei der Rolle `author` (Vorschlag von Claude, aus `vereinbarung.md`). Die Zustimmung gibt eine Person für ein Werk, deshalb steht sie dort, wo sich beide treffen. Öffentlich ist ein Werk, wenn es freigegeben ist, eine Zustimmung hat und keinen Widerruf. Das prüft die View `public_works` an einer einzigen Stelle.
+- **Zustimmung und Widerruf stehen in `contributions`**, bei der Rolle `author` (Vorschlag von Claude, aus `specs\wwww-main\vereinbarung.md`). Die Zustimmung gibt eine Person für ein Werk, deshalb steht sie dort, wo sich beide treffen. Öffentlich ist ein Werk, wenn es freigegeben ist, eine Zustimmung hat und keinen Widerruf. Das prüft die View `public_works` an einer einzigen Stelle.
 - **Uploads tragen `status`** (`submitted` oder `approved`) **und `created_by`.** Wer hochlädt und nicht Admin ist, bestätigt die Rechte, das hält `rights_confirmed_at` fest.
 - **Better Auth bekommt Tabellennamen im Plural** (`usePlural`), denn `user` ist in Postgres ein reserviertes Wort. Zwei Felder kommen dazu: `stage` mit 1, 3, 7 oder 12 aus `discord.md` und `role` mit `member` oder `admin`. Beide kann nur der Server setzen.
 - **Die Discord-ID steht in `accounts.account_id`**, mit `provider_id = 'discord'`. Darüber findet der Bot die Person.
@@ -209,7 +209,7 @@ Seite, API und Datenbank liegen in einem Repo, `zaehlen\wwww`. Eine Änderung am
 ```text
 C:\Users\nolte\Desktop\
 ├── C\                                       DENKEN
-│   ├── specs\wwww-main\daten.md             diese Spec
+│   ├── specs\wwww-netz\daten.md             diese Spec
 │   ├── katalog\geist\                       Vorschlag: eine Notiz pro Geist, die Tags im Frontmatter
 │   ├── katalog\geist.base                   Bases zeigt das Vokabular als Tabelle
 │   └── katalog\patches\                     eine Notiz pro Patch, wie heute
@@ -398,17 +398,7 @@ flowchart LR
 
 ## Die Reihenfolge
 
-1. **Die 208 Tags den Geist-Gruppen zuordnen.** Claude schlägt für jeden Tag eine Gruppe vor, zerlegt zusammengesetzte wie `#staccatosax` und findet Doppelte wie `#lofi` und `#lowfi`. Du entscheidest. Daraus entstehen die 14 Geist-Notizen, nachdem der Ort geprüft ist.
-2. **`db\schema.ts` schreiben** und die erste Migration erzeugen. Du wendest sie an.
-3. **`vokabular-import` und `timecode-import` laufen lassen, danach noch einmal `vokabular-import`.** Der Formular-Import dreht das Datum von Monat.Tag.Jahr um und lässt den Test und die Notizzeilen weg. „Künstler - Veröffentlichung“ trennt er in Person und Track. Jeder Eintrag wird ein Abschnitt ohne Ende, eine Zeit wie „01:11“ wird sein Anfang. Was nicht genau ein Tag ist, wird ein Vorschlag. Der zweite Lauf von `vokabular-import` löst die Vorschläge über `ersetzt` auf. Der Prototyp zeigt den Ablauf an fünf Zeilen.
-4. **Die Seite `einordnen\` bauen.** Ab hier ersetzt sie das Formular.
-5. **`analyse` und `fassungen` bauen.**
-6. **three.js und RNBO lesen über die API.** Dazu kommt `kopie-installation` für den Mac mini.
-7. **Werke, Discord-Konten und Uploads.**
-
-**Warum diese Reihenfolge:** Das Vokabular steht am Anfang, weil jede Einordnung darauf zeigt. Konten und Uploads kommen zuletzt, weil bis dahin nur du einträgst.
-
-**Vor dem ersten Download wird gemessen.** Das Image wiegt rund 167 MB. Die npm-Pakete wiegen ohne ihre Abhängigkeiten zusammen rund 58 MB, mit Abhängigkeiten ist die Größe noch nicht gemessen. Über 1 GB wartet der Bau auf ein Ja.
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „Daten“ (`C\CLAUDE.md`, Regel 15).
 
 ## Offen
 
@@ -419,8 +409,8 @@ flowchart LR
 - **Was die Pole von `polarity` bedeuten**, etwa zentripetal und zentrifugal.
 - **Was `source_name` und `track_fingerprint` in den CSV-Dateien meinten.** Der Fingerprint kann eine Prüfsumme sein oder ein akustischer Fingerabdruck. Die Tabelle `files` hat Platz für beides.
 - **Wo die Anliegen aus `discord.md` liegen**, mit den Grenzen pro Adresse und pro Tag und den Erinnerungen. Ob der Bot dieselbe Datenbank nutzt, ist nicht entschieden.
-- **`specs\wwww-rnbo\aufstieg.md` nimmt an, dass die Samples im RNBO-Export stecken.** Hier lädt die Szene sie zur Laufzeit in einen Puffer. `aufstieg.md` wird angepasst, wenn der RNBO-Teil gebaut wird.
-- **Die Frist nach einem Widerruf** steht in `vereinbarung.md` noch frei. Offen ist auch, ob das Original danach gelöscht wird oder privat bleibt.
+- **`specs\wwww-handy\aufstieg.md` nimmt an, dass die Samples im RNBO-Export stecken.** Hier lädt die Szene sie zur Laufzeit in einen Puffer. `aufstieg.md` wird angepasst, wenn der RNBO-Teil gebaut wird.
+- **Die Frist nach einem Widerruf** steht in `specs\wwww-main\vereinbarung.md` noch frei. Offen ist auch, ob das Original danach gelöscht wird oder privat bleibt.
 - **Was die Wörter ohne `#` in den festen Spalten des Formulars sind**, und ob die Spalte mit den Links verrutscht ist.
 
 ## Ideen, nicht entschieden

@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-rnbo, aufstieg]
+tags: [spec, wwww-handy, aufstieg]
 created: 2026-11-12
 topic: 'Wie der Aufstieg durch die Ebenen klingt -- Stille auf der Ebene, die Felder im verschachtelten Allpass-Netz, Saeulen ueber den Arbeiten, der Spalt und der Ort des Schnatz-Klangs'
 verification: 'Vom Nutzer am 2026-11-11 und 2026-11-12 Frage fuer Frage entschieden, ausgehend von handoffs\2026-11-10-wwww-ideen-weiter.md, jede Antwort nach einer Hoerprobe (review\hoerproben\aufstieg.html in wwww-main). Die Werte der Hoerprobe sind Startwerte, nicht gestimmt. Nichts davon ist in RNBO gebaut oder auf einem Handy gemessen.'
@@ -25,9 +25,9 @@ Stand 2026-11-12. **Nichts davon ist gebaut.**
 
 ^blick
 
-**Was hier steht:** was man hört, wenn man durch die Ebenen aus `specs\wwww-threejs\welt.md` steigt, mit den Startwerten der Hörprobe.
+**Was hier steht:** was man hört, wenn man durch die Ebenen aus `specs\wwww-handy\welt.md` steigt, mit den Startwerten der Hörprobe.
 
-**Was hier nicht steht:** wie die Ebenen aussehen, das steht in `welt.md`. Gesten, Felder und ihre Mischung stehen in `specs\wwww-threejs\steuerung.md`. Der Schnatz klingt nach `welt.md`, „Sein Klang“; hier steht nur, wo er läuft.
+**Was hier nicht steht:** wie die Ebenen aussehen, das steht in `welt.md`. Gesten, Felder und ihre Mischung stehen in `specs\wwww-handy\steuerung.md`. Der Schnatz klingt nach `welt.md`, „Sein Klang“; hier steht nur, wo er läuft.
 
 **Verwandt:** `archive\handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md`, Abschnitt 10 (alle Möglichkeiten, aus denen hier gewählt ist), `learning\max-msp\fdn-2-allpass-und-diffusion.md` (der Allpass und seine Verschachtelung), `specs\wwww-main\review\hoerproben\aufstieg.html` (die Hörprobe).
 

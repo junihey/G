@@ -1,8 +1,8 @@
 ---
-tags: [spec, wwww-installation, wwww-rnbo, modelle, artefakte]
+tags: [spec, wwww-installation, wwww-handy, modelle, artefakte]
 created: 2026-10-03
 topic: 'Wie wwww die Artefakte der Audio-to-Audio-Modelle hoerbarer macht -- welches Artefakt, welche Methode, und wie sie in Max/MSP, RNBO und Python umgesetzt wird'
-verification: 'Ziel vom Nutzer im Gespraech am 2026-09-30 und 2026-10-03. Artefakte und die ersten sieben Methoden aus specs\wwww-rnbo\raw\20260808 infos allgemein.md, Abschnitt "ki qualitaet idee". Parameterwerte und die Methoden ab "Weitere Methoden" aus denselben Sitzungen vorgeschlagen, nicht bestaetigt. FFT im Browser mit RNBO vom Nutzer am 2026-10-03 bestaetigt. Werte zu RAVE v1 aus specs\wwww-rnbo\raw\rave-rnbo-web.zip, web\model\dummy.json und README.md. Umsetzung in Max/MSP am 2026-10-03 auf Wunsch des Nutzers ergaenzt, Objektnamen aus dem Gedaechtnis, nicht in Max geprueft. Am 2026-10-03 aus specs\wwww-rnbo nach specs\wwww-installation verschoben. Nichts gebaut, nichts gehoert.'
+verification: 'Ziel vom Nutzer im Gespraech am 2026-09-30 und 2026-10-03. Artefakte und die ersten sieben Methoden aus specs\wwww-handy\raw\20260808 infos allgemein.md, Abschnitt "ki qualitaet idee". Parameterwerte und die Methoden ab "Weitere Methoden" aus denselben Sitzungen vorgeschlagen, nicht bestaetigt. FFT im Browser mit RNBO vom Nutzer am 2026-10-03 bestaetigt. Werte zu RAVE v1 aus specs\wwww-handy\raw\rave-rnbo-web.zip, web\model\dummy.json und README.md. Umsetzung in Max/MSP am 2026-10-03 auf Wunsch des Nutzers ergaenzt, Objektnamen aus dem Gedaechtnis, nicht in Max geprueft. Am 2026-10-03 aus specs\wwww-handy nach specs\wwww-installation verschoben. Nichts gebaut, nichts gehoert.'
 updated: 2026-11-04
 ---
 
@@ -28,9 +28,9 @@ Stand 2026-11-04. **Nichts davon ist gebaut oder gehört.**
 
 **Was hier steht:** welche Artefakte Audio-to-Audio-Modelle erzeugen, mit welchen Methoden man sie verstärkt und mit welchen Werten man anfängt. Die Methoden sind allgemein beschrieben. Wie jede in Max/MSP, in RNBO und in Python aussieht, steht in der Tabelle „Umsetzung“.
 
-**Was hier nicht steht:** welches Modell auf welchem Rechner von wwww rechnet. Das regelt `modelle.md`. Wie die Artefakte gemessen werden, steht als Rohmaterial in `specs\wwww-rnbo\raw\20260808 infos allgemein.md` unter „ki qualität idee“.
+**Was hier nicht steht:** welches Modell auf welchem Rechner von wwww rechnet. Das regelt `modelle.md`. Wie die Artefakte gemessen werden, steht als Rohmaterial in `specs\wwww-handy\raw\20260808 infos allgemein.md` unter „ki qualität idee“.
 
-**Verwandt:** `modelle.md` (die Modelle und ihre Rechner), `artefakte-digital.md` (die Artefakte des Digitalen, Aliasing zuerst), `teppich.md` (wohin die Antworten der Modelle gehen), `katalog\patches\` (Eingangsmaterial für RAVE), `specs\wwww-rnbo\raw\rave-rnbo-web.zip` (RAVE v1 im Browser).
+**Verwandt:** `modelle.md` (die Modelle und ihre Rechner), `artefakte-digital.md` (die Artefakte des Digitalen, Aliasing zuerst), `teppich.md` (wohin die Antworten der Modelle gehen), `katalog\patches\` (Eingangsmaterial für RAVE), `specs\wwww-handy\raw\rave-rnbo-web.zip` (RAVE v1 im Browser).
 
 ---
 
@@ -197,7 +197,7 @@ Ein RAVE-Modell ist selbst ein Codec. Die Rundreise durch `nn~` in einer Schleif
 
 ### RAVE im Browser-Prototyp
 
-Werte aus `specs\wwww-rnbo\raw\rave-rnbo-web.zip`, Datei `web\model\dummy.json` und `README.md`:
+Werte aus `specs\wwww-handy\raw\rave-rnbo-web.zip`, Datei `web\model\dummy.json` und `README.md`:
 
 | Was | Wert |
 |---|---|

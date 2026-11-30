@@ -39,7 +39,7 @@ Stand 2026-11-29. **Nichts davon ist gebaut.**
 
 **Was hier nicht steht:** wie Rauschen aus einer Schleife entsteht und wie ein Klang darin versinkt. Das erklärt `learning\max-msp\fdn-6-rauschen-aus-der-schleife.md`, aufbauend auf den Teilen 1 bis 4 derselben Reihe. Verweise wie „Teil 6 §5“ zeigen dorthin. Die Liste aller sieben Teile steht in `fdn.md`.
 
-**Verwandt:** `fdn.md` (das Netz), `modelle.md` (welches Modell wo rechnet), `kommunikation.md` (Handys, Mikrofon, Genelec), `specs\wwww-threejs\steuerung.md` (Gesten, die 12 Punkte), `specs\wwww-main\morphing.md` (das Versinken als gebackene Tabelle; ein Vorschlag).
+**Verwandt:** `fdn.md` (das Netz), `modelle.md` (welches Modell wo rechnet), `kommunikation.md` (Handys, Mikrofon, Genelec), `specs\wwww-handy\steuerung.md` (Gesten, die 12 Punkte), `specs\wwww-main\morphing.md` (das Versinken als gebackene Tabelle; ein Vorschlag).
 
 ---
 
@@ -69,7 +69,7 @@ Stand 2026-11-29. **Nichts davon ist gebaut.**
 | Stimmen | Magenta RT2, AFTER und SA3 antworten auf die Handys. Der Raum kommt in Fängen vom Raummikrofon dazu (`kommunikation.md`). ACE-Step läuft nicht live. | 2026-09-28, geändert 2026-10-15 |
 | Verschlucken | der Teppich verschluckt und umhüllt die Antworten immer wieder | 2026-09-28 |
 | **Erklingen als Echo** | Eine Antwort erklingt nicht trocken, sondern aus dem Netz: als erstes, zweites oder drittes Echo. Hörbar ist nur dieses eine Echo. | 2026-09-29 |
-| **Wahl des Echos** | Die **Hörweite** wählt, welches Echo hörbar wird. Die Besucherin stellt sie mit zwei Fingern ein, indem sie sie auseinander- oder zusammenzieht (`specs\wwww-threejs\steuerung.md`). Eng heißt Echo 1, nah und klar. Weit heißt Echo 3, fern und verändert. Bei gleicher Hörweite kommt dasselbe Echo. | 2026-09-29 |
+| **Wahl des Echos** | Die **Hörweite** wählt, welches Echo hörbar wird. Die Besucherin stellt sie mit zwei Fingern ein, indem sie sie auseinander- oder zusammenzieht (`specs\wwww-handy\steuerung.md`). Eng heißt Echo 1, nah und klar. Weit heißt Echo 3, fern und verändert. Bei gleicher Hörweite kommt dasselbe Echo. | 2026-09-29 |
 | **Wiederkehr** | Danach erklingt sie nur noch im Teppich. Wieder auftauchen kann sie erst, wenn sich die Wolke zurückrechnet, auf dem vierten Lautsprecher. | 2026-09-29, geändert 2026-11-29 |
 | **Wiederkehr, wie Netz A sich erinnert** | Netz A hält im Fenster an, in dem die Antwort ganz in ihrer Stimmen-Leitung lag, und kehrt um. Die Antwort erklingt vorwärts, mit dem Teppich darunter, so wie Netz A sie erinnert. Bei `ε` = 0 klingt sie, wie das Modell sie gemacht hat. Je stärker die Fehler, desto mehr ist erfunden. Bis zum 2026-11-29 stand hier: trocken und unverändert. | 2026-09-29, geändert 2026-11-29 |
 | Maschine | das FDN aus `fdn.md`: Hadamard-Weg, 16 Leitungen, zwei Netze | 2026-09-28, geändert 2026-11-29 |

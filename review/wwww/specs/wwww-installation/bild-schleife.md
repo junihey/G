@@ -32,7 +32,7 @@ Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 
 **Was hier nicht steht:** wer mit wem spricht und welche Steuerströme zwischen Handy, Klang und Bild laufen. Das steht in `kommunikation.md`, „Alle Steuerströme“. Wie die Schnitte klingen, steht in `schnitte.md`. Der Granit-Atlas als Wanderung steht in `granit-projektion.md`.
 
-**Verwandt:** `kommunikation.md` (die drei Schleifen, die Steuerströme), `schnitte.md` (Schnitte in Klang und Bild), `granit-projektion.md` (die Fotos des Atlas als Übergänge), `raum.md` (die drei Bild-Prototypen, die Aktivierung), `aufbau.json` (Beamer V1, Kamera V2, Fläche V3, Bildschirm V4), `specs\wwww-threejs\steuerung.md` („Der Zwilling auf V4“), `specs\wwww-main\kette-entwurf.md` (die Historie am Rand).
+**Verwandt:** `kommunikation.md` (die drei Schleifen, die Steuerströme), `schnitte.md` (Schnitte in Klang und Bild), `granit-projektion.md` (die Fotos des Atlas als Übergänge), `raum.md` (die drei Bild-Prototypen, die Aktivierung), `aufbau.json` (Beamer V1, Kamera V2, Fläche V3, Bildschirm V4), `specs\wwww-handy\steuerung.md` („Der Zwilling auf V4“), `specs\wwww-netz\kette-entwurf.md` (die Historie am Rand).
 
 ---
 
@@ -118,7 +118,7 @@ Was der Beamer zeigt, entsteht aus Schichten. Die Reihenfolge folgt deiner Notiz
 | 6 · **Pixelation** | Das Bild zerfällt in Blöcke. | `jit.gl.pix` |
 | 7 · Feedback | Das zurückgeführte Kamerabild mischt sich dazu. | siehe „Wie das Feedback rechnet“ |
 | 8 · Mapping | Das ganze Bild wird auf die unebene Fläche verteilt, etwa in eine Ecke, als Zellen wie bei Voronoi. | ein verformbares Gitter, eine Entzerrung pro Ebene |
-| Rand | die Historie ☉ ☽, außerhalb des Kamerabilds | `kette-entwurf.md` |
+| Rand | die Historie ☉ ☽, außerhalb des Kamerabilds | `specs\wwww-netz\kette-entwurf.md` |
 
 **Das Mapping steht in deiner Notiz als Layer 1, hier als letzter Schritt.** Technisch kommt es zuletzt: Erst wenn das Bild fertig ist, wird es auf die Form der Fläche verteilt.
 
@@ -445,124 +445,9 @@ Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und brauch
 
 ## Reihenfolge des Baus
 
-Vom Nutzer am 2026-11-30, wie `fdn.md` für den Klang. **Erst läuft die Schleife allein stabil, dann kommt eins nach dem anderen dazu, und jeder Schritt hat einen Test.** Phase 0 bis 7 laufen am PC mit einem Bildschirm, der Beamer kommt in Phase 8.
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „Bild-Schleife“ (`C\CLAUDE.md`, Regel 15).
 
 **Wo die Patches liegen.** Phase 1 bis 3 werden ein eigener Baustein, die Familie `feedback` in `zaehlen\max-bausteine`, mit Datenblatt und Testpatch wie `tiefe`. Die Schleife hat dann eine feste Schnittstelle. `zaehlen\wwww-ausstellung\patch.maxpat` setzt nur noch zusammen, und den öffnet der Startdienst auf dem Mac mini. Die Tests am Bildschirm laufen gegen genau den Baustein, der auch auf den Mac mini geht. Bevor die Familie entsteht, gelten `max-bausteine\CLAUDE.md` und dort „Was ein Baustein sein soll“.
-
-### Phase 0 · Vorbereiten
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 0.1 | C3 an den PC, in OBS Belichtung, Weißabgleich, Gain, Schärfe und HDR auf manuell oder aus | die Werte nach Ab- und Anstecken noch stehen |
-| 0.2 | Stativ, zweiter Bildschirm, die Kamera filmt ihn etwas größer als seinen Rand | das Bild fest steht |
-| 0.3 | ein Foto aus `raw\herz wasserstoff\` wählen und als Bild exportieren | es in `eingaben\` des Bausteins liegt |
-
-### Phase 1 · Der Feedback-Kern, Baustein `feedback`
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 1.1 | `jit.grab` → `jit.gl.pix` → leeres `jit.gl.slab` als Speicher → Fenster im Vollbild, Texturen in `float16`; Vorlage `virilio-kamera` | das Kamerabild im Fenster erscheint |
-| 1.2 | Regler Verstärkung, Nachleuchten, Zoom, Drehung, Farbton, Unschärfe, alle über `jit.slide` | eine Hand vor dem Bildschirm Spuren und Spiralen macht |
-| 1.3 | weicher Begrenzer `tanh`, Taste zum Zurücksetzen | Weiß nicht kleben bleibt und die Taste das Bild leert |
-| 1.4 | Startwerte einstellen, dann je einen Regler über die Grenze schieben | die Grenze zwischen Erlöschen und Muster bekannt ist |
-| 1.5 | höchstens drei Blitze pro Sekunde, über einen zeitlichen Glättungsfilter | ein Flackertest darunter bleibt |
-
-### Phase 2 · Einmessen, Baustein `feedback`
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 2.1 | Blink-Test | die Umlaufzeit in Bildern und ms feststeht |
-| 2.2 | Entzerrung: Schachbrett, Homografie einmal rechnen, in Jitter anwenden | bei Zoom 1 und Drehung 0 das Bild stillsteht |
-| 2.3 | Grautöne einmessen, daraus eine Tabelle | Verstärkung 1 ein gleichbleibendes Bild hält |
-| 2.4 | gegen Moiré 0,5–1 Pixel Unschärfe vor der Rechnung | keine Wellenmuster bleiben |
-
-### Phase 3 · Die Schichten einzeln, Baustein `feedback` mit `tiefe` und `vektorfiguren`
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 3.1 | Material: das Foto auf `jit.geom` nach `raw\jitter\jit.geom aus videoplane\jit.geom.crop5.maxhelp` | das Foto ein Körper ist, den man zuschneiden und drehen kann |
-| 3.2 | Formen aus `vektorfiguren`; SAM-3-Masken nur offline, nur falls nötig | die Formen einzeln ansprechbar sind |
-| 3.3 | Effekt der Formen, Wechsel in den Vordergrund | ein Regler sie bewegt |
-| 3.4 | Shade: `jit.gl.light` mit Schatten, das Objekt unsichtbar | nur der Schatten bleibt; sonst Schatten als eigene Textur |
-| 3.5 | Tiefe mit dem Ersatz-Verlauf; eine echte Depth Map erst nach gemessener Downloadgröße | Nebel und Unschärfe dem Verlauf folgen |
-| 3.6 | Pixelation | ein Regler die Blockgröße ändert |
-| 3.7 | das Kamerabild an drei Stellen einmischen, A, B, C, je 10 Minuten | die Lage des Feedbacks entschieden ist |
-| 3.8 | Umschalter für die Reihenfolge der mittleren Schichten | ein Befehl Tiefe und Pixelation tauscht |
-| 3.9 | Mapping als letzter Schritt, zuerst eine Entzerrung pro Fläche | das Bild auf eine schräge Fläche passt |
-| 3.10 | Historie am Rand, außerhalb des Kamerabilds | sie nicht durch die Schleife läuft |
-
-### Phase 4 · Menschen erkennen
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 4.1 | Bild-Anteil: Kamerabild minus gesendetes Bild von vor N Bildern, N aus dem Blink-Test | er bei Menschen steigt, beim Feedback nicht |
-| 4.2 | `jit.vis.body`, etwa 5 Durchgänge pro Sekunde, Gegenprobe mit dem Bild-Anteil | „jemand ist da“ auch dann stimmt, wenn das Feedback Menschen wiederholt |
-| 4.3 | `jit.vis.bgsubtract`: Maske entzerren, als Schatten in Shade | der digitale Schatten dort liegt, wo der Mensch steht |
-| 4.4 | Last der Grafikkarte messen, mit Log | die Bildrate über dem Ziel bleibt |
-
-### Phase 5 · Schnitte
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 5.1 | Zurücksetzen: Schwarz in ms, Speicher leeren, Kamera filmt weiter | das Bild aus dem Raum neu wächst |
-| 5.2 | jedes Schwarz misst Raumlicht und das Bild des leeren Raums | beide Werte bei jedem Schnitt neu kommen |
-| 5.3 | Leiter: ein Beamerbild, 80 ms, 3,33 s, zuerst über Testknöpfe | die drei Stufen unterscheidbar sind |
-| 5.4 | Streifen: Aktionen der letzten 10 s zählen | vier Aktionen vier Streifen geben |
-| 5.5 | Bild-Anteil als Kamera-Aktion, mit Hysterese | Durchlaufen schneidet, das Feedback nicht |
-| 5.6 | Schichten tauschen beim Atemzug | der Tausch im Schwarz unsichtbar bleibt |
-| 5.7 | ohne Aktion setzt Jitter selbst ein Schwarz, etwa einmal pro Minute | die Messung im leeren Raum weiterläuft |
-
-### Phase 6 · Halten
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 6.1 | Standbild: Speicher, Regler und Masken frieren ein | das Bild steht und echte Schatten darüber laufen |
-| 6.2 | Fänge alle 3,33 s, nur wenn der Bild-Anteil jemanden zeigt | ein digitaler Abdruck zurückbleibt |
-| 6.3 | Test der Fanglänge: ein Beamerbild, 80 ms, einige hundert ms | eine Länge gewählt ist |
-| 6.4 | Nachleuchten pro Fang | das Bild nicht volläuft |
-
-### Phase 7 · Steuerströme
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 7.1 | OSC-Eingang mit den Adressen aus `kommunikation.md`, zuerst mit Testwerten | Werte ankommen |
-| 7.2 | eine Reihe `[toggle]`, einer pro Strom aus „Was die Regler bewegt“ | jeder Strom einzeln schaltbar ist |
-| 7.3 | erste Fassung: Raum-Anteil, Nachhallzeit, Echolot | alle drei zugleich laufen und die Schleife stabil bleibt |
-| 7.4 | die übrigen Ströme einzeln dazu, je mit kurzem Test | jeder für sich sichtbar wirkt |
-| 7.5 | „Lauschen gewinnt“ | Drehen und Lauschen zugleich auf 0 gehen |
-| 7.6 | Halten an den Kollaps aus dem Klang-Patch koppeln | der Kollaps das Standbild auslöst |
-
-### Phase 8 · Beamer und Wand
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 8.1 | Flackertest: 2 ms, 16,7 ms, 33,3 ms, dann 50 Hz mit 20 ms | keine Streifen; sonst anderer Beamer oder C3-234 |
-| 8.2 | Beamer: dynamischer Kontrast und Auto-Iris aus | die Helligkeit fest bleibt |
-| 8.3 | Objektiv der C3 nach Abstand und Fläche | die Fläche das Kamerabild füllt |
-| 8.4 | Phase 2 an der Wand wiederholen | Umlaufzeit, Entzerrung und Grautöne für die Wand stehen |
-| 8.5 | Tageslicht, Stufe 1: Blende oder Graufilter | Verstärkung 1 stabil steht |
-| 8.6 | Tageslicht, Stufe 2: langsames Nachregeln aus den Schnitten | das Bild über Stunden gleich lebt |
-| 8.7 | echter und digitaler Schatten: decken oder versetzen | entschieden |
-| 8.8 | Variante wählen; Mapping mit Voronoi oder in die Ecke | die Variante steht |
-
-### Phase 9 · Mac mini
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 9.1 | Patch nach `wwww-ausstellung`, über git auf den Mac (`specs\mac-mini\einrichtung.md`, Phase 7) | Max ihn als `exhib` öffnet |
-| 9.2 | `jit.vis.*` mit `@engine apple`, Kamera am Mac | Bild und Erkennung laufen |
-| 9.3 | Lasttest aus `handoffs\2026-10-16-wwww-prototyp-mac-last.md`, 30 Minuten neben RT2 | Bildrate und Klang halten |
-| 9.4 | echte Handys statt Testwerten | eine Geste sichtbar wirkt |
-| 9.5 | Neustart nach Stromausfall | der Patch ohne Zutun startet |
-
-### Phase 10 · Vor Ort
-
-| # | Schritt | Fertig, wenn |
-|---|---|---|
-| 10.1 | Aufstellung wählen, Fläche messen | Beamer, Kamera und Fläche stehen |
-| 10.2 | Phase 2 und Stufe 1 gegen das Tageslicht wiederholen | die Schleife stabil läuft |
-| 10.3 | Schwellen von Bild-Anteil und `jit.vis.body` | Vorbeigehen außerhalb nichts auslöst |
-| 10.4 | einen Tag laufen lassen, mit Log | morgens, mittags und abends gleich gut |
 
 ## Was für den Bau gilt
 
