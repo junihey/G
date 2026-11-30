@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, jitter, bild-schleife, kamera, beamer]
 created: 2026-11-30
 topic: 'Die Bild-Schleife von wwww -- Beamer, Wand, Kurokesu C3 und Jitter auf dem Mac mini: was das Bild zeigt, wie das Feedback rechnet, wie die Kamera Menschen erkennt und was vor dem Bau getestet wird'
-verification: 'Im Gespraech am 2026-11-30 entwickelt. "Vom Nutzer" sind Entscheidungen aus diesem Gespraech und aus raw\20260810 info.md. Kette, Startwerte und Kamera-Regeln aus der Recherche zum Video-Feedback in zaehlen\quellen\input\, nicht nachgeprueft. Daten von C3 und ViewSonic aus den Handbuechern in katalog\dateien\geraete\. Objekte jit.vis.* aus den Referenzseiten des Pakets Vision in Documents\Max 9\Packages\Vision\docs\. Bild-Anteil, Schnitte als Messung, Speicherrechnung und Kollaps im Bild von Claude vorgeschlagen. Nichts gebaut, nichts gemessen, nichts gesehen.'
+verification: 'Im Gespraech am 2026-11-30 entwickelt. "Vom Nutzer" sind Entscheidungen aus diesem Gespraech und aus raw\20260810 info.md. Kette, Startwerte und Kamera-Regeln aus der Recherche zum Video-Feedback, seit 2026-11-30 in raw\, nicht nachgeprueft. Wandernde Schichten, zwei Schatten und der erste Test am Bildschirm am 2026-11-30 ergaenzt. Daten von C3 und ViewSonic aus den Handbuechern in katalog\dateien\geraete\. Objekte jit.vis.* aus den Referenzseiten des Pakets Vision in Documents\Max 9\Packages\Vision\docs\. Bild-Anteil, Schnitte als Messung, Speicherrechnung und Kollaps im Bild von Claude vorgeschlagen. Nichts gebaut, nichts gemessen, nichts gesehen.'
 ---
 
 # Bild-Schleife — Beamer, Wand, Kamera und Jitter
@@ -41,11 +41,11 @@ Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 | Quelle | Was übernommen wird |
 |---|---|
 | `raw\20260810 info.md`, deine erste Notiz | Feedback digital und analog mit der C3, Presets nach Themen, eine 3D-Fläche mit `jit.geom`, Mapping mit Voronoi, die Layer Voronoi · Konzept · Feedback, die Konzepte Shade und Pixelation |
-| `zaehlen\quellen\input\compass_artifact_wf-21dbd8b7-…_text_markdown video feedback.md`, die Recherche zum Video-Feedback | das Modell der Schleife, die Kette, die Startwerte, Automatiken aus, Belichtung zum Takt des Beamers, Blink-Test, Homografie, photometrische Kalibrierung, Moiré |
+| `raw\20261021 video-feedback recherche.md`, die Recherche zum Video-Feedback | das Modell der Schleife, die Kette, die Startwerte, Automatiken aus, Belichtung zum Takt des Beamers, Blink-Test, Homografie, photometrische Kalibrierung, Moiré; dazu Kaleidoskop, Keys, Turing-Muster, Verzerrung und Pixelraster-Fraktale als Möglichkeiten |
 | `zaehlen\virilio-kamera` | ein laufender Jitter-Patch mit der C3: alles in einem `jit.gl.pix`, das Nachbild als Textur, die ins nächste Bild zurückläuft, `float16` statt 8 Bit, die Sperre gegen die virtuelle Kamera von OBS |
 | `zaehlen\max-bausteine\tiefe` | `tiefe.linien`, `.licht`, `.nebel`, `.unschaerfe` auf Foto und Depth Map |
 | `zaehlen\max-bausteine\vektorfiguren` | Flächen, Linien und Punkte von Hand über ein Foto gelegt, mit Überblendung zwischen zwei Ständen |
-| `Desktop\E in C importieren\OEß Äther O Niere\Neuer Ordner (2)\Neuer Ordner\volume passes and jit.gl.videoplane to jit.geom\jit.geom.crop5.maxhelp` | Fotos als Textur auf einer Fläche aus `jit.geom` |
+| `raw\jitter\jit.geom aus videoplane\`, vor allem `jit.geom.crop5.maxhelp` | ein Foto wird zu einem Körper, den man zuschneiden und drehen kann; siehe „Die Schichten des Bilds“ |
 | Paket Vision in Max 9 | `jit.vis.body`, `jit.vis.bgsubtract`, `jit.vis.segment` |
 | `zaehlen\sam3-osc` | Masken per Textprompt, nur offline |
 
@@ -108,7 +108,7 @@ Was der Beamer zeigt, entsteht aus Schichten. Die Reihenfolge folgt deiner Notiz
 
 | Schicht | Was sie tut | Womit |
 |---|---|---|
-| 1 · Material | Fotos aus der Veröffentlichung „Herz Wasserstoff“ liegen als Textur auf einer 3D-Fläche. | `jit.geom`, Vorlage `jit.geom.crop5.maxhelp` |
+| 1 · Material | Fotos aus der Veröffentlichung „Herz Wasserstoff“ (`raw\herz wasserstoff\`) liegen als Textur auf einer 3D-Fläche. | `jit.geom`, Vorlage `raw\jitter\jit.geom aus videoplane\jit.geom.crop5.maxhelp` |
 | 2 · Formen | In den Fotos werden Flächen angelegt oder Formen gefunden. | `vektorfiguren` von Hand; Masken von SAM 3, offline vorab gerechnet |
 | 3 · Effekt der Formen | Die Formen werden verändert oder wechseln in einen Vordergrund. | Jitter |
 | 4 · **Shade** | Im Vordergrund sind die Formen unsichtbar. Nur eine Lichtquelle wirft ihren Schatten auf das Bild. Die Schatten der Menschen kommen dazu, aus den Masken von `jit.vis.bgsubtract`. | `jit.gl.light` mit Schatten, ungeprüft |
@@ -119,6 +119,33 @@ Was der Beamer zeigt, entsteht aus Schichten. Die Reihenfolge folgt deiner Notiz
 | Rand | die Historie ☉ ☽, außerhalb des Kamerabilds | `kette-entwurf.md` |
 
 **Das Mapping steht in deiner Notiz als Layer 1, hier als letzter Schritt.** Technisch kommt es zuletzt: Erst wenn das Bild fertig ist, wird es auf die Form der Fläche verteilt.
+
+### Schicht 1: wie ein Foto zum Körper wird
+
+`jit.geom.crop5.maxhelp` zeigt den Weg in fünf Schritten:
+
+1. Das Foto liegt auf einer Fläche, `jit.gl.videoplane @matrixoutput 1`.
+2. Die Fläche wird zu Geometrie, `jit.geom.togeom`.
+3. Die Geometrie wird zugeschnitten, `jit.geom.crop`.
+4. Sie wird skaliert und gedreht, `jit.geom.xform`.
+5. Sie wird als Netz gezeichnet, `jit.geom.tomesh` → `jit.gl.mesh`. Ein `jit.gl.node @capture 1` fängt das Ergebnis als Textur.
+
+Das Foto ist danach kein flaches Bild mehr, sondern ein Körper. Man kann ihn beschneiden, im Raum drehen und von einem Licht beleuchten lassen. Darauf baut Shade auf.
+
+### Die Schichten dürfen wandern
+
+Vorgeschlagen am 2026-11-30. **Material bleibt unten, Mapping bleibt oben.** Material trägt alles andere. Mapping verteilt das fertige Bild auf die Fläche. Die Schichten dazwischen dürfen die Reihenfolge tauschen.
+
+**Ein Beispiel, Tiefe und Pixelation:**
+
+| Reihenfolge | Was man sieht |
+|---|---|
+| erst Tiefe, dann Pixelation | Nebel und Licht werden mitverpixelt. Das ganze Bild zerfällt in Blöcke. |
+| erst Pixelation, dann Tiefe | Die Blöcke stehen, Nebel und Unschärfe legen sich weich darüber. In der Ferne verschwimmen die Blöcke. |
+
+**Am stärksten wirkt die Lage des Feedbacks.** Liegt es unter der Pixelation, laufen die Pixelblöcke durch die Schleife. Laut Recherche entstehen dann eigene Fraktale aus dem Pixelraster, etwa Sierpinski-Dreiecke.
+
+**Getauscht wird bei einem Schnitt.** Ein harter Tausch ließe das Bild springen. Im Schwarz eines Schnitts sieht man den Sprung nicht, und danach wächst das Bild in der neuen Ordnung. Wann genau getauscht wird, ist offen.
 
 **Die Formen in den Fotos findet nicht `jit.vis.segment`.** Das Objekt ist auf Menschen trainiert: Person, Haut, Haare, Kleidung. In Fotos einer Publikation findet es kaum etwas. Die Formen kommen deshalb aus `vektorfiguren` oder aus SAM 3.
 
@@ -150,6 +177,19 @@ In Jitter: `jit.grab` → `jit.gl.pix` → leeres `jit.gl.slab` als Speicher →
 | Farbton | 1–3° pro Bild | Farben wandern |
 | Unschärfe | 1–3 Pixel | weiche Flecken; zu viel macht alles grau |
 | Verstärkung | knapp um 1 | Grenze zwischen Erlöschen und Muster |
+
+### Weitere Mittel aus der Recherche
+
+Nicht gewählt, als Möglichkeiten festgehalten. Die Recherche empfiehlt, sie nacheinander dazuzunehmen und immer nur einen Regler über die Grenze zu schieben.
+
+| Mittel | Was es tut | Was man sieht |
+|---|---|---|
+| **Kaleidoskop** | Das Bild wird in N Segmente geteilt, jedes zweite gespiegelt. | Die Schleife erzwingt Symmetrie, es entstehen stabile, mandalaartige Muster. Vorschlag: als Grundzustand, mit jeder Aktion verschiebt sich die Spiegelachse, mit den Streifen der Schnitte vervielfacht sie sich. So zeigt das Bild, was `aufbau.json` als Grundbedingung nennt: Symmetrie, die bricht, bis alles wie im Kaleidoskop zersplittert. |
+| **Turing-Muster** | Unschärfe und Schärfen zugleich im Rücklauf, als Differenz zweier Unschärfen | Flecken und Streifen wie auf einem Tierfell. Zu viel Unschärfe macht alles grau. |
+| **Keys** | Nur helle oder nur bestimmte Farben laufen zurück. | Teile des Bilds leben weiter, der Rest erlischt. |
+| **Verzerrung** | Jedes Pixel wird um ein Rauschen oder um das Bild selbst verschoben. | Flüssiges, marmorartiges Fließen |
+| **Pixelraster-Fraktale** | Digitaler Zoom ohne Glätten, das Zentrum zwischen den Pixeln verschoben | Sierpinski-Dreiecke, Koch-Schneeflocken |
+| **Bewegung zurückführen** | Nur was sich ändert, läuft zurück. | Das Bild blüht bei Interaktion auf und erlischt in Ruhe. |
 
 **Alle Regler werden geglättet,** etwa mit `jit.slide`. Ein Sprung im Zoom oder in der Verstärkung wirft die Schleife in einen ganz anderen Zustand.
 
@@ -222,7 +262,7 @@ wwww hat keinen dunklen Raum. Das hat zwei Folgen.
 
 ### Jeder Schnitt ist eine Messung
 
-Bei jedem Schnitt zeigt der Beamer Schwarz (`schnitte.md`). Die Kamera sieht in diesem Moment die Wand ohne Projektion: nur Raumlicht und Menschen. Daraus kommen zwei Werte:
+Bei jedem Schnitt zeigt der Beamer Schwarz, der Speicher wird geleert, und die Kamera filmt weiter: das Zurücksetzen aus `schnitte.md`. Die Kamera sieht in diesem Moment die Wand ohne Projektion: nur Raumlicht und Menschen. Pausierte sie, wie früher beim Vergessen, gäbe es nichts zu messen. Daraus kommen zwei Werte:
 
 - **das Raumlicht,** für die zweite Stufe oben;
 - **das Bild des leeren Raums,** gegen das der Bild-Anteil rechnet.
@@ -271,6 +311,12 @@ Der Bild-Anteil ist ein Durchgang in `jit.gl.pix` und kostet fast nichts.
 
 `jit.vis.bgsubtract` gibt eine Maske aus: 255, wo eine Person ist, 0 sonst. Diese Maske wird in Schicht 4 zum Schatten. Die Menschen im Raum erscheinen so als Schatten im Bild, neben den Schatten der Formen aus den Fotos.
 
+**Die Maske wird entzerrt.** Sie kommt aus dem Kamerabild und braucht dieselbe Homografie wie das Feedback. Sonst liegt der Schatten im Bild neben dem Menschen.
+
+**Vor dem Beamer gibt es zwei Schatten.** Der Mensch wirft einen echten Schatten, weil er im Licht steht. Die Maske erzeugt einen zweiten im Bild. Ohne Absicht liegen beide leicht versetzt. Das passt zu „man sieht sich doppelt“ (`aufbau.json`, Konzept), muss aber entschieden werden: beide decken sich, oder der digitale Schatten wird bewusst versetzt, als Abbild. Offen.
+
+**Vor einem Bildschirm gibt es keinen echten Schatten.** Ein Bildschirm leuchtet selbst, ein Mensch davor verdeckt ihn nur. Dort gibt es nur den Schatten aus der Maske.
+
 ## Zeit im Kreis
 
 Alles im Kreis kostet Zeit: Die Kamera belichtet, der USB-Bus überträgt, Jitter rechnet, der Beamer zeigt das Bild. Die Recherche schätzt 3 bis 6 Bilder, gemessen ist nichts.
@@ -283,7 +329,11 @@ Alles im Kreis kostet Zeit: Die Kamera belichtet, der USB-Bus überträgt, Jitte
 
 ## Der Kollaps im Bild
 
-Ein Vorschlag, eingetragen in `kommunikation.md`, „Alle Steuerströme“. Der Kollaps im Teppich hat vier Zustände (`fdn.md`, „Kollaps“). Jeder bekommt ein Gegenstück im Bild:
+Ein Vorschlag, eingetragen in `kommunikation.md`, „Alle Steuerströme“.
+
+**Warum:** Die Liste der Steuerströme zeigt, dass vom Klang zum Bild fast nichts läuft. Klang und Bild leben nebeneinander. Der Kollaps ist das größte Ereignis im Teppich, und seine vier Zustände haben genaue Gegenstücke in einer Feedback-Schleife. Dazu kommt der Inhalt: Netz A ist „die Zeit“ (`teppich.md`), eine Erinnerung, die nicht ganz stimmt. Ein Bild, das rückwärts läuft und dabei verfälscht ist, zeigt dasselbe. Sollen Klang und Bild getrennt bleiben, fällt der Vorschlag weg.
+
+Der Kollaps im Teppich hat vier Zustände (`fdn.md`, „Kollaps“). Jeder bekommt ein Gegenstück im Bild:
 
 | Teppich | Bild |
 |---|---|
@@ -295,6 +345,27 @@ Ein Vorschlag, eingetragen in `kommunikation.md`, „Alle Steuerströme“. Der 
 **Der Speicher dafür ist knapp.** Netz A läuft minutenlang zurück. Ein Bild pro Atemzug (3,33 s) über 5 Minuten sind 90 Bilder. Bei 960 × 540 und 8 Bit sind das rund 190 MB, bei 1920 × 1080 rund 750 MB. Gerechnet, nicht gemessen.
 
 ## Was getestet wird
+
+### Der erste Test: am Bildschirm, ohne Beamer
+
+Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und braucht nur, was schon da ist.
+
+**Aufbau am PC:** Max 9, die C3 auf einem Stativ, ein beliebiger zweiter Bildschirm. Das Jitter-Fenster läuft im Vollbild auf diesem Bildschirm. Die Kamera filmt den Bildschirm etwas größer als seinen Rand. Eine Person kann zwischen Kamera und Bildschirm treten.
+
+**Ablauf:**
+
+1. **Automatiken aus,** über OBS. Die C3 ab- und wieder anstecken, prüfen, ob die Werte bleiben.
+2. **Den Stapel bauen:** ein Foto aus `raw\herz wasserstoff\` auf `jit.geom` nach `crop5`, Formen aus `vektorfiguren`, Shade, Tiefe, Pixelation. Für die Tiefe fehlt eine Depth Map, Depth Anything V2 ist nicht geladen. Vor einem Download wird seine Größe gemessen. Bis dahin reicht der Ersatz-Verlauf aus `tiefe.quelle`.
+3. **Das Feedback dazu:** `jit.grab` → Entzerrung → Mischung mit dem Speicher, mit den Startwerten oben.
+4. **Das Kamerabild an drei Stellen einmischen,** je 10 Minuten: A über allem, B unter Tiefe und Pixelation, C nur unter Pixelation.
+5. **Eine Person tritt dazwischen.** `jit.vis.bgsubtract` macht ihre Maske, die in Shade als Schatten erscheint.
+6. **Nebenbei messen:** der Blink-Test mit dem Bildschirm, und ein erster Bild-Anteil.
+
+**Was er beantwortet:** ob die Schichten tragen; wo das Kamerabild hingehört; wie die Schatten aus den Masken wirken; ob die Automatik ausbleibt; eine erste Umlaufzeit, noch ohne die Verzögerung des Beamers; ob der Bild-Anteil den Menschen vom Feedback trennt.
+
+**Was er nicht beantwortet:** Flackern mit DLP, Tageslicht auf einer Wand, echte Schatten. Ein Bildschirm leuchtet selbst, ein Mensch davor wirft keinen Schatten darauf.
+
+### Alle Tests
 
 | Test | Wann | Was er entscheidet |
 |---|---|---|
@@ -324,4 +395,7 @@ Ein Vorschlag, eingetragen in `kommunikation.md`, „Alle Steuerströme“. Der 
 - Welche Regler an Handys, Mikrofon und Kamera hängen. Die Vorschläge stehen in `kommunikation.md`.
 - Ob der Granit-Atlas eine Schicht ist oder die ganze Projektion.
 - Ob der Kollaps im Bild gebaut wird.
+- Wann die Schichten wandern, und welche.
+- Ob echter und digitaler Schatten sich decken oder versetzt sind.
+- Ob das Kaleidoskop der Grundzustand des Feedbacks wird.
 - Welcher Streifen bei mehreren Aktionen pausiert (`schnitte.md`, „Offen“). Mit dem Bild-Anteil weiß die Kamera, wo die Bewegung war.

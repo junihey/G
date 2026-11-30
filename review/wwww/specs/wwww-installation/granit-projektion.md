@@ -26,7 +26,7 @@ Stand 2026-10-29. **Nichts davon ist gebaut.**
 
 **Was hier nicht steht:** was im Atlas steht. Das steht in `zaehlen\granit-atlas\README.md` und `recherche\DATENMODELL.md` dort. Die Bausteine für die Tiefe stehen in `zaehlen\max-bausteine\tiefe\README.md`.
 
-**Verwandt:** `kommunikation.md` (die Bild-Schleife), `schnitte.md` (harte Schnitte und ihre Längen), `aufbau.json` (Beamer V1, Projektionsfläche V3).
+**Verwandt:** `bild-schleife.md` (die Schichten der Projektion, seit 2026-11-30), `kommunikation.md` (die Bild-Schleife), `schnitte.md` (harte Schnitte und ihre Längen), `aufbau.json` (Beamer V1, Projektionsfläche V3).
 
 ---
 

@@ -90,7 +90,7 @@ Etwas ist doppelt, die Dopplung bricht, und der Bruch vervielfacht sich. Die Not
 - **Das Stillhalten:** Beim Stillhalten werden die Bilder gleich. Gegenläufig wäre `V4` also nur in der Bewegung.
 - **Das Ziel:** Heute setzt ein ☽ das Ziel von `V4`. Es müsste feststehen, ob der Raum oder `M1` gerade führt.
 
-**Schwarz im Beamer als Nigredo, eine Lesart von Claude.** Beim Schnitt pausiert die Kamera, der Beamer zeigt Schwarz, und danach baut sich das Feedback über Sekunden neu auf (`specs\wwww-installation\schnitte.md`). Das ist die Nigredo im Bild: Aus dem Schwarzen entsteht das Bild neu.
+**Schwarz im Beamer als Nigredo, eine Lesart von Claude.** Beim Schnitt zeigt der Beamer Schwarz, der Speicher in Jitter wird geleert, die Kamera schaut weiter, und danach wächst das Feedback über Sekunden aus dem Raum neu (`specs\wwww-installation\schnitte.md`, seit 2026-11-30). Das ist die Nigredo im Bild: Aus dem Schwarzen entsteht das Bild neu.
 
 ## Die Arbeit als Übergang und Verwandlung
 

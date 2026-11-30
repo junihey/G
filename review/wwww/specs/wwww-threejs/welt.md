@@ -228,11 +228,15 @@ Vom Nutzer am 2026-11-26: „wie beim bewegen das aliasing kommt, ist es beim st
 
 ## Was offen ist
 
-- **Für die Installation:** was der Bildschirm V4 vom Schnatz und von den Mikroräumen zeigt, und welche Schnitte zu Schnatz, Ebene und Mikroraum gehören (`schnitte.md`).
-- **Später vielleicht:** ein farbiger Hof um jede Arbeit, in ihrer Hauptfarbe. Als Hinweis auf Mikroräume ein leiser Ton im Wind beim Vorbeifliegen (Helmholtz-Resonanz) oder frühe Reflexionen nahe der Stelle. Die stehende Lemniskatenfläche als Schacht des Aufstiegs.
-- **Vorerst nicht ausprobieren:** der Friedhof der Formen im Nebel, der zähe Zwischenraum.
-- **Erst ein Lauf zeigt:** ob die tiefsten Stellen der Tiefenkarte sinnvolle Räume sind, ob das Flimmern unter die Blitz-Grenze fällt.
-- **Die OpenUtau-Samples** gibt es noch nicht.
+- **W1 · Für die Installation:** was der Bildschirm V4 vom Schnatz und von den Mikroräumen zeigt, und welche Schnitte zu Schnatz, Ebene und Mikroraum gehören (`schnitte.md`).
+- **W2 · Später vielleicht:** ein farbiger Hof um jede Arbeit, in ihrer Hauptfarbe. Als Hinweis auf Mikroräume ein leiser Ton im Wind beim Vorbeifliegen (Helmholtz-Resonanz) oder frühe Reflexionen nahe der Stelle. Die stehende Lemniskatenfläche als Schacht des Aufstiegs.
+- **W3 · Vorerst nicht ausprobieren:** der Friedhof der Formen im Nebel, der zähe Zwischenraum.
+- **W4 · Erst ein Lauf zeigt:** ob die tiefsten Stellen der Tiefenkarte sinnvolle Räume sind, ob das Flimmern unter die Blitz-Grenze fällt.
+- **W5 · Die OpenUtau-Samples** gibt es noch nicht. Singen lässt sie der Baustein `gesang` in `zaehlen\max-bausteine\gesang\`, seit dem 30.11.2026 mit einem Regler pro Regel der Umschrift.
+- **W6 · Welche Stimmen** den ganzen Text singen, ist nicht entschieden.
+- **W7 · Alle 40 Gedichte** singen lassen, eine WAV pro Vers.
+- **W8 · Die Aufnahmen über den umgebauten Multiverb:** Effekte PTR, R-DDL-L, T-DDL und GAT, je drei Stellungen des Potis, Dateien wie `<stück>-<vers>__<effekt>__poti-<n>.wav`, die Stellung des Potis notieren.
+- **W9 · Eine Zeile in „Sein Klang“** über das Singen mit `gesang` und die Aufnahmen über den Multiverb. Claude schreibt sie erst nach dem Ja des Nutzers.
 
 ## Quellen
 
