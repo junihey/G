@@ -1,14 +1,14 @@
 ---
 tags: [spec, wwww-performance, raum, panner]
 created: 2026-11-13
-updated: 2026-11-26
+updated: 2026-11-30
 topic: 'Der Panner des Mix-Patch -- Bahnen erzeugen die Bewegung, DBAP rendert sie auf vier Lautsprecher, ein Raum-Platz pro Spieler mit acht Reglern pro Stimme'
 verification: 'Vom Nutzer am 2026-11-13 festgelegt: Der Panner soll saemtliche Bewegungen aus raw\Raeumlicher Klang - Stereo und Mehrkanal.md ermoeglichen, die Heimat bleibt wie in Max (Yoga OUT 1, Saxophon OUT 2, Peter OUT 3). Am 2026-11-14: vier Lautsprecher mit OUT 4 hinter dem Organ Drive, Raeume frei eintragbar, und alle Vorschlaege von Claude bestaetigt. Dabei verworfen: das Rendern im Mixer Eingaenge, der Raum-Platz behaelt den Ton. Nichts gebaut, nichts gehoert. Am 2026-11-26: das Lightpad am Mix-Patch, allgemein ueber einen zweiten Modulations-Mixer auf die Raum-Plaetze, drei Finger mit je fuenf Werten, die Belegung erst nach Stufe 5: vom Nutzer festgelegt, von Claude vorgeschlagen. Abschnitt Woraus gebaut wird am selben Tag aus den Angaben dieser Spec zusammengestellt.'
 ---
 
 # Raum — der Panner des Mix-Patch
 
-Stand 2026-11-14. **Bestätigt. Gebaut ist Stufe 1:** der Raum-Platz Saxophon mit fester Position, `raeume.json` und die Raumwahl, gemessen am 2026-11-14, nicht gehört. Stand in `zaehlen\wwww-performance\mix\README.md`. Schritt B7 in `handoffs\2026-11-14-wwww-performance-raum.md`.
+Stand 2026-11-30. **Bestätigt. Gebaut sind Stufe 1 und 2:** der Raum-Platz Saxophon, `raeume.json` und die Raumwahl seit 2026-11-14; seit 2026-11-30 die elf Bahnen mit Tempo, Weite und Zittern (`max-bausteine` `371a3c0`), lautlos geprüft, nicht in Echtzeit, nicht gehört. Stand in `zaehlen\wwww-performance\mix\README.md`. Schritt B7 in `handoffs\2026-11-14-wwww-performance-raum.md`.
 
 > [!abstract] Bewegung erzeugen ist nicht Bewegung rendern
 > Jede Stimme hat eine Bahn, die ihre Position rechnet, und einen Antrieb, der die Bahn bewegt. DBAP macht aus der Position die Pegel für vier Lautsprecher: die drei Genelec und den des Geists hinter dem Organ Drive. Nähe und Breite färben die Stimme dazu. Ein Raum-Platz pro Spieler trägt zwei Stimmen mit je acht Platz-Reglern.
@@ -146,17 +146,17 @@ Ein Modul `raum` mit einem `gen~` pro Stimme. Darin rechnet die Bahn die Positio
 **Baustufen:**
 
 1. DBAP, `raeume.json` mit einem Raum und die Raumwahl, dazu der Weg zu den vier Lautsprechern, mit fester Position. Prüfen: Eine Stimme auf Weite 0 klingt nur aus ihrer Heimat.
-2. Bahnen Kreis, Pendel, Zufallsweg, dazu Tempo, Weite und Zittern.
+2. Bahnen Kreis, Pendel, Zufallsweg, dazu Tempo, Weite und Zittern. Am 2026-11-30 vom Nutzer erweitert um die Bahnen aus Stufe 5.
 3. Sprünge, Signal folgen, Bass auf alle.
 4. Nähe und Breite, mit dem Anteil für den Hall.
-5. Die übrigen Bahnen: Ellipse, Spirale, Lissajous, 1/f, Lorenz, Easing, LFO. Dazu Doppler.
+5. ~~Die übrigen Bahnen: Ellipse, Spirale, Lissajous, 1/f, Lorenz, Easing, LFO.~~ Seit 2026-11-30 in Stufe 2. Dazu Doppler, er bleibt hier, weil er zu Nähe gehört.
 
 Nach jeder Stufe zeigt die Wache die Rechenlast. Drei Raum-Plätze mit sechs `gen~` kommen zu Spitzen, die im Leerlauf schon bei 89 % liegen.
 
 ## Offen
 
 - **Die Maße des ersten Raums.** Bis sie gemessen sind, rechnet der Panner mit dem Beispiel aus „Die Räume“.
-- **Welche Bahnen auf Regler 2 liegen**, und in welcher Reihenfolge.
+- **Welche Bahnen auf Regler 2 liegen**, und in welcher Reihenfolge. Vorschlag von Claude, gebaut am 2026-11-30, nicht entschieden: alle elf in Stufen, von ruhig nach wild (steht, Pendel, Kreis, Ellipse, Spirale, Lissajous, Punkte, Zufallsweg, 1/f, Lorenz, LFO). Die Liste im Feld steht noch aus. Dazu die Form: Jede Bahn beginnt an der Heimat und bleibt im Raum, Weite reicht bis zum fernsten Lautsprecher (`max-bausteine\raum\README.md`, „Stufe 2“).
 - **Ob die Bewegungen aus „Die Stimmen im Raum“ als Presets mitkommen**, etwa Peter 2 mit Sprüngen am Anschlag, Yoga 1 langsam über 16 s mit Zittern.
 - **Welcher Wert des Lightpads welchen Regler stellt**, je Preset. Entschieden wird nach Stufe 5, wenn alle Regler des Moduls `raum` gebaut sind. Vorher müssen die Namen der Ziele des Modulations-Mixers aus `modulation.js` nach `modulation.json`, sonst gibt es keinen zweiten mit eigenen Zielen.
 
