@@ -297,6 +297,7 @@ Die vier Orte, an denen gerechnet wird:
 | Von | Nach | Was | Stand | Wo |
 |---|---|---|---|---|
 | Raum-Anteil über der Schwelle | Teppich | ein Fang durchs Tor, roh oder durch RAVE v2 oder AFTER | F | „Das Raummikrofon“ |
+| Fang vom Raummikrofon | Jitter | die mittleren Schichten des Bilds tauschen im Schwarz des Atemzugs | F | `bild-schleife.md`, „Die Schichten dürfen wandern“ |
 | Lautheit, spektrale Form | FDN, RT2, Jitter, Handys (`/raum/merkmale`), ☽ | laufendes Messen | F; was Jitter damit tut, ist offen | „Das Raummikrofon“ |
 | Transkription | ☽ | zwei bis vier Sätze alle 240 s | F | `modelle.md` |
 | Raumlautstärke | Klang | nur der Pegel, mit Obergrenze; startet nichts | F | `raum.md` |
@@ -322,10 +323,12 @@ Die vier Orte, an denen gerechnet wird:
 | Von | Nach | Was | Stand | Wo |
 |---|---|---|---|---|
 | Ausgang von RT2, gemessen mit FluCoMa | alle Handys | verschiebt z4 oder das Licht in three.js | F als Beispiel | „Die drei Schleifen“ |
-| Kollaps: Fangen, Auflösen, Halten, Zurückholen | Jitter | Schnitt, Zerfließen, stehendes Bild, Bilder rückwärts | neu | `bild-schleife.md`, „Der Kollaps im Bild“ |
+| Kollaps: Fangen | Jitter | der Atemzug-Schnitt, wie bei jedem Fang | F | `bild-schleife.md`, „Der Kollaps im Bild“ |
+| Kollaps: Halten | Jitter | Standbild; die Kamera fängt alle 3,33 s kurz hinein, wenn jemand da ist, ein digitaler Schatten bleibt zurück | F | `bild-schleife.md`, „Halten“ |
+| Kollaps: Auflösen, Zurückholen | Jitter | Zerfließen, Bilder rückwärts | nicht gewählt am 2026-11-30 | `bild-schleife.md` |
 | Kategorie einer Kante im Granit-Atlas | Schnitt-Leiter | die Art der Verwandlung wird hörbar | V | `granit-projektion.md` |
 
-**Die Lücke darin:** Vom Klang zum Bild läuft fast nichts. Nur die Lautheit des Raums wirkt als Vorschlag auf das Feedback. Der Kollaps ist das stärkste Ereignis im Klang und hat im Bild bisher kein Gegenstück. Der Eintrag „neu“ oben ist der Vorschlag dafür.
+**Vom Klang zum Bild** lief bis zum 2026-11-30 fast nichts, nur die Lautheit des Raums als Vorschlag. Seitdem wirken der Fang vom Raummikrofon und der Kollaps mit Fangen und Halten auf das Bild.
 
 ---
 
@@ -354,5 +357,4 @@ Die vier Orte, an denen gerechnet wird:
 - **Die Werte für den Raum-Anteil:** Schwelle und Einmessung, erst vor Ort messbar. Ob Stimmen über den Teppich hinausragen, hängt vor allem davon ab, wie laut die Genelecs spielen.
 - **Kugel oder Grenzfläche**, und welches Gerät.
 - **Welche Steuerströme mit V und neu gebaut werden.** Die Liste steht unter „Alle Steuerströme“.
-- **Ob der Kollaps ein Gegenstück im Bild bekommt.** Vorgeschlagen am 2026-11-30 in `bild-schleife.md`.
 - **Ob das Tor auch fängt, wenn der Raum-Anteil plötzlich fällt**, also wenn alle verstummen. Dann verschluckt der Teppich auch den leeren Raum. Vorgeschlagen am 2026-10-15, nicht bestätigt.

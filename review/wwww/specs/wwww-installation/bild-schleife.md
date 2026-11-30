@@ -71,6 +71,7 @@ Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 | Automatiken der Kamera aus, beide Stufen gegen das Tageslicht, Prüfung auf Flackern, sobald der Beamer da ist. | 2026-11-30 |
 | Jedes schwarze Bild eines Schnitts ist eine Messung des Raums. | 2026-11-30 |
 | Die mittleren Schichten wandern bei jedem Fang vom Raummikrofon. | 2026-11-30 |
+| Der Kollaps bekommt im Bild nur Fangen und Halten. Halten ist ein Standbild, in das die Kamera im Takt des Atemzugs kurz hineinfängt, wenn jemand da ist. Ein digitaler Schatten bleibt zurück, getrennt vom physischen. | 2026-11-30 |
 
 ---
 
@@ -330,20 +331,52 @@ Alles im Kreis kostet Zeit: Die Kamera belichtet, der USB-Bus überträgt, Jitte
 
 ## Der Kollaps im Bild
 
-Ein Vorschlag, eingetragen in `kommunikation.md`, „Alle Steuerströme“.
+Vom Nutzer am 2026-11-30: **Fangen und Halten** bekommen ein Gegenstück im Bild, die anderen Zustände nicht.
 
-**Warum:** Die Liste der Steuerströme zeigt, dass vom Klang zum Bild fast nichts läuft. Klang und Bild leben nebeneinander. Der Kollaps ist das größte Ereignis im Teppich, und seine vier Zustände haben genaue Gegenstücke in einer Feedback-Schleife. Dazu kommt der Inhalt: Netz A ist „die Zeit“ (`teppich.md`), eine Erinnerung, die nicht ganz stimmt. Ein Bild, das rückwärts läuft und dabei verfälscht ist, zeigt dasselbe. Sollen Klang und Bild getrennt bleiben, fällt der Vorschlag weg.
+**Warum überhaupt:** Die Liste der Steuerströme zeigt, dass vom Klang zum Bild fast nichts läuft (`kommunikation.md`, „Alle Steuerströme“). Der Kollaps ist das größte Ereignis im Teppich (`fdn.md`, „Kollaps“; `teppich.md`, „Raum und Zeit“).
 
-Der Kollaps im Teppich hat vier Zustände (`fdn.md`, „Kollaps“). Jeder bekommt ein Gegenstück im Bild:
+| Teppich | Bild | Stand |
+|---|---|---|
+| Fangen: das Tor ist kurz offen | der Atemzug-Schnitt, wie bei jedem Fang vom Raummikrofon: 3,33 s Schwarz, die Schichten tauschen | gewählt, nichts Neues zu bauen |
+| Halten: Freeze, im Beispiel 4:00–4:40 | **Standbild mit kurzen Fängen der Kamera**, siehe unten | gewählt |
+| Auflösen: `d` steigt | das Bild zerfließt | nicht gewählt |
+| Zurückholen und Umfüllen in Netz A | gespeicherte Bilder rückwärts, Überblendung zurück ins Live-Bild | nicht gewählt; brauchte rund 190 MB für die Bilder |
 
-| Teppich | Bild |
+### Halten: Standbild mit kurzen Fängen der Kamera
+
+**Im Klang** ist beim Freeze der Eingang des Netzes zu, und nichts klingt ab. Der Raum kommt nur in kurzen Fängen durchs Tor hinein. **Im Bild** geschieht dasselbe mit der Kamera.
+
+1. **Das Bild steht.** Der Speicher in Jitter wird nicht neu berechnet und gibt sein letztes Bild aus. Die Schichten wandern nicht, die Regler halten ihren Wert.
+2. **Die Kamera ist zu,** sie wird nicht beigemischt. Sie filmt aber weiter, damit Bild-Anteil und `jit.vis.body` arbeiten.
+3. **Im Takt des Atemzugs, alle 3,33 s, öffnet die Kamera kurz,** aber nur, wenn der Bild-Anteil zeigt, dass jemand vor der Wand ist. So bleibt bei jedem Fang etwas zurück, und ein leerer Raum hinterlässt keine leeren Abdrücke.
+4. **Während des Fangs läuft die Schleife.** Was die Kamera sieht, geht in den Speicher. Danach steht das Bild wieder.
+
+**Zwei Arten von Schatten.** Wer vor der Wand steht, wirft einen **physischen Schatten**: live, weich, er folgt dem Körper. Ein Fang nimmt diesen Schatten in die Schleife, und danach bleibt ein **digitaler Abdruck** stehen, dort, wo der Mensch beim Fang war.
+
+**Ein Beispiel,** Umlaufzeit 83 ms, eine Besucherin geht langsam an der Wand entlang:
+
+| Zeit | Kamera | Was an der Wand ist |
+|---|---|---|
+| 0–3,3 s | zu | Standbild. Ihr echter Schatten wandert darüber, rein physisch. |
+| 3,33 s | kurz offen | Die Kamera sieht Standbild und Schatten, der Schatten geht in die Schleife. |
+| danach | zu | Das Bild steht wieder, mit einem Abdruck ihres Schattens dort, wo sie vor einem Moment war. Ihr echter Schatten ist schon weiter. |
+| 6,67 s | kurz offen | der zweite Abdruck, ein Stück weiter; der erste verblasst leicht |
+
+Nach einer Weile zeigt die Wand eine Spur, wer vorbeigegangen ist. Zwischen Abdruck und echtem Schatten liegt der Weg der Person.
+
+**Die Abdrücke sammeln sich.** Jeder Fang bekommt ein leichtes Nachleuchten unter 1, ältere Abdrücke verblassen mit jedem neuen. Sonst wird das Bild mit der Zeit dunkel und voll. Am Ende des Haltens setzt der nächste Schnitt ohnehin alles zurück.
+
+**Die Masken aus `jit.vis.bgsubtract` frieren mit ein.** Sonst gäbe es eine dritte Art von Schatten, und die Trennung zwischen physisch und digital wäre nicht mehr klar.
+
+**Wie lange ein Fang offen ist, entscheidet der Test.** Drei Längen aus der Leiter in `schnitte.md`:
+
+| Länge | Was entstehen dürfte |
 |---|---|
-| Fangen: das Tor ist kurz offen | ein Schnitt, der Beamer zeigt Schwarz |
-| Auflösen: `d` steigt | das Nachleuchten und die Unschärfe steigen, das Bild zerfließt |
-| Halten: Freeze | der Speicher friert ein, die Kamera wird nicht mehr beigemischt, das Bild steht |
-| Zurückholen: Netz A läuft rückwärts | gespeicherte Bilder laufen rückwärts |
+| ein Beamerbild, ein Klick | ein scharfer, einzelner Abdruck |
+| 80 ms, ein Splitter | etwa ein Umlauf; der Abdruck verschmiert mit Zoom und Drehung |
+| einige hundert Millisekunden | das Feedback beginnt zu wachsen, Spiralen aus dem Schatten |
 
-**Der Speicher dafür ist knapp.** Netz A läuft minutenlang zurück. Ein Bild pro Atemzug (3,33 s) über 5 Minuten sind 90 Bilder. Bei 960 × 540 und 8 Bit sind das rund 190 MB, bei 1920 × 1080 rund 750 MB. Gerechnet, nicht gemessen.
+Kurz heißt Abdruck, lang heißt Feedback. Was entsteht, hängt von der Umlaufzeit ab, die der Blink-Test misst.
 
 ## Was getestet wird
 
@@ -379,6 +412,7 @@ Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und brauch
 | die drei Bild-Prototypen und Beamer mit Bildschirm | nach der Technik | welche Variante |
 | Shade: unsichtbares Objekt mit Schatten in `jit.gl.light` | jetzt möglich | ob Shade in Jitter so geht |
 | Schichten mit einem Foto aus „Herz Wasserstoff“ | jetzt möglich | ob die Reihenfolge trägt |
+| Halten mit Fängen: Standbild, Kamera alle 3,33 s kurz offen, je ein Beamerbild, 80 ms und einige hundert Millisekunden; eine Person geht vorbei | mit Kamera und Beamer, eine erste Probe am Bildschirm | wie lange ein Fang offen ist, ob die Abdrücke als Spur lesbar sind |
 
 ## Was für den Bau gilt
 
@@ -395,7 +429,7 @@ Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und brauch
 - Wo das Kamerabild in den Schichten dazukommt: über allem oder unter Tiefe und Pixelation.
 - Welche Regler an Handys, Mikrofon und Kamera hängen. Die Vorschläge stehen in `kommunikation.md`.
 - Ob der Granit-Atlas eine Schicht ist oder die ganze Projektion.
-- Ob der Kollaps im Bild gebaut wird.
+- Wie lange ein Fang beim Halten offen ist: ein Beamerbild, 80 ms oder einige hundert Millisekunden.
 - Welche Schichten bei einem Fang tauschen: zufällig zwei, oder in einer festen Folge.
 - Ob echter und digitaler Schatten sich decken oder versetzt sind.
 - Ob das Kaleidoskop der Grundzustand des Feedbacks wird.
