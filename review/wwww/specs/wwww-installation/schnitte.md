@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, wwww-threejs, schnitte, versuch]
 created: 2026-10-23
 topic: 'Harte Schnitte in Handy-Audio, Installations-Audio und Bild-Schleife -- woran der Besucher hoert und sieht, welche seiner Aktionen welchen Algorithmus ausloest'
-verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt.'
+verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt; Zuruecksetzen statt Vergessen vom Nutzer gewaehlt.'
 ---
 
 # Schnitte — woran man die Algorithmen hört
@@ -10,7 +10,7 @@ verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch
 Stand 2026-10-23. **Alles hier ist ein Versuch.** Nichts ist gebaut, nichts gehört, jede Zeile darf wieder fallen.
 
 > [!abstract] Jede Aktion des Besuchers schneidet hart in alle drei Kanäle
-> Die Länge des Schnitts sagt, welche Aktion es war: 1 ms für einen Tap bis 3,33 s für einen Fang vom Raummikrofon. Das Handy setzt aus, die Installation fügt einen Impuls ins FDN ein, im Bild pausiert die Kamera. Alles ist ein Versuch.
+> Die Länge des Schnitts sagt, welche Aktion es war: 1 ms für einen Tap bis 3,33 s für einen Fang vom Raummikrofon. Das Handy setzt aus, die Installation fügt einen Impuls ins FDN ein, im Bild wird es schwarz und wächst aus dem Raum neu. Alles ist ein Versuch.
 >
 > ```mermaid
 > flowchart TD
@@ -20,7 +20,7 @@ Stand 2026-10-23. **Alles hier ist ein Versuch.** Nichts ist gebaut, nichts geh�
 >   end
 >   Leiter -->|Lücke| H["Handy:<br/>der eigene Klang<br/>setzt aus"]
 >   Leiter -->|Einfügung| I["Installation:<br/>ein Impuls<br/>ins FDN"]
->   Leiter -->|Vergessen| V["Bild:<br/>die Kamera<br/>pausiert"]
+>   Leiter -->|Zurücksetzen| V["Bild:<br/>schwarz, wächst<br/>aus dem Raum"]
 > ```
 
 ^blick
@@ -69,7 +69,7 @@ Eine Aktion schneidet in allen drei Kanälen zugleich, mit derselben Stufe.
 |---|---|---|
 | Handy | **Lücke**: der eigene Klang setzt hart aus | ein Schnitt in seinen eigenen Klang |
 | Installation | **Einfügung**: ein harter Impuls in der Länge der Stufe geht ins FDN | das FDN wiederholt den Schnitt als abklingende Echos |
-| Bild | **Vergessen**: die Kamera pausiert, der Beamer zeigt Schwarz | das ganze Bild oder ein Streifen verschwindet, danach baut sich das Feedback über Sekunden neu auf |
+| Bild | **Zurücksetzen**: der Beamer zeigt Schwarz, der Speicher in Jitter wird geleert, die Kamera filmt weiter | das ganze Bild oder ein Streifen verschwindet, danach wächst das Feedback über Sekunden aus dem, was gerade vor der Wand steht |
 
 In der Installation wird eingefügt statt ausgespart. Der Teppich ist rauschartig, darin verschwindet eine 4-ms-Lücke (S. 23).
 
@@ -87,7 +87,7 @@ Nach Schwarz braucht die Schleife einen **Keim**, aus dem sie wieder wächst: Li
 
 Die Variante **Halten** wäre: Die Kamera friert ihr letztes Bild ein, statt Schwarz zu zeigen. Das Bild steht still und läuft danach weiter, es baut sich aber nicht neu auf. Sie ist nicht gewählt und bleibt als Vergleich im Test.
 
-Die Variante **Zurücksetzen**, vorgeschlagen am 2026-11-30: Der Beamer zeigt Schwarz, der Speicher in Jitter wird geleert, aber die Kamera schaut weiter zu. Endet die Pause, beginnt die Schleife mit dem Bild, das die Kamera genau in diesem Moment sieht. Ein Beispiel: Ein Fang vom Raummikrofon, 3,33 s Schwarz. Eine Besucherin steht vor der Wand. Am Ende der Pause sieht die Kamera die Wand, das Raumlicht und ihren Umriss, und das Feedback wächst aus ihrem Umriss neu. Wie eine Tafel, die gewischt wird, während jemand davorsteht: Das erste neue Bild darauf ist sein Schatten. Beim Vergessen dagegen sieht die Schleife den Raum während der Pause nicht. Sie ist nicht gewählt und bleibt als Vergleich im Test.
+**Zurücksetzen**, gewählt als Versuch am 2026-11-30, davor stand hier „Vergessen“: Der Beamer zeigt Schwarz, der Speicher in Jitter wird geleert, aber die Kamera schaut weiter zu. Endet die Pause, beginnt die Schleife mit dem Bild, das die Kamera genau in diesem Moment sieht. Ein Beispiel: Ein Fang vom Raummikrofon, 3,33 s Schwarz. Eine Besucherin steht vor der Wand. Am Ende der Pause sieht die Kamera die Wand, das Raumlicht und ihren Umriss, und das Feedback wächst aus ihrem Umriss neu. Wie eine Tafel, die gewischt wird, während jemand davorsteht: Das erste neue Bild darauf ist sein Schatten. Die Variante **Vergessen** war: Die Kamera pausiert, der Beamer zeigt Schwarz. Die Schleife sieht den Raum während der Pause nicht, und was mit dem Speicher geschieht, stand nicht fest. Sie widerspricht der Messung unten: Messen kann die Kamera nur, wenn sie im schwarzen Moment filmt. Sie ist nicht mehr gewählt.
 
 **Jeder Schnitt ist eine Messung,** vom Nutzer am 2026-11-30. In jedem schwarzen Bild sieht die Kamera die Wand ohne Projektion: nur Raumlicht und Menschen. Daraus kommen der Wert für das Raumlicht und das Bild, gegen das der Bild-Anteil rechnet. Die Schleife eicht sich so bei jeder Aktion neu. Einzelheiten in `bild-schleife.md`, „Jeder Schnitt ist eine Messung“.
 
