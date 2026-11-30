@@ -32,7 +32,7 @@ Festgelegt im Gespräch am 2026-10-04. **Nichts davon ist gebaut.**
 
 ## Die Reihenfolge
 
-Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „Verräumlichung“ (`C\CLAUDE.md`, Regel 15).
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\REIHENFOLGE.md`, Abschnitt „Verräumlichung“ (`C\CLAUDE.md`, Regel 15).
 
 ---
 

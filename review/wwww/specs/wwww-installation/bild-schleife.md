@@ -445,7 +445,7 @@ Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und brauch
 
 ## Reihenfolge des Baus
 
-Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „Bild-Schleife“ (`C\CLAUDE.md`, Regel 15).
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\REIHENFOLGE.md`, Abschnitt „Bild-Schleife“ (`C\CLAUDE.md`, Regel 15).
 
 **Wo die Patches liegen.** Phase 1 bis 3 werden ein eigener Baustein, die Familie `feedback` in `zaehlen\max-bausteine`, mit Datenblatt und Testpatch wie `tiefe`. Die Schleife hat dann eine feste Schnittstelle. `zaehlen\wwww-ausstellung\patch.maxpat` setzt nur noch zusammen, und den öffnet der Startdienst auf dem Mac mini. Die Tests am Bildschirm laufen gegen genau den Baustein, der auch auf den Mac mini geht. Bevor die Familie entsteht, gelten `max-bausteine\CLAUDE.md` und dort „Was ein Baustein sein soll“.
 

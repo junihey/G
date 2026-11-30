@@ -193,7 +193,7 @@ Die fünf Pakete selbst haben zusammen etwa 25 MB, gemessen mit `npm view` am 20
 
 ## Reihenfolge
 
-Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww\REIHENFOLGE.md`, Abschnitt „WebMCP“ (`C\CLAUDE.md`, Regel 15).
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\REIHENFOLGE.md`, Abschnitt „WebMCP“ (`C\CLAUDE.md`, Regel 15).
 
 ## Bewusst nicht drin
 
