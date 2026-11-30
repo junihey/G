@@ -70,6 +70,7 @@ Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 | Die Menschen werden erkannt, und die Bilder werden trotzdem voneinander abgezogen, weil auch Menschen im Feedback weiterlaufen. Die Masken von `jit.vis.bgsubtract` werden zu Schatten. | 2026-11-30 |
 | Automatiken der Kamera aus, beide Stufen gegen das Tageslicht, Prüfung auf Flackern, sobald der Beamer da ist. | 2026-11-30 |
 | Jedes schwarze Bild eines Schnitts ist eine Messung des Raums. | 2026-11-30 |
+| Die mittleren Schichten wandern bei jedem Fang vom Raummikrofon. | 2026-11-30 |
 
 ---
 
@@ -145,7 +146,7 @@ Vorgeschlagen am 2026-11-30. **Material bleibt unten, Mapping bleibt oben.** Mat
 
 **Am stärksten wirkt die Lage des Feedbacks.** Liegt es unter der Pixelation, laufen die Pixelblöcke durch die Schleife. Laut Recherche entstehen dann eigene Fraktale aus dem Pixelraster, etwa Sierpinski-Dreiecke.
 
-**Getauscht wird bei einem Schnitt.** Ein harter Tausch ließe das Bild springen. Im Schwarz eines Schnitts sieht man den Sprung nicht, und danach wächst das Bild in der neuen Ordnung. Wann genau getauscht wird, ist offen.
+**Getauscht wird bei jedem Fang vom Raummikrofon,** vom Nutzer am 2026-11-30. Ein harter Tausch ließe das Bild springen. Der Fang ist der Atemzug, der längste Schnitt mit 3,33 s Schwarz, und darin sieht man den Sprung nicht. Danach wächst das Bild in der neuen Ordnung aus dem Raum. Der Fang gehört dem ganzen Raum und kommt selten: Die Ordnung des Bilds wechselt, wenn Menschen laut werden. Welche Schichten dabei tauschen, ist offen.
 
 **Die Formen in den Fotos findet nicht `jit.vis.segment`.** Das Objekt ist auf Menschen trainiert: Person, Haut, Haare, Kleidung. In Fotos einer Publikation findet es kaum etwas. Die Formen kommen deshalb aus `vektorfiguren` oder aus SAM 3.
 
@@ -395,7 +396,7 @@ Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und brauch
 - Welche Regler an Handys, Mikrofon und Kamera hängen. Die Vorschläge stehen in `kommunikation.md`.
 - Ob der Granit-Atlas eine Schicht ist oder die ganze Projektion.
 - Ob der Kollaps im Bild gebaut wird.
-- Wann die Schichten wandern, und welche.
+- Welche Schichten bei einem Fang tauschen: zufällig zwei, oder in einer festen Folge.
 - Ob echter und digitaler Schatten sich decken oder versetzt sind.
 - Ob das Kaleidoskop der Grundzustand des Feedbacks wird.
 - Welcher Streifen bei mehreren Aktionen pausiert (`schnitte.md`, „Offen“). Mit dem Bild-Anteil weiß die Kamera, wo die Bewegung war.
