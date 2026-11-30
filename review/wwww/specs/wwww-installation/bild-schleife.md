@@ -197,6 +197,35 @@ Nicht gewählt, als Möglichkeiten festgehalten. Die Recherche empfiehlt, sie na
 
 **Sicherheit:** Höchstens drei Lichtblitze pro Sekunde, nach der Regel 2.3.1 der WCAG. Ein zeitlicher Glättungsfilter sichert das ab.
 
+## Was die Regler bewegt
+
+Vom Nutzer am 2026-11-30: Alle vorgeschlagenen Steuerströme bleiben, keiner wird gestrichen. Die vollständige Liste mit Herkunft und Stand steht in `kommunikation.md`, „Alle Steuerströme“. Hier steht dieselbe Liste vom Regler aus gesehen, für den, der am Patch baut.
+
+| Regler im Bild | Quelle | Stand |
+|---|---|---|
+| Stärke des Feedbacks, die Verstärkung | Raum-Anteil des Raummikrofons; vorher die rohe Lautheit | neu; V |
+| Nachleuchten | Nachhallzeit des Teppichs | neu |
+| Zoom | Doppeltap als kurzer Stoß; Lauschen setzt ihn auf 1 | neu |
+| Drehung | zwei Finger drehen, summiert; Lauschen setzt sie auf 0 | neu |
+| Farbton, der pro Bild wandert | Klangmerkmal Helligkeit der Handys, gemittelt | neu |
+| Größe der Pixelation | Klangmerkmal Rauschen der Handys, gemittelt | neu |
+| Fokus-Tiefe in `tiefe.unschaerfe` | Hörweite, gemittelt | neu |
+| Richtung der Lichtquelle in Shade | Blickrichtung der Handys, gemittelt | neu |
+| Zahl der Segmente im Kaleidoskop | belegte der 12 Punkte | neu |
+| Keim, ein Ring | Wischen, das Echolot | neu |
+| Keim, ein Lichtimpuls | Antwort von SA3 auf ein ☉ | neu |
+| Schwarz, ganz oder ein Streifen | jede Aktion, nach der Leiter | V, Versuch |
+| Reihenfolge der Schichten | Fang vom Raummikrofon | F |
+| Standbild mit Fängen der Kamera | Kollaps, Halten | F |
+| Punkte im Bild | Positionen der Handys | V |
+| Historie am Rand | ☉ und ☽ | F |
+
+**Zusammengefasst, nicht einzeln.** Werte von den Handys gehen als Mittel oder Summe über alle Handys ins Bild. Das Bild gehört dem ganzen Raum.
+
+**Wenn zwei Quellen denselben Regler wollen,** gewinnt das Lauschen. Ein Beispiel: Jemand dreht mit zwei Fingern, ein anderer lauscht. Die Drehung geht trotzdem auf 0, denn Lauschen heißt: Der Raum soll still werden. Vorschlag von Claude.
+
+**Einer nach dem anderen.** Die Recherche rät, immer nur einen Regler über die Grenze zu schieben. Eine Schleife nahe der Verstärkung 1 ist empfindlich: Bewegen zehn Quellen zugleich ihre Regler, wird sie chaotisch, und keine Ursache ist mehr erkennbar. Alle Ströme werden mit `jit.slide` geglättet. Vorschlag für die erste Fassung: Raum-Anteil, Nachhallzeit und der Keim aus dem Echolot. Die anderen kommen einzeln dazu, jeder mit einem eigenen Test.
+
 ## Kamera und Beamer einstellen
 
 ### Automatiken aus
@@ -427,7 +456,7 @@ Vorgeschlagen am 2026-11-30. Er beantwortet mehrere Fragen auf einmal und brauch
 - Welcher Beamer, und ob er ein Farbrad hat.
 - Welches Objektiv an der C3: Die Brennweite folgt aus Abstand und Größe der Fläche.
 - Wo das Kamerabild in den Schichten dazukommt: über allem oder unter Tiefe und Pixelation.
-- Welche Regler an Handys, Mikrofon und Kamera hängen. Die Vorschläge stehen in `kommunikation.md`.
+- Welche Ströme die erste Fassung nimmt und in welcher Reihenfolge die anderen dazukommen.
 - Ob der Granit-Atlas eine Schicht ist oder die ganze Projektion.
 - Wie lange ein Fang beim Halten offen ist: ein Beamerbild, 80 ms oder einige hundert Millisekunden.
 - Welche Schichten bei einem Fang tauschen: zufällig zwei, oder in einer festen Folge.

@@ -246,7 +246,9 @@ Die vier Orte, an denen gerechnet wird:
 | **Max, Jitter** | die Bild-Schleife mit Beamer und Kamera (`bild-schleife.md`) |
 | **Browser auf dem Mac mini** | der three.js-Zwilling auf V4 |
 
-**F** heißt festgelegt, **V** Vorschlag oder Beispiel, **neu** am 2026-11-30 vorgeschlagen. Alle drei Arten stehen hier, damit nichts verloren geht. Bestätigt ist nur F.
+**F** heißt festgelegt, **V** Vorschlag oder Beispiel, **neu** am 2026-11-30 vorgeschlagen. Alle drei Arten stehen hier, damit nichts verloren geht. Bestätigt ist nur F. Bedenken zu einer Zeile stehen als „Anmerkung“ in ihr; gestrichen wird keine.
+
+**Werte von den Handys gehen nur zusammengefasst ins Bild,** als Mittel oder Summe über alle Handys. Das Bild gehört dem ganzen Raum, jedes Handy hat seinen eigenen Bildschirm. Vom Nutzer am 2026-11-30.
 
 **Auf dem Handy**
 
@@ -282,7 +284,16 @@ Die vier Orte, an denen gerechnet wird:
 | ☉ und ☽ | Beamerbild, Rand | Historie, außerhalb des Kamerabilds | F | `kette-entwurf.md` |
 | gekaufte Erinnerung ✶ | Beamerbild | läuft im gewählten Atemzug wieder | F | `kette-entwurf.md` |
 | jede Aktion | Beamer | Schwarz in der Länge ihrer Stufe, bei vielen Aktionen nur ein Streifen | V, Versuch | `schnitte.md` |
-| Positionen der Handys | Beamerbild | Punkte im Bild | V | „Verbindungen zwischen den Schleifen“ |
+| Positionen der Handys | Beamerbild | Punkte im Bild. Anmerkung: Die Punkte liefen durch die Schleife und vervielfachten sich; das Bild gehörte dann den Handys statt dem Raum. | V | „Verbindungen zwischen den Schleifen“ |
+| Wischen, das Echolot | Jitter, Keim | ein Ring in die Schleife; mit Zoom über 1 wandert er nach außen wie eine Schallwelle | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Blickrichtung, gemittelt | Jitter, Shade | Richtung der Lichtquelle: die Schatten fallen, wohin die Menschen schauen | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Hörweite, gemittelt | Jitter, Tiefe | Fokus-Tiefe von `tiefe.unschaerfe`: weit hören macht weich, eng hören scharf | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Lauschen | Jitter | Zoom auf 1, Drehung auf 0: lauschen alle, beruhigt sich das Bild | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| zwei Finger drehen, summiert | Jitter | Drehung im Feedback: die Geste dreht wörtlich das Bild | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| belegte der 12 Punkte | Jitter, Kaleidoskop | Zahl der Segmente: mit der Beteiligung vervielfacht sich die Symmetrie | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Klangmerkmal Helligkeit (Centroid), gemittelt | Jitter | wie schnell der Farbton pro Bild wandert | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Klangmerkmal Rauschen (Flatness), gemittelt | Jitter, Pixelation | Größe der Blöcke: rauschiger Klang, gröbere Blöcke | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Doppeltap, der Fokusflug | Jitter | ein kurzer Zoom-Stoß, das Bild stürzt kurz in den Tunnel | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
 
 **Vom Handy zum Zwilling**
 
@@ -303,7 +314,8 @@ Die vier Orte, an denen gerechnet wird:
 | Raumlautstärke | Klang | nur der Pegel, mit Obergrenze; startet nichts | F | `raum.md` |
 | Lautheit | Nachhallzeit im FDN | lauter Raum, kürzere Fahne | V | `fdn.md` |
 | Lautheit | z4 auf allen Handys | | V | „Verbindungen zwischen den Schleifen“ |
-| Lautheit | Jitter | Stärke des Feedbacks | V | „Verbindungen zwischen den Schleifen“ |
+| Lautheit | Jitter | Stärke des Feedbacks. Anmerkung: Die rohe Lautheit enthält die eigenen Genelecs, laute Musik ließe das Bild ohne Menschen aufblühen. | V | „Verbindungen zwischen den Schleifen“ |
+| Raum-Anteil | Jitter | Stärke des Feedbacks: das Bild blüht nur auf, wenn Menschen laut werden | neu, ersetzt die Zeile darüber | `bild-schleife.md`, „Was die Regler bewegt“ |
 
 **Von der Kamera**
 
@@ -314,9 +326,10 @@ Die vier Orte, an denen gerechnet wird:
 | Bild-Anteil über der Schwelle | Schnitte | eine Kamera-Aktion | neu | `schnitte.md` |
 | Masken aus `jit.vis.bgsubtract` | Jitter, Shade | die Menschen als Schatten im Bild | F | `bild-schleife.md` |
 | schwarzes Bild eines Schnitts | Jitter | Raumlicht und das Bild des leeren Raums, die Schleife eicht sich neu | F | `bild-schleife.md` |
-| Bewegung im Bild | FDN `d` | viel Bewegung, mehr Auflösung | V | `fdn.md` |
-| Bewegung im Bild | alle Handys | Streuung, wie beim Schütteln | V | „Verbindungen zwischen den Schleifen“ |
-| Menschen im Bild | AFTER | `guidance_structure` | V | „Verbindungen zwischen den Schleifen“ |
+| Bewegung im Bild | FDN `d` | viel Bewegung, mehr Auflösung. Anmerkung: Die Bewegung im Bild enthält immer auch das Feedback selbst. | V | `fdn.md` |
+| Bild-Anteil | FDN `d` | dasselbe, aber nur die Menschen zählen | neu, Variante der Zeile darüber | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Bewegung im Bild | alle Handys | Streuung, wie beim Schütteln. Anmerkung: Wer vorbeiläuft, verwackelt den Klang auf fremden Handys, ohne es zu wissen. | V | „Verbindungen zwischen den Schleifen“ |
+| Menschen im Bild | AFTER | `guidance_structure`. Anmerkung: Was man daran hören würde, ist nirgends beschrieben. | V | „Verbindungen zwischen den Schleifen“ |
 
 **Von Max zurück**
 
@@ -327,8 +340,12 @@ Die vier Orte, an denen gerechnet wird:
 | Kollaps: Halten | Jitter | Standbild; die Kamera fängt alle 3,33 s kurz hinein, wenn jemand da ist, ein digitaler Schatten bleibt zurück | F | `bild-schleife.md`, „Halten“ |
 | Kollaps: Auflösen, Zurückholen | Jitter | Zerfließen, Bilder rückwärts | nicht gewählt am 2026-11-30 | `bild-schleife.md` |
 | Kategorie einer Kante im Granit-Atlas | Schnitt-Leiter | die Art der Verwandlung wird hörbar | V | `granit-projektion.md` |
+| Nachhallzeit des Teppichs | Jitter | Nachleuchten: Hall und Nachbild sind dasselbe Prinzip, langer Hall heißt lange Spuren | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
+| Antwort von SA3 auf ein ☉ | Jitter, Keim | ein Lichtimpuls, aus dem Feedback wächst | neu | `bild-schleife.md`, „Was die Regler bewegt“ |
 
-**Vom Klang zum Bild** lief bis zum 2026-11-30 fast nichts, nur die Lautheit des Raums als Vorschlag. Seitdem wirken der Fang vom Raummikrofon und der Kollaps mit Fangen und Halten auf das Bild.
+**Vom Klang zum Bild** lief bis zum 2026-11-30 fast nichts, nur die Lautheit des Raums als Vorschlag. Seitdem wirken der Fang vom Raummikrofon und der Kollaps mit Fangen und Halten auf das Bild. Als neu vorgeschlagen sind dazu Raum-Anteil, Nachhallzeit und die Antworten von SA3.
+
+**Nicht alle auf einmal.** Eine Schleife nahe der Verstärkung 1 ist empfindlich. Bewegen viele Ströme zugleich ihre Regler, wird sie chaotisch, und keine Ursache ist mehr erkennbar. Alle Ströme ins Bild werden geglättet, und sie kommen einer nach dem anderen dazu (`bild-schleife.md`, „Was die Regler bewegt“).
 
 ---
 
