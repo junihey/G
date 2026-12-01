@@ -41,6 +41,7 @@ Vom Nutzer am Abend des 2026-12-01.
 | 4 | **Mechanismen für FDN und Bild-Schleife**, die in jedem Raum stabil laufen, mit mehreren Arbeitspunkten für einen Verlauf; Gate, Limiter, automatische Pegelregelung | `specs\wwww-installation\arbeitspunkte.md` |
 | 5 | **Ein MVP**, das die Kernaussagen zu einer fertigen Ausstellung fügt, als Meilenstein für den nächsten Monat; dazu die Reihenfolge des ganzen Projekts | `zaehlen\wwww-ausstellung\REIHENFOLGE_MVP.md`; `zaehlen\wwww-ausstellung\REIHENFOLGE.md`, „Etappen über alle Teile“ |
 | 6 | **Die Prüfungsordnung prüfen**, wegen der Bilder von Peter und Johannes und der Eigenständigkeit | `pruefungsgespraech.md`, „Die Eigenleistung“ |
+| 7 | **Kein Beamer, sondern ein großer Bildschirm im Hochformat**, die Kamera darauf gerichtet | **Am 2026-12-02 verworfen, der Beamer bleibt.** Vor einem Bildschirm, der selbst leuchtet, wirft niemand einen echten Schatten, und damit fiele die Kernaussage „echter und digitaler Schatten“ weg (`specs\wwww-installation\bild-schleife.md`, „Die Masken für Shade“). Erwogen war als Ersatz das Spiegelbild auf einem glänzenden Bildschirm. |
 
 ---
 
