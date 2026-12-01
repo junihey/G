@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="system-ui, sans-serif" font-size="13">
+  <rect width="600" height="300" rx="10" fill="#15171c"/>
+  <!-- Achse: Verstärkung im Verhältnis zur gemessenen Grenze -->
+  <text x="24" y="34" fill="#e8e8e8" font-weight="600">Bild: Verstärkung / g_krit</text>
+  <line x1="40" y1="120" x2="570" y2="120" stroke="#7d838a" stroke-width="2"/>
+  <!-- Grenze -->
+  <line x1="420" y1="52" x2="420" y2="150" stroke="#ff5a5a" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="428" y="64" fill="#ff5a5a" font-size="12">Grenze, im Raum gemessen</text>
+  <text x="476" y="148" fill="#7d838a" font-size="12">weit darüber: Weiß</text>
+  <!-- Arbeitspunkte -->
+  <g font-size="12">
+    <circle cx="140" cy="120" r="9" fill="#78c8ff" opacity="0.45"/>
+    <text x="104" y="100" fill="#e8e8e8">Ruhe 0,90</text>
+    <circle cx="372" cy="120" r="9" fill="#78c8ff"/>
+    <text x="318" y="100" fill="#e8e8e8">Symmetrie 0,98</text>
+    <circle cx="452" cy="120" r="9" fill="#e8b04a"/>
+    <text x="440" y="100" fill="#e8b04a">Kaleidoskop 1,03</text>
+  </g>
+  <!-- Klang darunter: d vom Hall zum Rauschen -->
+  <text x="24" y="196" fill="#e8e8e8" font-weight="600">Klang: d im FDN</text>
+  <line x1="40" y1="230" x2="570" y2="230" stroke="#7d838a" stroke-width="2"/>
+  <text x="40" y="252" fill="#7d838a" font-size="12">Tore zu, verklingt</text>
+  <text x="300" y="252" fill="#78c8ff" font-size="12">klare Echos, Hall</text>
+  <text x="470" y="252" fill="#e8b04a" font-size="12">Rauschen</text>
+  <circle cx="140" cy="230" r="6" fill="#78c8ff" opacity="0.45"/>
+  <circle cx="372" cy="230" r="6" fill="#78c8ff"/>
+  <circle cx="452" cy="230" r="6" fill="#e8b04a"/>
+  <!-- Verlauf: Aktionen schieben nach rechts, der Dropout zurück -->
+  <path d="M150 168 L440 168" stroke="#e8e8e8" stroke-width="1.5" marker-end="url(#pfeil)"/>
+  <text x="210" y="162" fill="#e8e8e8" font-size="12">Aktionen schieben</text>
+  <path d="M452 276 Q412 292 372 276" fill="none" stroke="#e8e8e8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#pfeil)"/>
+  <text x="250" y="290" fill="#e8e8e8" font-size="12">Dropout setzt zurück</text>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#e8e8e8"/>
+    </marker>
+  </defs>
+</svg>

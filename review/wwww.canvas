@@ -80,7 +80,7 @@
 			"x": -2015,
 			"y": -215,
 			"width": 1680,
-			"height": 6356,
+			"height": 6508,
 			"color": "1"
 		},
 		{
@@ -138,9 +138,18 @@
 			"height": 1102
 		},
 		{
+			"id": "pruefungsgespraech",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, bereitet das Prüfungsgespräch vor, kein Teil im Raum\n\n**[[review/wwww/specs/wwww-main/pruefungsgespraech.md|pruefungsgespraech]]**\n\n![[review/wwww/specs/wwww-main/pruefungsgespraech.md#^blick]]",
+			"x": -1115,
+			"y": 4999,
+			"width": 760,
+			"height": 1254
+		},
+		{
 			"id": "kopf",
 			"type": "text",
-			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 02.12. · **pruefungsgespraech** · wwww-main: Der Doppelgaenger bei Steiner ist ahrimanisch und laeuft hinterher -- das MVP hat ein eigenes Canvas\n2. 01.12. · **konzept** · wwww: Der Doppelgaenger ist immer einen Atemzug hinterher -- der Perspektivwechsel zieht sich durch Bild, Handy, Klang, Raum und Autorschaft\n3. 01.12. · **einordnung** · wwww: Der Doppelgaenger ist immer einen Atemzug hinterher -- der Perspektivwechsel zieht sich durch Bild, Handy, Klang, Raum und Autorschaft\n4. 01.12. · **fdn** · wwww: Der Doppelgaenger ist immer einen Atemzug hinterher -- der Perspektivwechsel zieht sich durch Bild, Handy, Klang, Raum und Autorschaft\n5. 01.12. · **schnitte** · wwww: Der Doppelgaenger ist immer einen Atemzug hinterher -- der Perspektivwechsel zieht sich durch Bild, Handy, Klang, Raum und Autorschaft\n6. 01.12. · **bild-schleife** · wwww: Der Doppelgaenger ist immer einen Atemzug hinterher -- der Perspektivwechsel zieht sich durch Bild, Handy, Klang, Raum und Autorschaft\n7. 01.12. · **arbeitspunkte** · wwww: Der Doppelgaenger ist immer einen Atemzug hinterher -- der Perspektivwechsel zieht sich durch Bild, Handy, Klang, Raum und Autorschaft\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
+			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 02.12. · **Der Raum** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n2. 02.12. · **konzept** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n3. 02.12. · **pruefungsgespraech** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n4. 02.12. · **raum** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n5. 02.12. · **steuerung** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n6. 02.12. · **interaktionen** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n7. 02.12. · **teppich** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
 			"x": -3755,
 			"y": -155,
 			"width": 1560,
@@ -192,7 +201,7 @@
 			"x": 2545,
 			"y": -215,
 			"width": 1680,
-			"height": 9554,
+			"height": 10769,
 			"color": "6"
 		},
 		{
@@ -287,13 +296,22 @@
 			"height": 1197
 		},
 		{
+			"id": "interaktionen",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O9** Papier-Blätter · „barfuß“ · **M1** Festes Handy · **M2** Besucher-Handys · **V2** Tageslicht-Kamera · **A5** Raum-Mikrofon\n\n**[[review/wwww/specs/wwww-installation/interaktionen.md|interaktionen]]**\n\n![[review/wwww/specs/wwww-installation/interaktionen.md#^blick]]",
+			"x": 2565,
+			"y": 9419,
+			"width": 760,
+			"height": 1095
+		},
+		{
 			"id": "g-klang",
 			"type": "group",
 			"label": "Rechner und Klang",
 			"x": 4385,
 			"y": -215,
 			"width": 3440,
-			"height": 7599,
+			"height": 7867,
 			"color": "5"
 		},
 		{
@@ -415,6 +433,15 @@
 			"y": 5954,
 			"width": 760,
 			"height": 1390
+		},
+		{
+			"id": "arbeitspunkte",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **A2** Nahfeld-Monitore · **A5** Raum-Mikrofon · **V1** Tageslicht-Beamer · **V2** Tageslicht-Kamera\n\n**[[review/wwww/specs/wwww-installation/arbeitspunkte.md|arbeitspunkte]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-arbeitspunkte.svg]]\n\n![[review/wwww/specs/wwww-installation/arbeitspunkte.md#^blick]]",
+			"x": 5285,
+			"y": 6082,
+			"width": 760,
+			"height": 1530
 		},
 		{
 			"id": "g-bild",
@@ -541,48 +568,11 @@
 			"height": 1222
 		},
 		{
-			"id": "g-neu",
-			"type": "group",
-			"label": "Neu, noch nicht einsortiert",
-			"x": 13425,
-			"y": -215,
-			"width": 2560,
-			"height": 1354,
-			"color": "1"
-		},
-		{
-			"id": "neu-arbeitspunkte",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, noch nicht zugeordnet\n\n**[[review/wwww/specs/wwww-installation/arbeitspunkte.md|arbeitspunkte]]**\n\n![[review/wwww/specs/wwww-installation/arbeitspunkte.md#^blick]]",
-			"x": 13445,
-			"y": -155,
-			"width": 760,
-			"height": 1122
-		},
-		{
-			"id": "neu-interaktionen",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, noch nicht zugeordnet\n\n**[[review/wwww/specs/wwww-installation/interaktionen.md|interaktionen]]**\n\n![[review/wwww/specs/wwww-installation/interaktionen.md#^blick]]",
-			"x": 14325,
-			"y": -155,
-			"width": 760,
-			"height": 1067
-		},
-		{
-			"id": "neu-pruefungsgespraech",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, noch nicht zugeordnet\n\n**[[review/wwww/specs/wwww-main/pruefungsgespraech.md|pruefungsgespraech]]**\n\n![[review/wwww/specs/wwww-main/pruefungsgespraech.md#^blick]]",
-			"x": 15205,
-			"y": -155,
-			"width": 760,
-			"height": 1254
-		},
-		{
-			"id": "marke-neu-pruefungsgespraech",
+			"id": "marke-raum-karte",
 			"type": "text",
 			"text": "**geändert 02.12.**",
-			"x": 15665,
-			"y": -185,
+			"x": 1635,
+			"y": -165,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
@@ -590,7 +580,7 @@
 		{
 			"id": "marke-konzept",
 			"type": "text",
-			"text": "**geändert 01.12.**",
+			"text": "**geändert 02.12.**",
 			"x": -1535,
 			"y": -185,
 			"width": 280,
@@ -598,50 +588,50 @@
 			"color": "#ff2d95"
 		},
 		{
-			"id": "marke-einordnung",
+			"id": "marke-pruefungsgespraech",
 			"type": "text",
-			"text": "**geändert 01.12.**",
-			"x": -1535,
-			"y": 3687,
+			"text": "**geändert 02.12.**",
+			"x": -655,
+			"y": 4969,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
 		},
 		{
-			"id": "marke-fdn",
+			"id": "marke-raum",
 			"type": "text",
-			"text": "**geändert 01.12.**",
-			"x": 5745,
+			"text": "**geändert 02.12.**",
+			"x": 305,
+			"y": 3565,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
+		},
+		{
+			"id": "marke-steuerung",
+			"type": "text",
+			"text": "**geändert 02.12.**",
+			"x": 3905,
 			"y": -185,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
 		},
 		{
-			"id": "marke-schnitte",
+			"id": "marke-interaktionen",
 			"type": "text",
-			"text": "**geändert 01.12.**",
-			"x": 8465,
-			"y": 2607,
+			"text": "**geändert 02.12.**",
+			"x": 3025,
+			"y": 9389,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
 		},
 		{
-			"id": "marke-bild-schleife",
+			"id": "marke-teppich",
 			"type": "text",
-			"text": "**geändert 01.12.**",
-			"x": 8465,
-			"y": 4827,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
-		},
-		{
-			"id": "marke-neu-arbeitspunkte",
-			"type": "text",
-			"text": "**geändert 01.12.**",
-			"x": 13905,
+			"text": "**geändert 02.12.**",
+			"x": 6625,
 			"y": -185,
 			"width": 280,
 			"height": 60,
