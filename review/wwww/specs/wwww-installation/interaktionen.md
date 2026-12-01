@@ -92,7 +92,7 @@ Dropout ist ein anderer Name für einen Schnitt aus `schnitte.md`. Roads untersc
 | über eine Feldgrenze fliegen | wie Fliegen | Bruch, 20 ms, alle | – | ○ |
 | tippen ins Leere | ein kurzer Schub | Klick, hell, 0,25 ms, Handy | – | ● |
 | Doppeltap | Fokusflug zu einem Punkt; im Bild ein kurzer Zoom-Stoß (neu) | zwei helle Klicks, Handy | – | ○ |
-| wischen, das Echolot | Ein Feld klingt kurz aus der Ferne; im Bild ein Keim als Ring (neu) | Pop, 4 ms, alle | – | ○ |
+| wischen, das Echolot | Ein Feld klingt kurz aus der Ferne, einen Atemzug nach dem Wischen; im Bild ein Keim als Ring (neu) | Pop, 4 ms, alle | – | ● |
 | nach unten oder oben wischen | legt ein Lesezeichen ab oder nimmt es weg | Pop, Handy | – | ○ |
 | zwei Finger ziehen oder drehen | Parameter 1 bis 3; Drehen dreht auch das Bild (neu) | Rasten: ein Klick pro Zehntel, Handy | – | ○ |
 | Pinch, die Hörweite | gewichtet die Felder, wählt im Teppich das Echo `k`; im Bild die Fokus-Tiefe (neu) | Rasten, Handy; Bruch, alle, wenn `k` wechselt | E bis D | ○ |
@@ -108,7 +108,7 @@ Dropout ist ein anderer Name für einen Schnitt aus `schnitte.md`. Roads untersc
 | eine Erinnerung ✶ kaufen | Sie läuft im gewählten Atemzug wieder. | Atemzug, alle, wenn sie wiederläuft | I | ○ |
 | QR scannen, WLAN wählen | betritt eines der drei offenen Netze | keiner, das liegt außerhalb der Seite; der erste ist „Eintreten“ | – | ○ |
 
-Die Liste hat 30 Zeilen, 14 davon im Kern.
+Die Liste hat 30 Zeilen, 15 davon im Kern. Mit dem Echolot, seit 2026-12-02 im Kern, kommen alle fünf Längen der Leiter im MVP vor: Klick, Pop, Bruch, Splitter, Atemzug.
 
 ## Was offen ist
 

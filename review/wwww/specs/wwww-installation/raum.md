@@ -105,14 +105,14 @@ Drei Prototypen, Test in den kommenden Tagen. Keiner braucht einen dunklen Raum.
 
 Empfehlung von Claude, vom Nutzer in der Change-Liste am 2026-11-02 bestätigt.
 
-**Interaktion schaltet den Klang ein. Die Raumlautstärke bestimmt nur, wie laut er ist.** Als Auslöser taugt sie nicht: Die Nachbarn würden wwww starten, und das Mikrofon hört auch den eigenen Ausgang.
+**Interaktion schaltet den Klang ein. Der Raum-Anteil bestimmt nur, wie laut er ist.** Als Auslöser taugt er nicht: Die Nachbarn würden wwww starten. Die rohe Raumlautstärke taugt auch für den Pegel nicht, denn das Mikrofon hört den eigenen Ausgang: Wird der Teppich lauter, misst es mehr, und der Pegel stiege bis zur Obergrenze. Der Raum-Anteil zieht ab, was Max selbst ausgibt (`kommunikation.md`). Geändert am 2026-12-02, davor stand hier „die Raumlautstärke“.
 
 | Was | Rolle |
 |---|---|
 | Geste am Handy, auch an M1 | öffnet den Klang |
 | Kamera: jemand steht auf dem Teppich | öffnet den Klang |
 | Mikrofon | zählt nur, solange jemand auf dem Teppich steht |
-| Raumlautstärke | passt den Pegel an, mit fester Obergrenze, startet nichts |
+| Raum-Anteil | passt den Pegel an, mit fester Obergrenze, startet nichts (`arbeitspunkte.md`) |
 | niemand da | der Eingang schließt, der Klang verklingt in bis zu 60 s, dann Stille |
 
 ## Was offen ist

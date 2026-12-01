@@ -177,7 +177,7 @@ Nach Teil 6 §6, Form „das `k`-te Echo“, für RT2, AFTER, SA3 und den Raum:
 
 **Der Preis:** Die Antwort kommt `k` Leitungslängen nach dem Modell, hier 3, 6 oder 9 s.
 
-**Der Raum** bekommt die vierte Stimmen-Leitung, die bis zum 2026-10-15 ACE-Step gehörte. Ein Beispiel: Jemand lacht laut, der Raum-Anteil steigt über die Schwelle. Das Tor nimmt einen Atemzug vom Mikrofon auf, 3,33 s, roh oder durch RAVE v2. Bei einer Leitung von 4 s erklingt der Fang frühestens nach 4 s als Echo 1, und nur aus dem Netz. Danach fängt das Tor erst wieder, wenn das letzte Echo des Fangs verklungen ist, bei Echo 3 also nach gut 12 s. Sonst fängt das Mikrofon sein eigenes Echo, und der Teppich schaukelt sich auf.
+**Der Raum** bekommt die vierte Stimmen-Leitung, die bis zum 2026-10-15 ACE-Step gehörte. Ein Beispiel: Jemand lacht laut, der Raum-Anteil steigt über die Schwelle. Das Tor nimmt einen Atemzug vom Mikrofon auf, 3,33 s, roh oder durch RAVE v2. Die Leitung ist 3,33 s lang, also erklingt der Fang einen Atemzug später als Echo 1, und nur aus dem Netz (`specs\wwww-main\konzept.md`, „ein Atemzug hinterher“, seit 2026-12-02). Bis dahin stand hier eine Leitung von 4 s. Danach fängt das Tor erst wieder, wenn das Echo des Fangs verklungen ist, bei Echo 1 also nach knapp 7 s. Sonst fängt das Mikrofon sein eigenes Echo, und der Teppich schaukelt sich auf.
 
 ### Umhüllen
 
@@ -204,7 +204,7 @@ Alle Einträge sind Beispiele. Welches Modell auf welchem Rechner läuft, regelt
 | **AFTER** (`nn~`) | Installationsrechner, live | Handy-Daten über `fluid.kdtree~` oder ein Fang vom Raummikrofon | Phrasen | 1, 2 oder 3 | mindestens eine Phrase lang | Sekunden bis eine Minute |
 | **SA3 Small** | Installationsrechner, live | ein ☉ | ein Sample | 1, 2 oder 3 | mindestens so lang wie das Sample | offen |
 | **SA3 Medium** | Vorproduktion | Eintritt in einen der 12 Punkte | der vorab gerechnete Fächer, denoise 0,1 → 0,9 | 1, 2 oder 3 | mindestens so lang wie das gespielte Stück | Der Fächer ist die erste Hälfte, aufgelöst im Rauschen des Modells. Das Netz macht die zweite. |
-| **Raum** | Installationsrechner, live | Raum-Anteil über der Schwelle | ein Atemzug, 3,33 s, roh oder durch RAVE v2 | offen | mindestens 3,33 s | offen |
+| **Raum** | Installationsrechner, live | Raum-Anteil über der Schwelle | ein Atemzug, 3,33 s, roh oder durch RAVE v2 | 1, immer | genau 3,33 s | offen |
 
 SA3 Small und SA3 Medium teilen sich eine Stimmen-Leitung. Die vier Stimmen leben auf vier Zeitskalen: RT2 in Sekunden, AFTER in Phrasen, SA3 bei Ereignissen, der Raum in Atemzügen, wenn Menschen laut werden. **Der Teppich klingt nur, solange ihn jemand trägt** (`raum.md`, „Aktivierung“). Ist niemand da, schließen die Tore, und er verklingt mit seiner Nachhallzeit, dann ist es still. Festgelegt am 2026-11-02, davor stand hier: „Der Teppich hört nie auf.“
 
@@ -266,6 +266,6 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Wer den Kollaps auslöst**, offen in `fdn.md`.
 - **Wie lange jedes Modell zum Versinken braucht**, und was das Versinken einer Antwort startet.
 - **Die Nachhallzeit des Teppichs**, und ob der Raumpegel sie steuert.
-- **Welches Echo ein Fang bekommt und auf welchem Genelec er erklingt.** Bei den anderen Stimmen wählt die Hörweite des auslösenden Handys das Echo, und es erklingt auf dem Genelec seines Punkts. Einen Fang löst kein Handy aus.
+- **Auf welchem Genelec ein Fang erklingt.** Bei den anderen Stimmen erklingt das Echo auf dem Genelec des Punkts, von dem die Antwort ausging. Einen Fang löst kein Handy aus. ~~Welches Echo er bekommt~~: entschieden am 2026-12-02, immer Echo 1, unverändert, damit man sich erkennt.
 - **Ob der Fächer von SA3 Medium neben SA3 Small bleibt.** Beide teilen sich eine Stimmen-Leitung.
 - **Ob der Zustand des Teppichs über Nacht gespeichert wird.** Er besteht nur aus den Delay-Puffern, wenige MB. Er enthielte dann auch Fänge vom Raum, und ein Fang wird nie als Datei gespeichert (`kommunikation.md`).

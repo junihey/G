@@ -96,7 +96,7 @@ Vier Festlegungen aus der RNBO-Notiz:
 | **halten** | Flug in Richtung der Zone, wird mit der Haltedauer schneller | die Geschwindigkeit steuert eine Wind- oder Rauschschicht |
 | **tippen** | kurzer Schub | kleiner Transient, wie ein Flügelschlag |
 | **Doppeltap** | Fokusflug: weicher Kameraflug zu dem Punkt, der am nächsten am Tap-Strahl liegt | blendet über ein bis zwei Sekunden zu dessen Preset |
-| **wischen, beliebige Richtung** | **Echolot**: ein leuchtendes Teilchen fliegt in die Wischrichtung | trifft es ein Feld, erklingt dessen Preset kurz aus der Ferne, leiser und mit Hall |
+| **wischen, beliebige Richtung** | **Echolot**: ein leuchtendes Teilchen fliegt in die Wischrichtung | trifft es ein Feld, erklingt dessen Preset kurz aus der Ferne, leiser und mit Hall, einen Atemzug nach dem Wischen, egal wie weit das Feld ist (seit 2026-12-02) |
 | **wischen nach unten** | **Lesezeichen ablegen**: an der Position erscheint eine kleine Kugel | sie speichert die Mischung, die gerade klingt, und spielt sie beim nächsten Besuch wieder, unabhängig von der Hörweite |
 | **wischen nach oben** | das letzte Lesezeichen verschwindet | — |
 
@@ -226,7 +226,7 @@ Ein Tap auf ein Werk löst vier Dinge zugleich aus:
 
 Weil das Schild HTML ist, lesen Screenreader, VoiceOver und TalkBack es vor.
 
-**Schließen:** ein zweiter Tap, oder weiterfliegen. Danach blendet die Erweiterung wieder ein.
+**Schließen:** ein zweiter Tap, oder weiterfliegen. Danach blendet die Erweiterung über einen Atemzug wieder ein, ohne Pause davor. Für diesen Moment steht der Scan fast allein (seit 2026-12-02).
 
 ### Der Boost
 
@@ -390,7 +390,7 @@ Der Bildschirm V4 liegt am Rand des Teppichs auf dem Boden, das feste Handy M1 h
 |---|---|
 | ein ☽, alle 240 s | setzt ein neues Ziel: wie weit die Parameter abweichen |
 | jeder Atemzug, alle 3,33 s | geht einen Schritt auf dieses Ziel zu |
-| jemand bedient M1 | V4 läuft M1 einen Atemzug (3,33 s) hinterher. Erst wenn der Spieler still hält, sind beide Bilder gleich. Lässt er M1 los, läuft V4 wieder auf sein Ziel zu. |
+| jemand bedient M1 | V4 läuft M1 einen Atemzug (3,33 s) hinterher. Erst wenn der Spieler still hält, sind beide Bilder gleich. Lässt er M1 los, erstarrt V4 einen Atemzug lang, fast gleich, und läuft dann voraus auf sein Ziel zu: erst Ahriman, dann Luzifer (`specs\wwww-main\konzept.md`, „Zwei Doppelgänger, nach Ort getrennt“, seit 2026-12-02). |
 
 Wer M1 spielt, sieht seine Welt doppelt. Wer zuschaut, sieht sie sich verwandeln.
 

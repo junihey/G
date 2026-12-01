@@ -95,7 +95,9 @@ Das Gespräch zählt also wenig. Die Konzeption trägt die Note, und sie muss di
 
 **Der Doppelgänger selbst ist bei Steiner ahrimanisch:** „ein solcher Doppelgänger, der viel gescheiter ist“, mit „ahrimanischer Intelligenz“, aber „gar kein Gemüt“ (GA 178, S. 58), ein „ahrimanischer, mephistophelischer Doppelgänger“ (S. 61). Das passt zu Goljadkin junior.
 
-**Für wwww trägt die zweite Ebene**, denn `konzept.md` gibt Ahriman das Erstarren und Luzifer das Auflösen und Entrücken. Dann ist der Doppelgänger, der hinterherläuft, ahrimanisch, und einer, der vorausläuft, luziferisch. Ob der zweite in der Arbeit vorkommt, ist offen.
+**Für wwww trägt die zweite Ebene**, denn `konzept.md` gibt Ahriman das Erstarren und Luzifer das Auflösen und Entrücken. Dann ist der Doppelgänger, der hinterherläuft, ahrimanisch, und einer, der vorausläuft, luziferisch.
+
+**Beide kommen vor, nach Ort getrennt**, entschieden am 2026-12-02 (`konzept.md`, „Zwei Doppelgänger, nach Ort getrennt“). Bild, Teppich und Raum laufen hinterher. Nur V4 läuft voraus, nachdem man M1 losgelassen hat, und vorher erstarrt er einen Atemzug lang. **Der Satz:** „Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir, und dazwischen setzt sich das Ich neu.“
 
 ## Die Eigenleistung
 
@@ -129,11 +131,20 @@ Verschoben aus `einordnung.md` am 2026-12-01. Positionen und Belege stehen dort.
 
 **Was aus den Vorschlägen der Recherche wurde.** Ihren Knopf zu K5, wie bei Lozano-Hemmer, ersetzt der Hinweis auf den Blättern. Ihr Satz zu K2, „Die Steiner-Schau in Wolfsburg wurde für das Weglassen kritisiert, deshalb lege ich den Unterbau als Heft aus“, stützte sich nur auf eine Überschrift. Ihr Satz zu K4, „Wie Herndon verstehe ich die KI als Instrument mit Regeln“, trägt nicht mehr: Herndon trainiert auf der eigenen Stimme und hat die Zustimmung geregelt.
 
+## Hinausgeworfen?
+
+**Der Einwand aus dem Kolloquium:** Bei Dropouts und Schwarz fühlt sich der Besucher vielleicht hinausgeworfen.
+
+**Der Satz:** „Der Entzug ist gewollt. Er ist kurz, er ist angekündigt, und die Rückkehr ist persönlich: Das Bild wächst aus dem eigenen Umriss neu.“
+
+Die Theorie dazu: Rebentischs Freiheit zum Objekt ist Entzug, das Werk entzieht sich der Verfügung → [[specs/rebentisch/uebersicht#Grundbegriffe|Rebentisch, Grundbegriffe]]. Wie es gebaut ist, steht in `specs\wwww-installation\schnitte.md`, „Hinausgeworfen?“.
+
 ## Fragen, die kommen können
 
 | Frage | Wo die Antwort steht |
 |---|---|
 | Was ist deine Arbeit, wenn die Bilder von anderen sind? | oben, „Die Eigenleistung“; `konzept.md`, „Die Arbeit als Übergang und Verwandlung“ |
+| Fühlt man sich im Schwarz nicht hinausgeworfen? | oben, „Hinausgeworfen?“ |
 | Woran erkennt der Besucher den Perspektivwechsel? | oben, „Der Perspektivwechsel in Sätzen“; `specs\wwww-installation\interaktionen.md` |
 | Der Raum ist erst spät bekannt. Wie stabil läuft das? | `specs\wwww-installation\arbeitspunkte.md` |
 | Die vier Kritikpunkte des Professors | `konzept.md`, „Die Kritik des Professors“; `kolloquien.md` |

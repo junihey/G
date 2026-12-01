@@ -107,6 +107,19 @@ Wegmarken und Ratsche zählen nicht. Sie schneiden nur auf dem Handy und kämen 
 
 Ein Fang vom Raummikrofon zählt mit, pausiert aber immer das ganze Bild. Er gehört dem ganzen Raum.
 
+## Hinausgeworfen? — gewählt am 2026-12-02
+
+Im Kolloquium am 2026-12-01 fiel der Einwand: Bei Schnitten und schwarzen Bildern fühlt sich der Besucher vielleicht einfach hinausgeworfen. **Entschieden: hart bleiben.** Der Entzug ist gewollt, Rebentischs Freiheit zum Objekt ist Entzug. Vertretbar ist er, weil er kurz ist, angekündigt wird und die Rückkehr persönlich ist:
+
+| Was | Wie |
+|---|---|
+| **kurz** | Lange schwarz wird es nur beim Atemzug, 3,33 s, und nur wenn der Raum laut wird. Die anderen Dropouts dauern ein Bild bis 80 ms. Der Teppich verstummt nie, im FDN wird ein Impuls eingefügt. |
+| **angekündigt** | Auf den Blättern „barfuß“ steht: „Wird es schwarz, atme einmal. 3,33 s.“ (`aufbau.json`, `O9`). Aus dem Schwarz wird ein gemeinsamer Atemzug. |
+| **ein Anker bleibt** | Schwarz wird nur das Bild der Schleife. M1 und V4 bleiben hell, der Blick hat immer einen Ort. |
+| **die Rückkehr ist persönlich** | Nach dem Schwarz wächst das Bild aus dem, was vor der Kamera steht. Das erste neue Bild ist der eigene Umriss: Man ist der Keim, aus dem es neu wird. |
+
+Nicht gewählt: seltener schwärzen, etwa höchstens ein Atemzug in 30 s.
+
 ## Fliegen und Gyro — gewählt als Versuch
 
 Beide schneiden **nur auf dem Handy**. In Installation und Bild erscheint vom Fliegen nur der Bruch an der Feldgrenze. Fliegen zehn Besucher und jeder Klick ginge auf die Genelecs, fände niemand seinen eigenen wieder.

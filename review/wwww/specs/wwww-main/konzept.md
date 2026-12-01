@@ -2,12 +2,12 @@
 tags: [spec, wwww-main, konzept, titel]
 created: 2026-11-02
 topic: 'Was wwww ist -- der Titel und seine Assoziationen, der Doppelgaenger als Arbeitshypothese, die Arbeit als Uebergang und Verwandlung, die Zusammenarbeit als Form, und die Kritik des Professors'
-verification: 'Vom Nutzer am 2026-11-02 nach dem Gespraech mit dem Professor festgelegt. Die Kritik steht so, wie der Nutzer sie wiedergegeben hat. Der Abschnitt "Was im Uebergang geschieht" ist aus den Stichpunkten des Nutzers von Claude formuliert und vom Nutzer am 2026-11-04 angenommen, die Schnitte als Pausen am selben Tag vom Nutzer korrigiert. Der Doppelgaenger und die Zuordnung der Widersacher stammen vom Nutzer, nicht aus einer Quelle im Vault. Das Heft als Ursprung und die Woerter auf den Punkten vom Nutzer am 2026-11-04; dass die Planeten zu den Bewegungen gehoeren, ist eine Lesart von Claude, vom Nutzer in der Change-Liste bestaetigt. Der Ort des Kaleidoskops in der Welt vom Nutzer am 2026-11-10. Die Werkangabe in "Die Zusammenarbeit als Form" vom Nutzer am 2026-11-24; "Woraus gebaut wird" hat Claude am selben Tag aus den Notizen und dieser Datei zusammengestellt. Der Perspektivwechsel vom Nutzer im Kolloquium am 2026-12-01; die Tabelle ueber die Medien und die Regel "ein Atemzug hinterher" hat Claude am selben Tag aus den Specs vorgeschlagen, der Nutzer hat beide bestaetigt. Nichts davon ist gebaut oder gehoert.'
+verification: 'Vom Nutzer am 2026-11-02 nach dem Gespraech mit dem Professor festgelegt. Die Kritik steht so, wie der Nutzer sie wiedergegeben hat. Der Abschnitt "Was im Uebergang geschieht" ist aus den Stichpunkten des Nutzers von Claude formuliert und vom Nutzer am 2026-11-04 angenommen, die Schnitte als Pausen am selben Tag vom Nutzer korrigiert. Der Doppelgaenger und die Zuordnung der Widersacher stammen vom Nutzer, nicht aus einer Quelle im Vault. Das Heft als Ursprung und die Woerter auf den Punkten vom Nutzer am 2026-11-04; dass die Planeten zu den Bewegungen gehoeren, ist eine Lesart von Claude, vom Nutzer in der Change-Liste bestaetigt. Der Ort des Kaleidoskops in der Welt vom Nutzer am 2026-11-10. Die Werkangabe in "Die Zusammenarbeit als Form" vom Nutzer am 2026-11-24; "Woraus gebaut wird" hat Claude am selben Tag aus den Notizen und dieser Datei zusammengestellt. Der Perspektivwechsel vom Nutzer im Kolloquium am 2026-12-01; die Tabelle ueber die Medien und die Regel "ein Atemzug hinterher" hat Claude am selben Tag aus den Specs vorgeschlagen, der Nutzer hat beide bestaetigt. Das Erstarren als Form der Angst und die zwei Doppelgaenger nach Ort getrennt vom Nutzer am 2026-12-02, vorgeschlagen von Claude. Nichts davon ist gebaut oder gehoert.'
 ---
 
 # Konzept — was wwww ist
 
-Stand 2026-12-01.
+Stand 2026-12-02.
 
 > [!abstract] Der Doppelgänger ist die Hypothese, der Übergang die Arbeit, die Zusammenarbeit ihre Form
 > Der Doppelgänger ist die Arbeitshypothese der ganzen Arbeit, immanent mit dem Übergang verbunden. Der Titel wwww sammelt drei Assoziationen: das Netz ohne Internet, den Laut von Wind und Atem, die Dreieckslinie. Die Arbeit liegt nicht in einem einzelnen Bild, sondern in der Verwandlung zwischen den Beiträgen. Fremde Beiträge sind deshalb kein Mangel, sie sind ihr Material.
@@ -123,10 +123,21 @@ Aus dem Kolloquium am 2026-12-01 (`kolloquien.md`). **Die Arbeit hat zwei Perspe
 |---|---|---|---|---|---|---|
 | **Bild**: Beamer, Kamera, Fläche | Das Kaleidoskop hat 2 Segmente, solange wenig geschieht: man sieht sich doppelt. | Mit jeder Aktion der letzten 10 s kommt ein Segment dazu. | Echter und digitaler Schatten decken sich. | Bewegt man sich, folgt der digitale Schatten einen Atemzug später. | Der Dropout macht die Fläche schwarz. Mit dem Licht verschwinden beide Schatten. | Das Feedback wächst aus dem Raum neu, die Segmente stehen wieder auf 2. |
 | **Handy M1** | Der Kreiselspiegel am Grund zeigt die Welt kopfüber (`welt.md`). | Ferne Arbeiten falten sich zu Blüten. | Im Stillhalten wird das flimmernde Bild ruhig. | Der Schleier bleibt dort stehen, wo man still war. Fliegt man weiter, sieht man ihn von außen. | Der Schleier vergeht. | ein neuer Standpunkt |
-| **Zwilling V4** | M1 hängt oben, V4 liegt unten. | Seine Parameter weichen bis zu einem Ziel ab. | Hält man M1 still, sind beide Bilder gleich. | Im Spiel läuft V4 einen Atemzug hinterher. | Lässt man M1 los, läuft V4 davon. | Schritt für Schritt geht V4 zu einem neuen Ziel. |
+| **Zwilling V4** | M1 hängt oben, V4 liegt unten. | Seine Parameter weichen bis zu einem Ziel ab. | Hält man M1 still, sind beide Bilder gleich. | Im Spiel läuft V4 einen Atemzug hinterher. | Lässt man M1 los, erstarrt V4 einen Atemzug lang. | Dann läuft V4 voraus, Schritt für Schritt zu einem neuen Ziel. |
 | **Teppich, der Klang** | Ein Echo wiederholt den eigenen Laut. | Er versinkt in den 12 Teppich-Leitungen auf drei Genelec. | Echo 1: der eigene Laut, wie er hineinging | Echo 2 und 3: verändert | Er versinkt im Rauschen. | Der Teppich klingt nach allem, was er verschluckt hat. |
 | **Der Raum, physisch** | Die Alu-Lage `O22` spiegelt durch die Ausschnitte der Kacheln `O8`, unter den eigenen Füßen. | Die Ausschnitte zerteilen den Spiegel in viele Fenster. | barfuß: Man spürt, wo man steht. | Das Wackelbild `O18` wechselt beim Herumgehen. | Im Dropout bleibt nur der Körper, kein Schatten. | Man steht, wo die Füße den Teppich berühren. |
 | **Autorschaft**: die Werke von Peter und Johannes | Das Original hängt im Raum, sein Scan liegt im Handy. | Ferne Kopien falten sich. | Man hält die Erweiterung für das Werk. | Ein Tap blendet sie aus: Sie war eine Fassung. | Auch der Scan ist nicht das Werk, ihm fehlt die Materialität. | Das Original an der Wand. Die Erweiterung kehrt zurück und wird neu gesehen. |
+
+**Der Atemzug gehört dem Doppelgänger und dem Raum, nicht jeder Verzögerung.** Eine Geste des eigenen Fingers wartet nie einen Atemzug lang. Wo sie etwas zurückbringt, wie das Galerie-Schild, blendet es über einen Atemzug ein, ohne Pause davor. Vom Nutzer am 2026-12-02.
+
+**Zwei Doppelgänger, nach Ort getrennt.** Vom Nutzer am 2026-12-02, damit es klar bleibt.
+
+| Wo | Richtung | Widersacher |
+|---|---|---|
+| Bild, Teppich, der Raum, V4 im Spiel | hinterher, einen Atemzug: was man gerade war | Ahriman: das Gewordene, das Erstarrte |
+| V4 nach dem Loslassen | voraus, auf ein Ziel zu: was man werden könnte | Luzifer: das Entrückte |
+
+Lässt man M1 los, geschieht an V4 beides nacheinander: Er erstarrt einen Atemzug lang, das ist die Angst, dann läuft er voraus. Nirgends sonst läuft ein Doppelgänger voraus. Warum Ahriman hinten und Luzifer vorne steht, belegt `pruefungsgespraech.md`, „Zwei Doppelgänger“, mit Steiner, GA 181, S. 316.
 
 Wie man das im Gespräch sagt, mit Links in die Hausarbeiten, steht in `pruefungsgespraech.md`.
 
@@ -151,7 +162,7 @@ Wie der Nutzer sie wiedergibt.
 
 **Wo das Kaleidoskop entsteht.** Der Nutzer nennt am 2026-11-04 die Handys `M1` und `M2`, etwa in den einzelnen Arbeiten von Peter und Johannes, die Projektion, den Bildschirm `V4` und den Klang. Wie, ist noch nicht entschieden. In den Arbeiten gilt zusätzlich `originale.md`: Das Original bleibt ein trennbarer Teil. Ein Ort steht seit dem 2026-11-10 fest: In der Welt von `wwww-handy` falten sich die fernen Arbeiten um ihren eigenen Mittelpunkt, je weiter man von der klaren Luft einer Arbeit entfernt ist. Beim Ankommen laufen die Kopien zu einer Arbeit zusammen (`specs\wwww-handy\welt.md`).
 
-**Wie weit die Angst geht.** Die Angst gehört zu Ahriman. Noch nicht entschieden ist, ob und wie sie erlebbar wird. Die Möglichkeiten, von Claude vorgeschlagen:
+**Wie weit die Angst geht.** Die Angst gehört zu Ahriman. **Entschieden am 2026-12-02: ein kurzes Erstarren**, einen Atemzug lang (oben, „Der Perspektivwechsel“). Die Möglichkeiten, von Claude vorgeschlagen:
 
 | Möglichkeit | Was geschieht | Was es kostet |
 |---|---|---|
