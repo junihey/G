@@ -11,6 +11,16 @@
 			"label": "Rechner und Klang"
 		},
 		{
+			"id": "g-bild",
+			"type": "group",
+			"x": 7985,
+			"y": -215,
+			"width": 3440,
+			"height": 7424,
+			"color": "2",
+			"label": "Bild"
+		},
+		{
 			"id": "g-raum",
 			"type": "group",
 			"x": -175,
@@ -29,16 +39,6 @@
 			"height": 9554,
 			"color": "6",
 			"label": "Handy"
-		},
-		{
-			"id": "g-bild",
-			"type": "group",
-			"x": 7985,
-			"y": -215,
-			"width": 3440,
-			"height": 7424,
-			"color": "2",
-			"label": "Bild"
 		},
 		{
 			"id": "g-konzept",
@@ -70,6 +70,24 @@
 			"label": "Performance"
 		},
 		{
+			"id": "performance-setup",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, gehört zur Aufführung, nicht zur Installation; leiht sich deren Genelec\n> \n> **Bezug**\n> → **teppich**: der Teppich kommt auf IN 2\n> ← **raum der Performance**: der Panner des Mix-Patch\n\n**[[review/wwww/specs/wwww-performance/setup.md|setup]]**\n\n![[review/wwww/specs/wwww-performance/setup.md#^blick]]",
+			"x": 11605,
+			"y": -155,
+			"width": 760,
+			"height": 1214
+		},
+		{
+			"id": "performance-raum",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, gehört zur Aufführung, nicht zur Installation\n> \n> **Bezug**\n> → **setup der Performance**: der Panner des Mix-Patch\n\n**[[review/wwww/specs/wwww-performance/raum.md|raum]]**\n\n![[review/wwww/specs/wwww-performance/raum.md#^blick]]",
+			"x": 12485,
+			"y": -155,
+			"width": 760,
+			"height": 1222
+		},
+		{
 			"id": "magenta",
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **R1** Installationsrechner\n> \n> **Bezug**\n> ← **modelle**: RT2 Small auf dem Mac mini\n> \n> **Motive, klingt an:** 12 Kraftzentren, 7 Bewegungen · Feedback, Kopplung\n\n## magenta-rt2\n![[review/wwww/specs/wwww-main/review/bilder/schema-magenta.svg]]\n\nKann Magenta RealTime 2 live spielen, während Max die Stilstärke moduliert?\n\n**Stand:** Auf dem PC nur ein Konzept, es braucht WSL2. Auf dem Mac mini läuft RT2 Small mit `mrt2~`, gemessen am 13.10.: etwa 1 GB Speicher, 25 bis 28 % CPU. Das Rattern verschwand mit `buffersize 8192`, das kostet 170 ms Verzögerung.\n**Start:** nichts zu starten auf diesem Rechner.\n\n> [!danger] Frage an dich\n> Die Zahl der Handys an jedem der 12 Punkte gewichtet die Stil-Vorgaben. Merkt ein Besucher, dass er mitspielt?",
@@ -87,16 +105,6 @@
 			"y": -155,
 			"width": 760,
 			"height": 1423
-		},
-		{
-			"id": "marke-kommunikation",
-			"type": "text",
-			"text": "**geändert 30.11.**",
-			"x": 4865,
-			"y": -185,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
 		},
 		{
 			"id": "teppich",
@@ -146,15 +154,6 @@
 			"color": "5"
 		},
 		{
-			"id": "artefakte-digital",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **M1** Festes Handy · **M2** Besucher-Handys\n> \n> **Bezug**\n> → **artefakte**: das Gegenstück zu den Modellen\n> → **schnitte**: harte Schnitte im Audio ?\n> → **teppich**: Färbung vor dem Netz ?\n\n**[[review/wwww/specs/wwww-installation/artefakte-digital.md|artefakte-digital]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-artefakte-digital.svg]]\n\n![[review/wwww/specs/wwww-installation/artefakte-digital.md#^blick]]",
-			"x": 7045,
-			"y": 3952,
-			"width": 760,
-			"height": 1570
-		},
-		{
 			"id": "modelle",
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **M2** Besucher-Handys\n> \n> **Bezug**\n> → **magenta-rt2**: RT2 Small auf dem Mac mini\n> → **sa3-medium**: SA3 Medium vorab auf dem PC\n> → **Klang des Handys**: RAVE v1, das einzige Modell auf dem Handy\n> ← **artefakte**: verstärkt ihre Schwächen\n> \n> **Motive:** Keine Entscheidung darf Kraft kosten · 12 Kraftzentren, 7 Bewegungen · 3 in 1 in 3 · Vokale · Polaritäten, Dopplung, Symmetrie, Zwilling · Verwandlung, Metamorphose, Kaleidoskop · Feedback, Kopplung · Kugel als Absolutum?\n\n**[[review/wwww/specs/wwww-installation/modelle.md|modelle]]**\n\n![[review/wwww/specs/wwww-installation/modelle.md#^blick]]",
@@ -173,14 +172,22 @@
 			"height": 1010
 		},
 		{
-			"id": "marke-modelle",
+			"id": "fdn",
 			"type": "text",
-			"text": "**geändert 30.11.**",
-			"x": 4865,
-			"y": 3922,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
+			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **A2** Nahfeld-Monitore\n> \n> **Bezug**\n> ← **teppich**: läuft in den 16 Leitungen\n> ← **zahlen**: Längen der 16 Leitungen ?\n> ← **morphing**: eine Kurve für d ?\n> \n> **Motive, klingt an:** Feedback, Kopplung\n\n**[[review/wwww/specs/wwww-installation/fdn.md|fdn]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-fdn.svg]]\n\n![[review/wwww/specs/wwww-installation/fdn.md#^blick]]",
+			"x": 5285,
+			"y": -155,
+			"width": 760,
+			"height": 2297
+		},
+		{
+			"id": "artefakte-digital",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **M1** Festes Handy · **M2** Besucher-Handys\n> \n> **Bezug**\n> → **artefakte**: das Gegenstück zu den Modellen\n> → **schnitte**: harte Schnitte im Audio ?\n> → **teppich**: Färbung vor dem Netz ?\n\n**[[review/wwww/specs/wwww-installation/artefakte-digital.md|artefakte-digital]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-artefakte-digital.svg]]\n\n![[review/wwww/specs/wwww-installation/artefakte-digital.md#^blick]]",
+			"x": 7045,
+			"y": 3952,
+			"width": 760,
+			"height": 1570
 		},
 		{
 			"id": "artefakte",
@@ -201,25 +208,6 @@
 			"height": 1390
 		},
 		{
-			"id": "kopf",
-			"type": "text",
-			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 30.11. · **bild-schleife** · wwww-installation: Die Bild-Schleife hat eine Reihenfolge des Baus in elf Phasen -- der Kern wird ein Baustein feedback\n2. 30.11. · **Klang des Handys** · wwww-installation: Handys und Klang bewegen die Regler der Bild-Schleife -- zwoelf neue Steuerstroeme, keiner gestrichen\n3. 30.11. · **kommunikation** · wwww-installation: Handys und Klang bewegen die Regler der Bild-Schleife -- zwoelf neue Steuerstroeme, keiner gestrichen\n4. 30.11. · **konzept** · wwww-installation: Die Schichten der Bild-Schleife duerfen bei einem Schnitt wandern -- Recherche und jit.geom-Patch liegen jetzt bei der Spec\n5. 30.11. · **granit-projektion** · wwww-installation: Die Schichten der Bild-Schleife duerfen bei einem Schnitt wandern -- Recherche und jit.geom-Patch liegen jetzt bei der Spec\n6. 30.11. · **schnitte** · wwww-installation: Ein Schnitt setzt das Bild zurueck, statt die Kamera blind zu machen\n7. 30.11. · **modelle** · wwww-installation: Die Bild-Schleife hat eine eigene Spec -- die Kamera zaehlt den Bild-Anteil, und jeder Schnitt misst den Raum neu\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
-			"x": -3755,
-			"y": -155,
-			"width": 1560,
-			"height": 1180
-		},
-		{
-			"id": "5597d6273727c7ac",
-			"type": "text",
-			"text": "## Treffen 01.12.2026 · Kolloquium wwww\n\n### Vorstellen, vom Besucher zur Technik\n1. **Worum es geht.** Der Raum entsteht durch Verhalten, nicht durch Wände. Deshalb lässt sich der Klang begrenzen, aber nicht abschotten. → [[review/wwww/specs/wwww-installation/raum|raum]]\n2. **Wann der Klang angeht.** Geste am Handy oder jemand auf dem Teppich. Die Raumlautstärke regelt nur den Pegel, nach bis zu 60 s ohne Besucher ist es still. → [[review/wwww/specs/wwww-installation/raum#Aktivierung|raum · Aktivierung]]\n3. **Der Teppich als „3 in 1 in 3“.** 16 Leitungen, jeder der drei Genelecs trägt 4 der 12 Punkte. → [[review/wwww/specs/wwww-installation/teppich|teppich]] · [[review/wwww/specs/wwww-installation/fdn|fdn]]\n4. **Das Raummikrofon und die Fänge.** Nie laufend auf die Lautsprecher, nur in Fängen von 3,33 s. → [[review/wwww/specs/wwww-installation/kommunikation#Das Raummikrofon|kommunikation · Das Raummikrofon]]\n5. **Artefakte als Material.** Ein umgeschaltetes Bit macht leise Töne um 22,5 dB lauter. → [[review/wwww/specs/wwww-installation/artefakte-digital#Was für den Bau gilt|artefakte-digital · Was für den Bau gilt]]\n6. **Die Performance.** Drei Stimmen und ein Geist auf vier Lautsprechern, die Genelecs werden geliehen. → [[review/wwww/specs/wwww-performance/raum|raum (Performance)]] · [[review/wwww/specs/wwww-performance/setup|setup]]\n\n### Fragen\n\n**Raum und Bild** → [[review/wwww/specs/wwww-installation/raum#Die Abgrenzung des Bilds|raum · Abgrenzung des Bilds]] · [[review/wwww/specs/wwww-installation/aufbau-technik.pdf|aufbau-technik.pdf]]\n- Wohin kommt das Bild? Kamera und Beamer, Kamera und Bildschirm, oder beides zusammen?\n- Was kann Uwe Gönnert stellen? Einen Tageslicht-Beamer, zum Beispiel ViewSonic LS740HD, vielleicht einen zweiten Bildschirm. Wie hell, welcher Abstand, welche Kabelwege?\n\n**Sicherung und Betrieb** → [[review/wwww/specs/mac-mini/konzept#5. Der macOS-Host: Ausstellung|mac-mini · Host als Ausstellung]] · [[review/wwww/specs/wwww-main/raw/Installation_Betriebsdokumentation|Betriebsdokumentation]]\n- Wie sichern wir den Mac mini? Ein abschließbares Gehäuse wie Maclock?\n- Wer schaltet ein und aus: Taster, Steckdosenleiste oder Zeitplan? Nach einem Stromausfall startet der Mac von selbst.\n- Wie lange dürfen die Genelecs am Stück laufen? Der Teppich läuft den ganzen Ausstellungstag.\n\n**Genelecs** → [[review/wwww/specs/wwww-installation/teppich|teppich]] · [[review/wwww/specs/wwww-installation/aufbau-technik.pdf|aufbau-technik.pdf]]\n- Welches Modell, wie viele? Geplant sind drei, `aufbau.json` nennt vier.\n- Lassen sie sich einmessen? GLM gibt es nur bei den SAM-Modellen 83x0.\n- Gehen sie bei Stille in Standby, und wachen sie schnell genug auf?\n- Wo stehen sie: Abstand, Höhe, Ausrichtung um den Teppich?\n\n**Lautstärke** → [[review/wwww/specs/wwww-installation/raum#Die Abgrenzung des Klangs|raum · Abgrenzung des Klangs]] · [[review/wwww/specs/wwww-installation/kommunikation#Was offen ist|kommunikation · Was offen ist]]\n- Wie laut darf es hier werden, und wer ist nebenan?\n- Welcher Limiter schützt die Lautsprecher gegen den Sprung um 22,5 dB?\n- Wo steht das Mikrofon? Gibt es Rückkopplung, und wie viel Zeit bleibt zum Einmessen?\n\n**Performance** → [[review/wwww/specs/wwww-performance/setup#Die Installation einbinden|setup · Installation einbinden]] · [[review/wwww/specs/wwww-performance/setup#Aufstellung|setup · Aufstellung]]\n- Dürfen die Genelecs für die Performance anders stehen? Kommt ein Sub dazu?\n- Wann und wie lange? Termin, Zeit für Umbau und Probe. Drums und Teppich (2,4 × 2,4 m) passen nicht zusammen.",
-			"x": -4615,
-			"y": -155,
-			"width": 820,
-			"height": 1200,
-			"color": "3"
-		},
-		{
 			"id": "vektor",
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **vermutet:** **V1** Tageslicht-Beamer\n> \n> **Bezug**\n> → **bild-schleife**: Formen in Schicht 2\n> \n> **Motive, klingt an:** Polaritäten, Dopplung, Symmetrie, Zwilling · Verwandlung, Metamorphose, Kaleidoskop\n\n## max-bausteine/vektorfiguren\n![[review/wwww/specs/wwww-main/review/bilder/schema-vektor.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/vektorfiguren.png]]\n![[review/wwww/specs/wwww-main/review/bilder/vektorfiguren-figur.png]]\n*Oben das Fenster `look`, unten das Fenster `figur`, beide halb zwischen Geländer und Wald.*\n\nEin Editor in Jitter für Figuren aus Punkten, Linien und Flächen. Eine Bewegung legt sich darüber, auf Ankern sitzen Kopien von Formen. Das Fenster `look` blendet zwischen Bild A und Bild B über.\n\n**Stand:** drei Ebenen und die Überblendung seit 16.10., Speichern und Laden seit 21.10. Seit 29.10. liegen drei Stände über Nachtfotos. Zwischen Geländer und Wald wandern Punkte und Foto zugleich, die Pfosten werden zu Stämmen.\n**Start:** `max\\figur-editor.maxpat` lädt Stand 2 und 3 mit ihren Fotos von selbst. Das Zahlenfeld „Überblenden Stand 2 → 3“ unten links morpht vom Geländer in den Wald.\n\n> [!danger] Frage an dich\n> Handgesetzte Figuren neben generierten Bildern: wofür stehen sie im Raum?",
@@ -228,24 +216,6 @@
 			"width": 760,
 			"height": 2256,
 			"color": "2"
-		},
-		{
-			"id": "performance-setup",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, gehört zur Aufführung, nicht zur Installation; leiht sich deren Genelec\n> \n> **Bezug**\n> → **teppich**: der Teppich kommt auf IN 2\n> ← **raum der Performance**: der Panner des Mix-Patch\n\n**[[review/wwww/specs/wwww-performance/setup.md|setup]]**\n\n![[review/wwww/specs/wwww-performance/setup.md#^blick]]",
-			"x": 11605,
-			"y": -155,
-			"width": 760,
-			"height": 1214
-		},
-		{
-			"id": "performance-raum",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, gehört zur Aufführung, nicht zur Installation\n> \n> **Bezug**\n> → **setup der Performance**: der Panner des Mix-Patch\n\n**[[review/wwww/specs/wwww-performance/raum.md|raum]]**\n\n![[review/wwww/specs/wwww-performance/raum.md#^blick]]",
-			"x": 12485,
-			"y": -155,
-			"width": 760,
-			"height": 1222
 		},
 		{
 			"id": "schnitte",
@@ -273,25 +243,6 @@
 			"y": 2637,
 			"width": 760,
 			"height": 2072,
-			"color": "2"
-		},
-		{
-			"id": "vereinbarung",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“ · **O30** Ölbild · Peter Piek · „Blaues Bild“\n> \n> **Bezug**\n> → **daten**: der Widerruf als Spalte\n> ← **originale**: macht den Widerruf technisch möglich\n\n**[[review/wwww/specs/wwww-main/vereinbarung.md|vereinbarung]]**\n\n![[review/wwww/specs/wwww-main/vereinbarung.md#^blick]]",
-			"x": -1995,
-			"y": 4999,
-			"width": 760,
-			"height": 1102
-		},
-		{
-			"id": "granit",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **V1** Tageslicht-Beamer · **V3** Projektionsfläche\n> \n> **Bezug**\n> → **granit-projektion**: Kanten werden Übergänge\n> \n> **Motive, klingt an:** Minerale\n\n## granit-atlas\n![[review/wwww/specs/wwww-main/review/bilder/schema-granit.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/granit-atlas.png]]\nGranit und seine Familien als Netz: 109 Steine und Stoffe, 178 Beziehungen mit Quellen.\n\n**Stand:** Ausgabe 2 vom 19.10., läuft ohne Server.\n**Öffnen:** [Atlas](file:///C:/Users/nolte/Desktop/zaehlen/granit-atlas/index.html)\n\n> [!danger] Frage an dich\n> Liest man die Verwandlung in der Projektion, ohne die Begriffe zu kennen? Oder braucht es das Mesh mit den Wörtern?",
-			"x": 8005,
-			"y": -155,
-			"width": 760,
-			"height": 1628,
 			"color": "2"
 		},
 		{
@@ -324,13 +275,34 @@
 			"color": "2"
 		},
 		{
-			"id": "fdn",
+			"id": "marke-kommunikation",
 			"type": "text",
-			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **A2** Nahfeld-Monitore\n> \n> **Bezug**\n> ← **teppich**: läuft in den 16 Leitungen\n> ← **zahlen**: Längen der 16 Leitungen ?\n> ← **morphing**: eine Kurve für d ?\n> \n> **Motive, klingt an:** Feedback, Kopplung\n\n**[[review/wwww/specs/wwww-installation/fdn.md|fdn]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-fdn.svg]]\n\n![[review/wwww/specs/wwww-installation/fdn.md#^blick]]",
-			"x": 5285,
+			"text": "**geändert 30.11.**",
+			"x": 4865,
+			"y": -185,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
+		},
+		{
+			"id": "marke-modelle",
+			"type": "text",
+			"text": "**geändert 30.11.**",
+			"x": 4865,
+			"y": 3922,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
+		},
+		{
+			"id": "granit",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **V1** Tageslicht-Beamer · **V3** Projektionsfläche\n> \n> **Bezug**\n> → **granit-projektion**: Kanten werden Übergänge\n> \n> **Motive, klingt an:** Minerale\n\n## granit-atlas\n![[review/wwww/specs/wwww-main/review/bilder/schema-granit.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/granit-atlas.png]]\nGranit und seine Familien als Netz: 109 Steine und Stoffe, 178 Beziehungen mit Quellen.\n\n**Stand:** Ausgabe 2 vom 19.10., läuft ohne Server.\n**Öffnen:** [Atlas](file:///C:/Users/nolte/Desktop/zaehlen/granit-atlas/index.html)\n\n> [!danger] Frage an dich\n> Liest man die Verwandlung in der Projektion, ohne die Begriffe zu kennen? Oder braucht es das Mesh mit den Wörtern?",
+			"x": 8005,
 			"y": -155,
 			"width": 760,
-			"height": 2297
+			"height": 1628,
+			"color": "2"
 		},
 		{
 			"id": "marke-schnitte",
@@ -372,15 +344,6 @@
 			"height": 2312
 		},
 		{
-			"id": "daten",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **M2** Besucher-Handys\n> \n> **Bezug**\n> → **welt**: die Szene liest die Abschnitte\n> → **aufstieg**: Klänge kommen zur Laufzeit in den Puffer\n> → **discord**: die Konten und die Stufen 1, 3, 7, 12\n> ← **originale**: die Bildbeschreibung als Pflichtfeld\n> ← **vereinbarung**: der Widerruf als Spalte\n\n**[[review/wwww/specs/wwww-netz/daten.md|daten]]**\n\n![[review/wwww/specs/wwww-netz/daten.md#^blick]]",
-			"x": 3445,
-			"y": 8017,
-			"width": 760,
-			"height": 1197
-		},
-		{
 			"id": "steuerung",
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **M2** Besucher-Handys · **M1** Festes Handy · **V4** Ultrawide-Bildschirm\n> \n> **Bezug**\n> → **aufstieg**: Felder werden über den Arbeiten zu Säulen\n> ← **welt**: Schnatz und Mikroräume bedienen\n> ← **netz**: Verbinder, wo sich zwei Felder überlappen\n> ← **webmcp**: jede Taste ein Werkzeug\n> ← **Klang des Handys**: die Gesten mischen die Presets in RNBO\n> ← **morphing**: Gruppenkurven für die Mischung ?\n> \n> **Motive:** 12 Kraftzentren, 7 Bewegungen\n> **Motive, klingt an:** Polaritäten, Dopplung, Symmetrie, Zwilling · Kugel als Absolutum?\n\n**[[review/wwww/specs/wwww-handy/steuerung.md|steuerung]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-steuerung.svg]]\n\n![[review/wwww/specs/wwww-handy/steuerung.md#^blick]]",
@@ -388,16 +351,6 @@
 			"y": -155,
 			"width": 760,
 			"height": 2216
-		},
-		{
-			"id": "marke-handy-klang",
-			"type": "text",
-			"text": "**geändert 30.11.**",
-			"x": 3905,
-			"y": 2151,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
 		},
 		{
 			"id": "schichten",
@@ -408,6 +361,88 @@
 			"width": 760,
 			"height": 1684,
 			"color": "6"
+		},
+		{
+			"id": "raum-titel-bahn",
+			"type": "text",
+			"text": "**Bahn**, wenn ein Flur oder ein langer Streifen frei ist",
+			"x": -135,
+			"y": 2574,
+			"width": 1015,
+			"height": 120
+		},
+		{
+			"id": "raum-titel-ecke",
+			"type": "text",
+			"text": "**Ecke**, wenn zwei Wände frei sind",
+			"x": 920,
+			"y": 2574,
+			"width": 1015,
+			"height": 120
+		},
+		{
+			"id": "raum-karte-bahn",
+			"type": "file",
+			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-bahn.svg",
+			"x": -135,
+			"y": 2714,
+			"width": 1015,
+			"height": 587
+		},
+		{
+			"id": "raum-karte-ecke",
+			"type": "file",
+			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-ecke.svg",
+			"x": 920,
+			"y": 2714,
+			"width": 758,
+			"height": 800
+		},
+		{
+			"id": "raum-karte",
+			"type": "file",
+			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-insel.svg",
+			"x": -135,
+			"y": -135,
+			"width": 2070,
+			"height": 1688
+		},
+		{
+			"id": "raum-legende",
+			"type": "text",
+			"text": "**Groß: Insel**, wenn eine freie Fläche im Raum da ist. Klein darunter: Bahn und Ecke.\nNur in Insel: O21. **Offen, in keinem Plan:** .\n\n| Kürzel | Element | Kürzel | Element |\n|---|---|---|---|\n| **O9** | Papier-Blätter · „barfuß“ | **L1** | Blaue LEDs |\n| **O8** | Teppich aus gewebten Kacheln | **V4** | Ultrawide-Bildschirm |\n| **O10** | Tetraeder | **O11** | Farbstiftzeichnung · Johannes Myller · „Kortex“ |\n| **R1** | Installationsrechner | **O30** | Ölbild · Peter Piek · „Blaues Bild“ |\n| **A1** | Audio-Interface | **O13** | Calcit-Stufe |\n| **A2** | Nahfeld-Monitore | **O12** | Hibiskus-Blätter |\n| **A5** | Raum-Mikrofon | **O14** | Papier-Blätter · „einlesen“ |\n| **V1** | Tageslicht-Beamer | **E1** | Stromanschluss |\n| **V2** | Tageslicht-Kamera | **O18** | Versandkarton |\n| **V3** | Projektionsfläche | **O19** | Vogelmaske |\n| **N1** | WLAN-Router | **O20** | Getreide-Sack |\n| **N2** | QR-Codes · Standorte A, B, C | **O21** | Toast-Scheiben |\n| **M1** | Festes Handy | **O22** | Teppich aus Hafermilchpackungen |\n| **M2** | Besucher-Handys | **O23** | Eurobehälter |\n| **O1** | Apfelstab | **B1** | Federzug |\n| **O3** | Heft · Kommentarspalte „Himmel“ | **O25** | Quarz-Stufe |\n| **O4** | Veröffentlichung · Herz | **O26** | Granit-Quader |\n| **O5** | Big Bag | **O28** | Feldspat-Turmalin-Handstück |\n| **O6** | Baumscheiben | **O29** | Gneis-Azurit-Perlenkette |\n| **O7** | Big Bag |  |  |",
+			"x": -135,
+			"y": 1594,
+			"width": 2070,
+			"height": 940
+		},
+		{
+			"id": "raum",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O9** Papier-Blätter · „barfuß“ · **O5** Big Bag · **O7** Big Bag · **O10** Tetraeder\n> \n> **Bezug**\n> → **teppich**: die Ruhe als Regel\n> → **kommunikation**: das Raummikrofon\n> ← **konzept**: was die Arbeit ist und wie sie steht\n\n**[[review/wwww/specs/wwww-installation/raum.md|raum]]**\n\n![[review/wwww/specs/wwww-installation/raum.md#^blick]]",
+			"x": -155,
+			"y": 3595,
+			"width": 760,
+			"height": 1346
+		},
+		{
+			"id": "daten",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **R1** Installationsrechner · **M2** Besucher-Handys\n> \n> **Bezug**\n> → **welt**: die Szene liest die Abschnitte\n> → **aufstieg**: Klänge kommen zur Laufzeit in den Puffer\n> → **discord**: die Konten und die Stufen 1, 3, 7, 12\n> ← **originale**: die Bildbeschreibung als Pflichtfeld\n> ← **vereinbarung**: der Widerruf als Spalte\n\n**[[review/wwww/specs/wwww-netz/daten.md|daten]]**\n\n![[review/wwww/specs/wwww-netz/daten.md#^blick]]",
+			"x": 3445,
+			"y": 8017,
+			"width": 760,
+			"height": 1197
+		},
+		{
+			"id": "marke-handy-klang",
+			"type": "text",
+			"text": "**geändert 30.11.**",
+			"x": 3905,
+			"y": 2151,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
 		},
 		{
 			"id": "discord",
@@ -474,6 +509,24 @@
 			"color": "3"
 		},
 		{
+			"id": "verraeumlichung",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“\n> **vermutet:** **M2** Besucher-Handys\n> \n> **Bezug**\n> → **wwww-threejs-schichten**: jede Ansicht ein Eintrag im Viewer\n> ← **welt**: Splats als Inhalt eines Mikroraums\n> \n> **Motive, klingt an:** 3 in 1 in 3\n\n**[[review/wwww/specs/wwww-handy/verraeumlichung.md|verraeumlichung]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-verraeumlichung.svg]]\n\n![[review/wwww/specs/wwww-handy/verraeumlichung.md#^blick]]",
+			"x": 2565,
+			"y": 2181,
+			"width": 760,
+			"height": 1486
+		},
+		{
+			"id": "vereinbarung",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“ · **O30** Ölbild · Peter Piek · „Blaues Bild“\n> \n> **Bezug**\n> → **daten**: der Widerruf als Spalte\n> ← **originale**: macht den Widerruf technisch möglich\n\n**[[review/wwww/specs/wwww-main/vereinbarung.md|vereinbarung]]**\n\n![[review/wwww/specs/wwww-main/vereinbarung.md#^blick]]",
+			"x": -1995,
+			"y": 4999,
+			"width": 760,
+			"height": 1102
+		},
+		{
 			"id": "herz",
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **O4** Veröffentlichung · Herz\n\n## Herz Wasserstoff\nEine weitere Veröffentlichung, die ausliegt. Das Material: Herz, Wasserstoff, Wärmeäther, die sechs Nebenübungen.\n\n**Stand:** Sammlung, Format noch offen.\n**Öffnen:** [[review/wwww/specs/wwww-installation/raw/herz wasserstoff/wasserstoff.md|wasserstoff.md]]\n\n> [!danger] Frage an dich\n> Welche Form trägt das Material: ein Heft wie 25920, ein Faltblatt oder ein Plakat?",
@@ -503,42 +556,6 @@
 			"height": 1483
 		},
 		{
-			"id": "verraeumlichung",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“\n> **vermutet:** **M2** Besucher-Handys\n> \n> **Bezug**\n> → **wwww-threejs-schichten**: jede Ansicht ein Eintrag im Viewer\n> ← **welt**: Splats als Inhalt eines Mikroraums\n> \n> **Motive, klingt an:** 3 in 1 in 3\n\n**[[review/wwww/specs/wwww-handy/verraeumlichung.md|verraeumlichung]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-verraeumlichung.svg]]\n\n![[review/wwww/specs/wwww-handy/verraeumlichung.md#^blick]]",
-			"x": 2565,
-			"y": 2181,
-			"width": 760,
-			"height": 1486
-		},
-		{
-			"id": "raum-titel-bahn",
-			"type": "text",
-			"text": "**Bahn**, wenn ein Flur oder ein langer Streifen frei ist",
-			"x": -135,
-			"y": 2574,
-			"width": 1015,
-			"height": 120
-		},
-		{
-			"id": "raum-titel-ecke",
-			"type": "text",
-			"text": "**Ecke**, wenn zwei Wände frei sind",
-			"x": 920,
-			"y": 2574,
-			"width": 1015,
-			"height": 120
-		},
-		{
-			"id": "raum-karte-bahn",
-			"type": "file",
-			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-bahn.svg",
-			"x": -135,
-			"y": 2714,
-			"width": 1015,
-			"height": 587
-		},
-		{
 			"id": "marke-konzept",
 			"type": "text",
 			"text": "**geändert 30.11.**",
@@ -547,15 +564,6 @@
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
-		},
-		{
-			"id": "raum-karte-ecke",
-			"type": "file",
-			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-ecke.svg",
-			"x": 920,
-			"y": 2714,
-			"width": 758,
-			"height": 800
 		},
 		{
 			"id": "konzept",
@@ -576,15 +584,6 @@
 			"height": 1214
 		},
 		{
-			"id": "raum-karte",
-			"type": "file",
-			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-insel.svg",
-			"x": -135,
-			"y": -135,
-			"width": 2070,
-			"height": 1688
-		},
-		{
 			"id": "motive",
 			"type": "text",
 			"text": "> [!info] Motive\n> Zehn Motive ziehen sich durch die ganze Arbeit. Jede Karte nennt im blauen Kasten, welche bei ihr vorkommen. **„Ausdrücklich“** heißt, ihre Spec nennt das Motiv selbst. **„Klingt an“** ist eine Lesart, nicht festgelegt.\n\n**[[review/wwww/specs/wwww-main/motive.md|motive]]**\n\n![[review/wwww/specs/wwww-main/motive.md#^blick]]\n\n![[review/wwww/specs/wwww-main/motive.md#^orte]]",
@@ -592,24 +591,6 @@
 			"y": 1179,
 			"width": 1640,
 			"height": 2418
-		},
-		{
-			"id": "raum-legende",
-			"type": "text",
-			"text": "**Groß: Insel**, wenn eine freie Fläche im Raum da ist. Klein darunter: Bahn und Ecke.\nNur in Insel: O21. **Offen, in keinem Plan:** .\n\n| Kürzel | Element | Kürzel | Element |\n|---|---|---|---|\n| **O9** | Papier-Blätter · „barfuß“ | **L1** | Blaue LEDs |\n| **O8** | Teppich aus gewebten Kacheln | **V4** | Ultrawide-Bildschirm |\n| **O10** | Tetraeder | **O11** | Farbstiftzeichnung · Johannes Myller · „Kortex“ |\n| **R1** | Installationsrechner | **O30** | Ölbild · Peter Piek · „Blaues Bild“ |\n| **A1** | Audio-Interface | **O13** | Calcit-Stufe |\n| **A2** | Nahfeld-Monitore | **O12** | Hibiskus-Blätter |\n| **A5** | Raum-Mikrofon | **O14** | Papier-Blätter · „einlesen“ |\n| **V1** | Tageslicht-Beamer | **E1** | Stromanschluss |\n| **V2** | Tageslicht-Kamera | **O18** | Versandkarton |\n| **V3** | Projektionsfläche | **O19** | Vogelmaske |\n| **N1** | WLAN-Router | **O20** | Getreide-Sack |\n| **N2** | QR-Codes · Standorte A, B, C | **O21** | Toast-Scheiben |\n| **M1** | Festes Handy | **O22** | Teppich aus Hafermilchpackungen |\n| **M2** | Besucher-Handys | **O23** | Eurobehälter |\n| **O1** | Apfelstab | **B1** | Federzug |\n| **O3** | Heft · Kommentarspalte „Himmel“ | **O25** | Quarz-Stufe |\n| **O4** | Veröffentlichung · Herz | **O26** | Granit-Quader |\n| **O5** | Big Bag | **O28** | Feldspat-Turmalin-Handstück |\n| **O6** | Baumscheiben | **O29** | Gneis-Azurit-Perlenkette |\n| **O7** | Big Bag |  |  |",
-			"x": -135,
-			"y": 1594,
-			"width": 2070,
-			"height": 940
-		},
-		{
-			"id": "raum",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O9** Papier-Blätter · „barfuß“ · **O5** Big Bag · **O7** Big Bag · **O10** Tetraeder\n> \n> **Bezug**\n> → **teppich**: die Ruhe als Regel\n> → **kommunikation**: das Raummikrofon\n> ← **konzept**: was die Arbeit ist und wie sie steht\n\n**[[review/wwww/specs/wwww-installation/raum.md|raum]]**\n\n![[review/wwww/specs/wwww-installation/raum.md#^blick]]",
-			"x": -155,
-			"y": 3595,
-			"width": 760,
-			"height": 1346
 		},
 		{
 			"id": "einordnung",
@@ -628,6 +609,25 @@
 			"y": 3717,
 			"width": 760,
 			"height": 1162
+		},
+		{
+			"id": "kopf",
+			"type": "text",
+			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 30.11. · **bild-schleife** · wwww-installation: Die Bild-Schleife hat eine Reihenfolge des Baus in elf Phasen -- der Kern wird ein Baustein feedback\n2. 30.11. · **Klang des Handys** · wwww-installation: Handys und Klang bewegen die Regler der Bild-Schleife -- zwoelf neue Steuerstroeme, keiner gestrichen\n3. 30.11. · **kommunikation** · wwww-installation: Handys und Klang bewegen die Regler der Bild-Schleife -- zwoelf neue Steuerstroeme, keiner gestrichen\n4. 30.11. · **konzept** · wwww-installation: Die Schichten der Bild-Schleife duerfen bei einem Schnitt wandern -- Recherche und jit.geom-Patch liegen jetzt bei der Spec\n5. 30.11. · **granit-projektion** · wwww-installation: Die Schichten der Bild-Schleife duerfen bei einem Schnitt wandern -- Recherche und jit.geom-Patch liegen jetzt bei der Spec\n6. 30.11. · **schnitte** · wwww-installation: Ein Schnitt setzt das Bild zurueck, statt die Kamera blind zu machen\n7. 30.11. · **modelle** · wwww-installation: Die Bild-Schleife hat eine eigene Spec -- die Kamera zaehlt den Bild-Anteil, und jeder Schnitt misst den Raum neu\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
+			"x": -3755,
+			"y": -155,
+			"width": 1560,
+			"height": 1180
+		},
+		{
+			"id": "5597d6273727c7ac",
+			"type": "text",
+			"text": "## Treffen 01.12.2026 · Kolloquium wwww\n\n### Vorstellen, vom Besucher zur Technik\n1. **Worum es geht.** Der Raum entsteht durch Verhalten, nicht durch Wände. Deshalb lässt sich der Klang begrenzen, aber nicht abschotten. → [[review/wwww/specs/wwww-installation/raum|raum]]\n2. **Wann der Klang angeht.** Geste am Handy oder jemand auf dem Teppich. Die Raumlautstärke regelt nur den Pegel, nach bis zu 60 s ohne Besucher ist es still. → [[review/wwww/specs/wwww-installation/raum#Aktivierung|raum · Aktivierung]]\n3. **Der Teppich als „3 in 1 in 3“.** 16 Leitungen, jeder der drei Genelecs trägt 4 der 12 Punkte. → [[review/wwww/specs/wwww-installation/teppich|teppich]] · [[review/wwww/specs/wwww-installation/fdn|fdn]]\n4. **Das Raummikrofon und die Fänge.** Nie laufend auf die Lautsprecher, nur in Fängen von 3,33 s. → [[review/wwww/specs/wwww-installation/kommunikation#Das Raummikrofon|kommunikation · Das Raummikrofon]]\n5. **Artefakte als Material.** Ein umgeschaltetes Bit macht leise Töne um 22,5 dB lauter. → [[review/wwww/specs/wwww-installation/artefakte-digital#Was für den Bau gilt|artefakte-digital · Was für den Bau gilt]]\n6. **Die Performance.** Drei Stimmen und ein Geist auf vier Lautsprechern, die Genelecs werden geliehen. → [[review/wwww/specs/wwww-performance/raum|raum (Performance)]] · [[review/wwww/specs/wwww-performance/setup|setup]]\n\n### Fragen\n\n**Raum und Bild** → [[review/wwww/specs/wwww-installation/raum#Die Abgrenzung des Bilds|raum · Abgrenzung des Bilds]] · [[review/wwww/specs/wwww-installation/aufbau-technik.pdf|aufbau-technik.pdf]]\n- Wohin kommt das Bild? Kamera und Beamer, Kamera und Bildschirm, oder beides zusammen?\n- Was kann Uwe Gönnert stellen? Einen Tageslicht-Beamer, zum Beispiel ViewSonic LS740HD, vielleicht einen zweiten Bildschirm. Wie hell, welcher Abstand, welche Kabelwege?\n\n**Sicherung und Betrieb** → [[review/wwww/specs/mac-mini/konzept#5. Der macOS-Host: Ausstellung|mac-mini · Host als Ausstellung]] · [[review/wwww/specs/wwww-main/raw/Installation_Betriebsdokumentation|Betriebsdokumentation]]\n- Wie sichern wir den Mac mini? Ein abschließbares Gehäuse wie Maclock?\n- Wer schaltet ein und aus: Taster, Steckdosenleiste oder Zeitplan? Nach einem Stromausfall startet der Mac von selbst.\n- Wie lange dürfen die Genelecs am Stück laufen? Der Teppich läuft den ganzen Ausstellungstag.\n\n**Genelecs** → [[review/wwww/specs/wwww-installation/teppich|teppich]] · [[review/wwww/specs/wwww-installation/aufbau-technik.pdf|aufbau-technik.pdf]]\n- Welches Modell, wie viele? Geplant sind drei, `aufbau.json` nennt vier.\n- Lassen sie sich einmessen? GLM gibt es nur bei den SAM-Modellen 83x0.\n- Gehen sie bei Stille in Standby, und wachen sie schnell genug auf?\n- Wo stehen sie: Abstand, Höhe, Ausrichtung um den Teppich?\n\n**Lautstärke** → [[review/wwww/specs/wwww-installation/raum#Die Abgrenzung des Klangs|raum · Abgrenzung des Klangs]] · [[review/wwww/specs/wwww-installation/kommunikation#Was offen ist|kommunikation · Was offen ist]]\n- Wie laut darf es hier werden, und wer ist nebenan?\n- Welcher Limiter schützt die Lautsprecher gegen den Sprung um 22,5 dB?\n- Wo steht das Mikrofon? Gibt es Rückkopplung, und wie viel Zeit bleibt zum Einmessen?\n\n**Performance** → [[review/wwww/specs/wwww-performance/setup#Die Installation einbinden|setup · Installation einbinden]] · [[review/wwww/specs/wwww-performance/setup#Aufstellung|setup · Aufstellung]]\n- Dürfen die Genelecs für die Performance anders stehen? Kommt ein Sub dazu?\n- Wann und wie lange? Termin, Zeit für Umbau und Probe. Drums und Teppich (2,4 × 2,4 m) passen nicht zusammen.",
+			"x": -4615,
+			"y": -155,
+			"width": 820,
+			"height": 1200,
+			"color": "3"
 		}
 	],
 	"edges": []
