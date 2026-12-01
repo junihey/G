@@ -7,7 +7,7 @@ verification: 'Aus der Recherche auf claude.ai vom 2026-11-24 (raw\20261124 bezu
 
 # Einordnung — wo wwww kunsthistorisch steht
 
-Stand 2026-11-24.
+Stand 2026-12-01.
 
 > [!abstract] wwww nimmt nicht, es lädt ein, und das Original bleibt trennbar
 > Die nächsten Nachbarn von wwww arbeiten mit Zustimmung, nicht mit Aneignung. Von Büchel trennt sich wwww am Einverständnis und daran, dass die anderen genannt werden. Dieselbe Regel misst die Kritik: Beim Raummikrofon und bei den Trainingsdaten fehlt das Einverständnis, das bei den Malereien trägt.
@@ -23,7 +23,7 @@ Stand 2026-11-24.
 
 ^blick
 
-**Was hier steht:** Positionen, an denen sich wwww messen lässt, drei Theorie-Rahmen, fünf Kritikfragen mit dem Stand ihrer Antwort, Sätze für das Gespräch und was daraus für die Arbeit entschieden ist.
+**Was hier steht:** Positionen, an denen sich wwww messen lässt, drei Theorie-Rahmen, fünf Kritikfragen mit dem Stand ihrer Antwort und was daraus für die Arbeit entschieden ist. Die Sätze für das Gespräch stehen in `pruefungsgespraech.md`.
 
 **Was hier nicht steht:** was wwww ist, das steht in `konzept.md`. Ähnliches ohne Bezug, etwa die Danmaku-Kultur, steht in `nachbarn.md`.
 
@@ -90,17 +90,7 @@ K1 und die Frage nach den fremden Arbeiten kommen vom Professor (`konzept.md`, �
 
 ## Für das Gespräch
 
-**Diese Sätze tragen:**
-
-- **Fremde Arbeiten:** „Ich eigne mir nichts an. Ich arbeite wie Roth und Hamilton mit lebenden Partnern und ihrer Zustimmung, und wie bei Factum Arte bleibt das Original unberührt und jederzeit sichtbar.“
-- **Neuschöpfung oder Erweiterung:** „Eine Neuschöpfung zeigt ihren neuen Autor. Meine Erweiterung zeigt die eigentliche Arbeit.“ Der Grund steht in `originale.md`, „Warum das Original trennbar bleibt“.
-- **K1:** „Wie Bartholls *Dead Drops* ist mein Netz bewusst offline. Der Titel benennt das Netz, das fehlt.“
-- **K2:** „Der Unterbau ist nicht versteckt. Er steht im Heft, das über dem Teppich hängt, und deuten darf ihn jeder selbst.“ Gegen den Vorwurf der Reinwaschung trägt das, gegen die Kritik am Guggenheim nicht ganz.
-- **K3:** „Anders als Anadols *Unsupervised* führt meine Technik per Tap zum Original zurück.“ Gilt, sobald der Tap im Raum erlebbar ist.
-- **K4:** „Ich lege offen, womit die Modelle trainiert sind: Magenta RT2 auf Stock-Musik, das Saxophon auf Aufnahmen anderer Musiker.“ Das beantwortet K4 nicht. Es nimmt nur den Vorwurf, etwas zu verschweigen.
-- **K5:** „Wer den Teppich betritt, zieht die Schuhe aus und liest dabei, dass ein Mikrofon den Raum hört und nichts speichert. Anders als Lozano-Hemmers *Voice Array* behält wwww keine Aufnahme.“
-
-**Was aus den Vorschlägen der Recherche wurde.** Ihren Knopf zu K5, wie bei Lozano-Hemmer, ersetzt der Hinweis auf den Blättern. Ihr Satz zu K2, „Die Steiner-Schau in Wolfsburg wurde für das Weglassen kritisiert, deshalb lege ich den Unterbau als Heft aus“, stützte sich nur auf eine Überschrift. Ihr Satz zu K4, „Wie Herndon verstehe ich die KI als Instrument mit Regeln“, trägt nicht mehr: Herndon trainiert auf der eigenen Stimme und hat die Zustimmung geregelt.
+Die Sätze für das Gespräch und was aus den Vorschlägen der Recherche wurde, stehen seit dem 2026-12-01 in `pruefungsgespraech.md`, „Die Sätze zur Einordnung“.
 
 ## Was entschieden ist
 

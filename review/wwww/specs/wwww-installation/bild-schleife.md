@@ -7,7 +7,7 @@ verification: 'Im Gespraech am 2026-11-30 entwickelt. "Vom Nutzer" sind Entschei
 
 # Bild-Schleife — Beamer, Wand, Kamera und Jitter
 
-Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entscheiden die Tests und die Technik, die du bekommst.
+Stand 2026-12-01. **Nichts davon ist gebaut.** Welche Variante es wird, entscheiden die Tests und die Technik, die du bekommst.
 
 > [!abstract] Die Kamera filmt, was der Beamer zeigt, und Jitter gibt es verwandelt zurück
 > Jeder Umlauf mischt das Kamerabild in das nächste Beamerbild. Knapp über der Verstärkung 1 entstehen Muster, darunter erlischt das Bild. Max weiß, was es projiziert. Was die Kamera darüber hinaus sieht, ist der Raum: Menschen, Schatten, Licht. Jedes schwarze Bild eines Schnitts misst den Raum neu.
@@ -71,6 +71,7 @@ Stand 2026-11-30. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 | Automatiken der Kamera aus, beide Stufen gegen das Tageslicht, Prüfung auf Flackern, sobald der Beamer da ist. | 2026-11-30 |
 | Jedes schwarze Bild eines Schnitts ist eine Messung des Raums. | 2026-11-30 |
 | Die mittleren Schichten wandern bei jedem Fang vom Raummikrofon. | 2026-11-30 |
+| Echter und digitaler Schatten folgen dem Perspektivwechsel: erst gedeckt, dann der digitale einen Atemzug hinterher, im Dropout beide weg. Das Kaleidoskop gehört zum Kern. | 2026-12-01 |
 | Der Kollaps bekommt im Bild nur Fangen und Halten. Halten ist ein Standbild, in das die Kamera im Takt des Atemzugs kurz hineinfängt, wenn jemand da ist. Ein digitaler Schatten bleibt zurück, getrennt vom physischen. | 2026-11-30 |
 
 ---
@@ -186,7 +187,7 @@ Nicht gewählt, als Möglichkeiten festgehalten. Die Recherche empfiehlt, sie na
 
 | Mittel | Was es tut | Was man sieht |
 |---|---|---|
-| **Kaleidoskop** | Das Bild wird in N Segmente geteilt, jedes zweite gespiegelt. | Die Schleife erzwingt Symmetrie, es entstehen stabile, mandalaartige Muster. Vorschlag: als Grundzustand, mit jeder Aktion verschiebt sich die Spiegelachse, mit den Streifen der Schnitte vervielfacht sie sich. So zeigt das Bild, was `aufbau.json` als Grundbedingung nennt: Symmetrie, die bricht, bis alles wie im Kaleidoskop zersplittert. |
+| **Kaleidoskop** | Das Bild wird in N Segmente geteilt, jedes zweite gespiegelt. | Die Schleife erzwingt Symmetrie, es entstehen stabile, mandalaartige Muster. **Gewählt für den Kern am 2026-12-01:** Grundzustand 2 Segmente, also Symmetrie. Mit jeder Aktion der letzten 10 s kommt ein Segment dazu, wie bei den Streifen der Schnitte, und ein Atemzug-Dropout setzt auf 2 zurück. So zeigt das Bild, was `aufbau.json` als Grundbedingung nennt: Symmetrie, die bricht, bis alles wie im Kaleidoskop zersplittert. |
 | **Turing-Muster** | Unschärfe und Schärfen zugleich im Rücklauf, als Differenz zweier Unschärfen | Flecken und Streifen wie auf einem Tierfell. Zu viel Unschärfe macht alles grau. |
 | **Keys** | Nur helle oder nur bestimmte Farben laufen zurück. | Teile des Bilds leben weiter, der Rest erlischt. |
 | **Verzerrung** | Jedes Pixel wird um ein Rauschen oder um das Bild selbst verschoben. | Flüssiges, marmorartiges Fließen |
@@ -211,7 +212,7 @@ Vom Nutzer am 2026-11-30: Alle vorgeschlagenen Steuerströme bleiben, keiner wir
 | Größe der Pixelation | Klangmerkmal Rauschen der Handys, gemittelt | neu |
 | Fokus-Tiefe in `tiefe.unschaerfe` | Hörweite, gemittelt | neu |
 | Richtung der Lichtquelle in Shade | Blickrichtung der Handys, gemittelt | neu |
-| Zahl der Segmente im Kaleidoskop | belegte der 12 Punkte | neu |
+| Zahl der Segmente im Kaleidoskop | Aktionen der letzten 10 s, ab 2; der Atemzug-Dropout setzt auf 2; später dazu die belegten der 12 Punkte | F, seit 2026-12-01 |
 | Keim, ein Ring | Wischen, das Echolot | neu |
 | Keim, ein Lichtimpuls | Antwort von SA3 auf ein ☉ | neu |
 | Schwarz, ganz oder ein Streifen | jede Aktion, nach der Leiter | V, Versuch |
@@ -286,6 +287,8 @@ wwww hat keinen dunklen Raum. Das hat zwei Folgen.
 - **Es hilft:** Nach einem Schnitt braucht die Schleife einen Keim, aus dem sie wieder wächst (`schnitte.md`). Das Raumlicht ist dieser Keim, immer.
 - **Es schadet:** Raumlicht hebt jedes Schwarz an. Das Feedback läuft eher in Grau. Fensterlicht ändert sich über den Tag, also auch der Punkt, an dem die Schleife kippt.
 
+Die Grenze, an der die Schleife kippt, misst ein Einmess-Lauf in jedem Raum neu, und die Arbeitspunkte stehen im Abstand zu ihr (`arbeitspunkte.md`).
+
 **Zwei Stufen:**
 
 1. **Einmal von Hand, beim Aufbau:** Blende oder Graufilter so einstellen, dass die Schleife bei Verstärkung 1 in Jitter knapp unter der Selbsterregung bleibt. Dann ist der Regler in Jitter ein feiner Regler um 1 herum.
@@ -344,7 +347,7 @@ Der Bild-Anteil ist ein Durchgang in `jit.gl.pix` und kostet fast nichts.
 
 **Die Maske wird entzerrt.** Sie kommt aus dem Kamerabild und braucht dieselbe Homografie wie das Feedback. Sonst liegt der Schatten im Bild neben dem Menschen.
 
-**Vor dem Beamer gibt es zwei Schatten.** Der Mensch wirft einen echten Schatten, weil er im Licht steht. Die Maske erzeugt einen zweiten im Bild. Ohne Absicht liegen beide leicht versetzt. Das passt zu „man sieht sich doppelt“ (`aufbau.json`, Konzept), muss aber entschieden werden: beide decken sich, oder der digitale Schatten wird bewusst versetzt, als Abbild. Offen.
+**Vor dem Beamer gibt es zwei Schatten.** Der Mensch wirft einen echten Schatten, weil er im Licht steht. Die Maske erzeugt einen zweiten im Bild. **Entschieden am 2026-12-01: beides, nacheinander**, nach dem Perspektivwechsel in `specs\wwww-main\konzept.md`. Steht der Mensch still, decken sich beide: Man erkennt sich. Bewegt er sich, folgt der digitale Schatten einen Atemzug später, 3,33 s: der Doppelgänger. Im Dropout zeigt der Beamer Schwarz, und mit dem Licht verschwinden beide Schatten. Danach wächst das Bild aus dem Raum neu. Die Maske läuft dafür durch einen Puffer von einem Atemzug, im Stillstand holt sie auf.
 
 **Vor einem Bildschirm gibt es keinen echten Schatten.** Ein Bildschirm leuchtet selbst, ein Mensch davor verdeckt ihn nur. Dort gibt es nur den Schatten aus der Maske.
 

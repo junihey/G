@@ -5,9 +5,9 @@ topic: 'Harte Schnitte in Handy-Audio, Installations-Audio und Bild-Schleife -- 
 verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt; Zuruecksetzen statt Vergessen vom Nutzer gewaehlt.'
 ---
 
-# Schnitte — woran man die Algorithmen hört
+# Schnitte, auch Dropouts — woran man die Algorithmen hört
 
-Stand 2026-10-23. **Alles hier ist ein Versuch.** Nichts ist gebaut, nichts gehört, jede Zeile darf wieder fallen.
+Stand 2026-12-01. **Alles hier ist ein Versuch.** **Dropout** ist ein zweiter Name für einen Schnitt, vom Nutzer am 2026-12-01; beide Wörter meinen dasselbe. Nichts ist gebaut, nichts gehört, jede Zeile darf wieder fallen.
 
 > [!abstract] Jede Aktion des Besuchers schneidet hart in alle drei Kanäle
 > Die Länge des Schnitts sagt, welche Aktion es war: 1 ms für einen Tap bis 3,33 s für einen Fang vom Raummikrofon. Das Handy setzt aus, die Installation fügt einen Impuls ins FDN ein, im Bild wird es schwarz und wächst aus dem Raum neu. Alles ist ein Versuch.
@@ -53,11 +53,13 @@ Je mehr Körper handelt, desto länger der Schnitt: Finger, Hand, Weg, Körper, 
 
 | Stufe | Länge | Aktion |
 |---|---|---|
-| Klick | 1 ms | Tap auf ein Werk |
-| Pop | 4 ms | Wischen, Echolot |
-| Bruch | 20 ms | eine Feldgrenze überfliegen, mit der Hysterese aus `steuerung.md` |
-| Splitter | 80 ms | Schütteln, Boost |
-| Atemzug | 3,33 s | ein Fang vom Raummikrofon, das Tor aus `kommunikation.md` |
+| Klick | 1 ms | Tap auf ein Werk; hell 0,25 ms: Tap ins Leere, Doppeltap; dumpf 2 ms: Tap auf den Schnatz; „Eintreten“ |
+| Pop | 4 ms | Wischen, Echolot, Lesezeichen, ein ☉ senden |
+| Bruch | 20 ms | eine Feldgrenze überfliegen, mit der Hysterese aus `steuerung.md`; in einen Mikroraum und zurück; M1 loslassen; ein Wechsel des Echos `k` |
+| Splitter | 80 ms | Schütteln, Boost; die Kamera: den Teppich betreten, durchgehen |
+| Atemzug | 3,33 s | ein Fang vom Raummikrofon, das Tor aus `kommunikation.md`; eine Erinnerung ✶, wenn sie wiederläuft |
+
+**Jede Handlung bekommt einen Dropout,** vom Nutzer am 2026-12-01: Er ist der Moment, in dem man sich bewusst wird, dass ein Algorithmus arbeitet. Gesten, die andauern, schneiden in Rasten nur auf dem Handy, wie die Ratsche unten. Zustände wie Stillhalten haben keinen. Die Zuordnung jeder Handlung steht in `interaktionen.md`. Die Einträge nach „;“ sind Vorschläge von Claude vom selben Tag.
 
 Das Bild dazu steht oben im Blick.
 
@@ -147,8 +149,8 @@ Ob die Übertragung von Pulsaren auf Lücken in einem laufenden Klang trägt, is
 
 - **Das Fenster von 10 s.** Gewählt, weil das Feedback etwa so lange zum Neuaufbau brauchen dürfte. Nicht gemessen.
 - **Welcher Streifen pausiert.** Reihum von links nach rechts, oder nach der Stelle, an der die Kamera die Bewegung sieht. Die zweite Lösung gibt es nur für die Kamera, Handy und Mikrofon haben keine Stelle im Bild. Offen.
-- **Welche Stufe die Kamera schneidet.** In der Leiter fehlt sie noch. Vorschlag: Splitter, 80 ms, weil der ganze Körper handelt.
-- **Wofür die Helligkeit dient.** Unter 2 ms ist sie als Merkmal frei. Vorschlag: eine Unterstufe innerhalb des Klicks, etwa Tap auf ein Werk gegen Tap auf ein Lesezeichen.
+- ~~**Welche Stufe die Kamera schneidet.**~~ Splitter, 80 ms, weil der ganze Körper handelt. Mit der Liste in `interaktionen.md` am 2026-12-01 bestätigt.
+- ~~**Wofür die Helligkeit dient.**~~ Eine Unterstufe des Klicks: hell 0,25 ms, mittel 1 ms, dumpf 2 ms (`interaktionen.md`, seit 2026-12-01). Ob man sie unterscheidet, zeigt der Blindtest.
 - **Gleichzeitigkeit.** Beamer und Kamera verzögern das Bild. Wie weit ein Schnitt im Bild hinter dem im Klang liegen darf, damit beide als ein Ereignis gelten, ist nicht gemessen. Ein Beispiel: Braucht ein Umlauf 5 Beamerbilder, kommt das Schwarz 83 ms nach dem Schnitt im Klang. Die Umlaufzeit misst der Blink-Test in `bild-schleife.md`, „Zeit im Kreis“.
 
 ## Nicht verfolgt

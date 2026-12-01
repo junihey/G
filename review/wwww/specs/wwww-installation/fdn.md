@@ -150,6 +150,8 @@ Alle Einträge sind Beispiele.
 | Fangen, Zurückholen | offen | eine Geste oder ein Zeitplan |
 | Tor für einen Fang vom Raummikrofon | Raum-Anteil aus `kommunikation.md` | über der Schwelle öffnet sich das Tor für einen Atemzug. Kein Beispiel, festgelegt am 2026-10-15. |
 
+Wie Tor, Limiter, Lautheitskompensation und `d` in jedem Raum stabil bleiben und zwischen Arbeitspunkten wandern, steht seit dem 2026-12-01 in `arbeitspunkte.md`.
+
 ### Reihenfolge des Baus
 
 Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\REIHENFOLGE.md`, Abschnitt „FDN“ (`C\CLAUDE.md`, Regel 15).

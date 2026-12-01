@@ -2,12 +2,12 @@
 tags: [spec, wwww-main, konzept, titel]
 created: 2026-11-02
 topic: 'Was wwww ist -- der Titel und seine Assoziationen, der Doppelgaenger als Arbeitshypothese, die Arbeit als Uebergang und Verwandlung, die Zusammenarbeit als Form, und die Kritik des Professors'
-verification: 'Vom Nutzer am 2026-11-02 nach dem Gespraech mit dem Professor festgelegt. Die Kritik steht so, wie der Nutzer sie wiedergegeben hat. Der Abschnitt "Was im Uebergang geschieht" ist aus den Stichpunkten des Nutzers von Claude formuliert und vom Nutzer am 2026-11-04 angenommen, die Schnitte als Pausen am selben Tag vom Nutzer korrigiert. Der Doppelgaenger und die Zuordnung der Widersacher stammen vom Nutzer, nicht aus einer Quelle im Vault. Das Heft als Ursprung und die Woerter auf den Punkten vom Nutzer am 2026-11-04; dass die Planeten zu den Bewegungen gehoeren, ist eine Lesart von Claude, vom Nutzer in der Change-Liste bestaetigt. Der Ort des Kaleidoskops in der Welt vom Nutzer am 2026-11-10. Die Werkangabe in "Die Zusammenarbeit als Form" vom Nutzer am 2026-11-24; "Woraus gebaut wird" hat Claude am selben Tag aus den Notizen und dieser Datei zusammengestellt. Nichts davon ist gebaut oder gehoert.'
+verification: 'Vom Nutzer am 2026-11-02 nach dem Gespraech mit dem Professor festgelegt. Die Kritik steht so, wie der Nutzer sie wiedergegeben hat. Der Abschnitt "Was im Uebergang geschieht" ist aus den Stichpunkten des Nutzers von Claude formuliert und vom Nutzer am 2026-11-04 angenommen, die Schnitte als Pausen am selben Tag vom Nutzer korrigiert. Der Doppelgaenger und die Zuordnung der Widersacher stammen vom Nutzer, nicht aus einer Quelle im Vault. Das Heft als Ursprung und die Woerter auf den Punkten vom Nutzer am 2026-11-04; dass die Planeten zu den Bewegungen gehoeren, ist eine Lesart von Claude, vom Nutzer in der Change-Liste bestaetigt. Der Ort des Kaleidoskops in der Welt vom Nutzer am 2026-11-10. Die Werkangabe in "Die Zusammenarbeit als Form" vom Nutzer am 2026-11-24; "Woraus gebaut wird" hat Claude am selben Tag aus den Notizen und dieser Datei zusammengestellt. Der Perspektivwechsel vom Nutzer im Kolloquium am 2026-12-01; die Tabelle ueber die Medien und die Regel "ein Atemzug hinterher" hat Claude am selben Tag aus den Specs vorgeschlagen, der Nutzer hat beide bestaetigt. Nichts davon ist gebaut oder gehoert.'
 ---
 
 # Konzept — was wwww ist
 
-Stand 2026-11-24.
+Stand 2026-12-01.
 
 > [!abstract] Der Doppelgänger ist die Hypothese, der Übergang die Arbeit, die Zusammenarbeit ihre Form
 > Der Doppelgänger ist die Arbeitshypothese der ganzen Arbeit, immanent mit dem Übergang verbunden. Der Titel wwww sammelt drei Assoziationen: das Netz ohne Internet, den Laut von Wind und Atem, die Dreieckslinie. Die Arbeit liegt nicht in einem einzelnen Bild, sondern in der Verwandlung zwischen den Beiträgen. Fremde Beiträge sind deshalb kein Mangel, sie sind ihr Material.
@@ -24,7 +24,7 @@ Stand 2026-11-24.
 
 ^blick
 
-**Was hier steht:** Titel, Arbeitshypothese, das Heft als Ursprung, die Reihe von der Symmetrie zum Kaleidoskop, Sichtweise, was im Übergang geschieht, und die Kritik.
+**Was hier steht:** Titel, Arbeitshypothese, das Heft als Ursprung, die Reihe von der Symmetrie zum Kaleidoskop, Sichtweise, was im Übergang geschieht, der Perspektivwechsel durch alle Medien, und die Kritik.
 
 **Was hier nicht steht:** wie die Arbeit im Raum steht, das steht in `specs\wwww-installation\raum.md`. Die Motive stehen in `motive.md`. Wo die Arbeit kunsthistorisch steht und wo Kritik sie trifft, steht in `einordnung.md`.
 
@@ -101,6 +101,34 @@ Die Frage „Was ist deine Arbeit?“ hat eine Antwort: der Übergang. Das Syste
 **Die Arbeit lehrt durch Schnitte.** Die Pausen sind die Schnitte: Jede Aktion schneidet zugleich in den Klang des Handys, in die Installation und ins Bild, und die Länge des Schnitts sagt, welche Aktion es war. So wird wahrnehmbar, was sonst gleichmäßig läuft: Das FDN wiederholt den Schnitt als Echos, das Feedback des Bildes baut sich neu auf. Daran gewinnen die Besucher ein Bewusstsein über alle Algorithmen. Die Schnitte selbst sind noch ein Versuch (`specs\wwww-installation\schnitte.md`).
 
 **Im Stillhalten erkennt man sich.** An `M1` glaubt man in diesem Moment, sich erkannt zu haben. Aber das Ich hat sich schon neu gesetzt, und was man sieht, ist der Doppelgänger. Der Ort dafür ist der Zwilling: `V4` läuft `M1` einen Atemzug hinterher und ist erst gleich, wenn man still hält (`specs\wwww-handy\steuerung.md`).
+
+## Der Perspektivwechsel
+
+Aus dem Kolloquium am 2026-12-01 (`kolloquien.md`). **Die Arbeit hat zwei Perspektiven, und der Wechsel zwischen ihnen ist ihr Moment.** In der ersten identifiziert man sich mit dem Immateriellen und spielt mit ihm: mit Klang, Projektion und der Welt auf dem Handy. In der zweiten nimmt man sich selbst wahr, durch Reflexion. Doppelgänger und Widersacher helfen dabei: An ihnen erkennt man sich.
+
+| Schritt | Was man erlebt |
+|---|---|
+| **Erkennen** | „Das bin ich.“ |
+| **Doppelgänger** | „Das ist mein Doppelgänger.“ |
+| **Nicht ich** | „Ich war es doch nicht.“ |
+| **Neues Ich** | Das Ich setzt sich in jedem Moment neu. |
+
+**Die Regel: Der Doppelgänger ist immer einen Atemzug hinterher, 3,33 s.** Vom Nutzer am 2026-12-01 bestätigt. V4 folgt M1 schon so (`specs\wwww-handy\steuerung.md`). Der digitale Schatten folgt dem echten, der Fang vom Raummikrofon kommt als Echo zurück, beide einen Atemzug später.
+
+**Der Wechsel wird an einem Dropout sichtbar.** Ein Dropout ist ein Schnitt aus `specs\wwww-installation\schnitte.md`: Er trifft Handy, Teppich und Bild zugleich, und seine Länge sagt, welche Handlung es war. Jede Handlung bekommt einen (`specs\wwww-installation\interaktionen.md`).
+
+**Durch jedes Medium.** Symmetrie, Kaleidoskop und die vier Schritte haben in jedem Teil der Arbeit einen Ort.
+
+| Medium | Symmetrie | Kaleidoskop | Erkennen | Doppelgänger | Nicht ich | Neues Ich |
+|---|---|---|---|---|---|---|
+| **Bild**: Beamer, Kamera, Fläche | Das Kaleidoskop hat 2 Segmente, solange wenig geschieht: man sieht sich doppelt. | Mit jeder Aktion der letzten 10 s kommt ein Segment dazu. | Echter und digitaler Schatten decken sich. | Bewegt man sich, folgt der digitale Schatten einen Atemzug später. | Der Dropout macht die Fläche schwarz. Mit dem Licht verschwinden beide Schatten. | Das Feedback wächst aus dem Raum neu, die Segmente stehen wieder auf 2. |
+| **Handy M1** | Der Kreiselspiegel am Grund zeigt die Welt kopfüber (`welt.md`). | Ferne Arbeiten falten sich zu Blüten. | Im Stillhalten wird das flimmernde Bild ruhig. | Der Schleier bleibt dort stehen, wo man still war. Fliegt man weiter, sieht man ihn von außen. | Der Schleier vergeht. | ein neuer Standpunkt |
+| **Zwilling V4** | M1 hängt oben, V4 liegt unten. | Seine Parameter weichen bis zu einem Ziel ab. | Hält man M1 still, sind beide Bilder gleich. | Im Spiel läuft V4 einen Atemzug hinterher. | Lässt man M1 los, läuft V4 davon. | Schritt für Schritt geht V4 zu einem neuen Ziel. |
+| **Teppich, der Klang** | Ein Echo wiederholt den eigenen Laut. | Er versinkt in den 12 Teppich-Leitungen auf drei Genelec. | Echo 1: der eigene Laut, wie er hineinging | Echo 2 und 3: verändert | Er versinkt im Rauschen. | Der Teppich klingt nach allem, was er verschluckt hat. |
+| **Der Raum, physisch** | Die Alu-Lage `O22` spiegelt durch die Ausschnitte der Kacheln `O8`, unter den eigenen Füßen. | Die Ausschnitte zerteilen den Spiegel in viele Fenster. | barfuß: Man spürt, wo man steht. | Das Wackelbild `O18` wechselt beim Herumgehen. | Im Dropout bleibt nur der Körper, kein Schatten. | Man steht, wo die Füße den Teppich berühren. |
+| **Autorschaft**: die Werke von Peter und Johannes | Das Original hängt im Raum, sein Scan liegt im Handy. | Ferne Kopien falten sich. | Man hält die Erweiterung für das Werk. | Ein Tap blendet sie aus: Sie war eine Fassung. | Auch der Scan ist nicht das Werk, ihm fehlt die Materialität. | Das Original an der Wand. Die Erweiterung kehrt zurück und wird neu gesehen. |
+
+Wie man das im Gespräch sagt, mit Links in die Hausarbeiten, steht in `pruefungsgespraech.md`.
 
 ## Die Zusammenarbeit als Form
 
