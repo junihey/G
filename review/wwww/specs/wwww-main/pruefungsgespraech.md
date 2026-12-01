@@ -7,7 +7,7 @@ verification: 'Angelegt am 2026-12-01 nach dem Kolloquium, auf Wunsch des Nutzer
 
 # Prüfungsgespräch — was im Gespräch getragen wird
 
-Stand 2026-12-01. Der Termin ist offen.
+Stand 2026-12-02. Der Termin ist offen.
 
 > [!abstract] Der Moment, in dem man sich erkennt, ist schon der Doppelgänger
 > Das Gespräch trägt einen Gedanken durch alle Teile der Arbeit: den Wechsel von der Identifikation mit dem Immateriellen zur Wahrnehmung seiner selbst. Er geschieht in vier Schritten, in Bild, Handy, Klang, Raum und Autorschaft zugleich, und ein Dropout macht ihn sichtbar. Die Theorie dazu steht in den beiden Hausarbeiten, die Eigenleistung in der Trennbarkeit des Originals.
@@ -23,7 +23,7 @@ Stand 2026-12-01. Der Termin ist offen.
 
 ^blick
 
-**Was hier steht:** der Ablauf nach der Prüfungsordnung, der Perspektivwechsel in Sätzen pro Medium mit Links in die Hausarbeiten, die Eigenleistung, die Sätze zur Einordnung und die Fragen, die kommen können.
+**Was hier steht:** der Ablauf nach der Prüfungsordnung, der Perspektivwechsel in Sätzen pro Medium mit Links in die Hausarbeiten, die zwei Doppelgänger, die Eigenleistung, die Sätze zur Einordnung und die Fragen, die kommen können.
 
 **Was hier nicht steht:** der Perspektivwechsel als Bauvorgabe, das steht in `konzept.md`, „Der Perspektivwechsel“. Die Positionen und die Kritik ausführlich stehen in `einordnung.md`.
 
@@ -38,6 +38,7 @@ Stand 2026-12-01. Der Termin ist offen.
 | `raw\20250828 Pruefungsordnung_BK_25.07.24.pdf`, Prüfungsordnung Bildende Kunst der HfBK Dresden vom 25.07.24 | §§ 15, 17, 20 und 28 im Wortlaut |
 | `specs\rebentisch\`, Hausarbeit „Die Maschine, die mich braucht“ | die vier Stufen, Spiegelstadium, Zäsur, Resonanz |
 | `specs\virilio\`, „Der Raum, der die Welt ersetzt“, Fassung 8 | der Spiegel als Schatten (Kapitel 5), die Füße auf der Erde (Kapitel 7) |
+| Steiner, GA 10, 178, 181 und 193, in `zaehlen\quellen\scans\steiner-ga\` | die beiden Hüter der Schwelle, der ahrimanische Doppelgänger, Luzifer und Ahriman in der Zeit |
 
 **Was die Vorlagen falsch machten:**
 
@@ -57,6 +58,8 @@ Nach § 15 der Prüfungsordnung.
 
 Das Gespräch zählt also wenig. Die Konzeption trägt die Note, und sie muss die Materialität der fremden Werke begründen.
 
+**Der Anfang auf der Schwelle.** Die Kommission kommt über die Blätter „barfuß“ herein. Dann beginnt das Gespräch auf der Schwelle, und der Hüter steht daneben (unten, „Zwei Doppelgänger“). Vorschlag von Claude, vom Nutzer am 2026-12-02 übernommen.
+
 ## Der Perspektivwechsel in Sätzen
 
 **Der Satz für alles:** „Man erkennt sich, merkt, dass es der Doppelgänger ist, merkt, dass man es doch nicht war, und im nächsten Moment setzt sich das Ich neu. Meine Arbeit macht diesen Moment in jedem Medium sichtbar, und jedes Mal ist der Doppelgänger einen Atemzug hinterher.“
@@ -74,6 +77,25 @@ Das Gespräch zählt also wenig. Die Konzeption trägt die Note, und sie muss di
 | **Autorschaft** | „Ein Tap blendet meine Erweiterung aus. Übrig bleibt der Scan, und an der Wand hängt das Original.“ | Freiheit zum Objekt: Das Werk entzieht sich der Aneignung → [[specs/rebentisch/uebersicht#Grundbegriffe|Rebentisch, Grundbegriffe]]. Dazu Groys und Foucault → [[einordnung#Die Theorie|Einordnung, Die Theorie]] |
 
 **Zwei Grenzen beim Zitieren.** Die beiden Hausarbeiten erwähnen einander nicht und erwähnen wwww nicht (`specs\rebentisch\CLAUDE.md`). Die Verbindung zieht nur dieses Gespräch. Und beide Hausarbeiten sind noch Fassungen: Die Links zeigen auf den Stand vom 2026-12-01.
+
+## Zwei Doppelgänger
+
+**Die Frage aus dem Kolloquium:** Bei Dostojewski sei der Doppelgänger immer eine Zukunftsgestalt. Ist das das Gegenteil von wwww? **Nein, die andere Hälfte.**
+
+- **Bei Dostojewski läuft er voraus.** In „Der Doppelgänger“ (1846) ist Goljadkin junior gewandt und beliebt, er ist, was Goljadkin werden will, und nimmt ihm seinen Platz. Lesart von Claude; woher „immer eine Zukunftsgestalt“ stammt, ist nicht geprüft.
+- **Bei wwww läuft er hinterher**, einen Atemzug: Er ist, was man gerade war.
+- **Steiner kennt beide.** Der kleinere Hüter der Schwelle ist „aus dem Kontobuche deines eigenen Lebens gewoben“ (GA 10, S. 193), in ihm erscheint „nur das Ergebnis der verflossenen Zeit“. Danach tritt der größere Hüter dazu, „eine erhabene Lichtgestalt“ (beides S. 208).
+
+**Welcher ist Luzifer, welcher Ahriman?** Steiner ordnet die Zeit auf zwei Ebenen gegensätzlich, nachgelesen am 2026-12-02 in `zaehlen\quellen\scans\steiner-ga\`:
+
+| Ebene | Vergangenheit | Zukunft | Stelle |
+|---|---|---|---|
+| Geschichte der Menschheit | Luzifer: seine Inkarnation im 3. vorchristlichen Jahrtausend | Ahriman: seine Inkarnation im 3. nachchristlichen Jahrtausend | GA 193, S. 165; Titel des Bands: „Luziferische Vergangenheit und ahrimanische Zukunft“ |
+| Qualität der Kräfte | „die Vergangenheit ist mehr ahrimanisch“: das Gewordene, Verhärtete, das Alter | „die Zukunft mehr luziferisch in ihren Impulsen“: Jugend, das Schöne | GA 181, S. 316 |
+
+**Der Doppelgänger selbst ist bei Steiner ahrimanisch:** „ein solcher Doppelgänger, der viel gescheiter ist“, mit „ahrimanischer Intelligenz“, aber „gar kein Gemüt“ (GA 178, S. 58), ein „ahrimanischer, mephistophelischer Doppelgänger“ (S. 61). Das passt zu Goljadkin junior.
+
+**Für wwww trägt die zweite Ebene**, denn `konzept.md` gibt Ahriman das Erstarren und Luzifer das Auflösen und Entrücken. Dann ist der Doppelgänger, der hinterherläuft, ahrimanisch, und einer, der vorausläuft, luziferisch. Ob der zweite in der Arbeit vorkommt, ist offen.
 
 ## Die Eigenleistung
 
