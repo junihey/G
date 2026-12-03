@@ -8,31 +8,34 @@
 
 
 ---
-
 # Wege zu bauen
 
 ## Welcher Weg?
 
 `/smithy` stellt fünf Fragen. Die erste, die passt, entscheidet.
 
-| #   | Wann                                                | Weg                                                                                                                        | Orchestrator     | Spec friert ein                                                |
-| --- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ---------------- | -------------------------------------------------------------- |
-| 1   | eine Sitzung, Weg klar                              | bauen, Diff lesen                                                                                                          | nein             | keine Spec                                                     |
-| 2   | eine Sitzung, Weg unklar                            | `/grill-me`, dann bauen                                                                                                    | nein             | keine Spec                                                     |
-| 3   | mehrere Sitzungen, du baust selbst                  | Forge nur für die Spec: `/assay`, `/scope`, bei offener Architektur `/skeleton`. Bauen in Sitzungen in `zaehlen\<projekt>` | nein             | sobald die erste Fassung läuft. Der Bericht meldet Kandidaten. |
-| 4   | mehrere Sitzungen, Agenten bauen, Architektur steht | Foundry: `/grill-me` → `/write-a-prd` → `/prd-to-issues` → `/ready-to-implement`                                           | ja, nach dem Tor | keine Forge-Spec. Die PRD-Note ist ein Ticket.                 |
-| 5   | mehrere Sitzungen, Agenten bauen, Architektur offen | Forge: `/assay` → `/scope` → … → `/readiness`, dann `/slice-to-issues` → `/ready-to-implement`                             | ja, nach dem Tor | nach dem letzten Slice. `/fold-back` setzt `phase: verify`.    |
+| # | Wann | Weg | Orchestrator | Spec friert ein |
+| --- | --- | --- | --- | --- |
+| 1 | eine Sitzung, Weg klar | bauen, Diff lesen | nein | keine Spec |
+| 2 | eine Sitzung, Weg unklar | `/grill-me`, dann bauen | nein | keine Spec |
+| 3 | mehrere Sitzungen, du baust selbst | Forge nur für die Spec: `/assay`, `/scope`, bei offener Architektur `/skeleton`. Bauen in Sitzungen in `zaehlen\<projekt>` | nein | sobald die erste Fassung läuft. Ein laufender Prototyp ist keine: Hängen an der Spec nur Prototypen, friert sie erst mit dem Bau ein, der sie ablöst. Der Bericht meldet Kandidaten. |
+| 4 | mehrere Sitzungen, Agenten bauen, Architektur steht | Foundry: `/grill-me` → `/write-a-prd` → `/prd-to-issues` → `/ready-to-implement` | ja, nach dem Tor | keine Forge-Spec. Die PRD-Note ist ein Ticket. |
+| 5 | mehrere Sitzungen, Agenten bauen, Architektur offen | Forge: `/assay` → `/scope` → … → `/readiness`, dann `/slice-to-issues` → `/ready-to-implement`. Stehen die Teile schon als Prototypen aus Weg 3: `/inventory` statt `/assay`. | ja, nach dem Tor | nach dem letzten Slice. `/fold-back` setzt `phase: verify`. Die Specs der Prototypen frieren dann mit ein. |
+
+**Weg 3, dann Weg 5:** Du baust die Teile als Prototypen über Weg 3. Stehen sie großteils, fügt Weg 5 sie in ein Ziel-Repo zusammen, und das ist zugleich das Refactoring. Weg 5 beginnt dann mit `/inventory`.
 
 ## Wer entscheidet was
 
-| Skill                 | Frage                                                               | Antworten                                                                                                                              |
-| --------------------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| `/smithy`             | Welcher Weg?                                                        | die Tabelle oben, Wege 1 bis 5                                                                                                         |
-| `/foundry`            | Was kostet ein Missverständnis?                                     | direkt bauen · ein Dokument (PRD) · voller Durchgang (Forge zuerst)                                                                    |
-| `/forge`              | Braucht es eine Spec, und welcher Forge-Schritt kommt als Nächstes? | nach den Dateien, die schon da sind                                                                                                    |
-| `/assay`              | *Nach* der Wahl von Weg 3 oder 5: Verdient das Thema eine Spec?     | Spec · Spec, aber erst den Nebel klären · keine Spec                                                                                   |
-| `/fold-back`          | Nach jedem Slice (Weg 5): Was hat der Bau gezeigt?                  | Korrekturen für Ungebautes in den Spec, Gebautes ins Projekt, Entscheidungen als ADR. Nach dem letzten Slice setzt es `phase: verify`. |
-| `/ready-to-implement` | Darf ein Agent das bauen?                                           | Du schaltest jedes Issue frei. Ohne das baut der Orchestrator nichts.                                                                  |
+| Skill | Frage | Antworten |
+| --- | --- | --- |
+| `/smithy` | Welcher Weg? | die Tabelle oben, Wege 1 bis 5 |
+| `/foundry` | Was kostet ein Missverständnis? | direkt bauen · ein Dokument (PRD) · voller Durchgang (Forge zuerst) |
+| `/forge` | Braucht es eine Spec, und welcher Forge-Schritt kommt als Nächstes? | nach den Dateien, die schon da sind |
+| `/assay` | *Nach* der Wahl von Weg 3 oder 5: Verdient das Thema eine Spec? | Spec · Spec, aber erst den Nebel klären · keine Spec |
+| `/inventory` | Vor Weg 5, wenn die Teile schon als Prototypen stehen: Was wird aus jedem Teil? | pro Dateigruppe übernehmen · nachbauen · Werkzeug · draußen. Dazu ADRs aus den Specs, gegen den Code geprüft. Ergebnis: `inventory.md` |
+| `/slice-plan` | Beim Zusammenbau: Was tut jeder Slice? | Sicherung (pin) · Umbau (refactor) · Nachbau (rebuild) · Verbindung (connect), nie zwei in einem Slice |
+| `/fold-back` | Nach jedem Slice (Weg 5): Was hat der Bau gezeigt? | Korrekturen für Ungebautes in den Spec, Gebautes ins Projekt, Entscheidungen als ADR. Nach dem letzten Slice setzt es `phase: verify`. |
+| `/ready-to-implement` | Darf ein Agent das bauen? | Du schaltest jedes Issue frei. Ohne das baut der Orchestrator nichts. |
 
 Alle smithy-Skills startest du selbst. Keiner startet von allein.
 
@@ -43,6 +46,7 @@ Alle smithy-Skills startest du selbst. Keiner startet von allein.
 - **Stand:** `Idee` · `aktiv` · `gebaut seit JJJJ-MM-TT` · `ruht` · `abgeschlossen` · `archiviert`
 - **Art: Text** nur, wenn der Text selbst das Produkt ist. Eine solche Spec ist nie Kandidat zum Einfrieren.
 - **Teil von** nur bei einer Unter-Spec. Die spezifischste Spec nennt, was sie nutzt. Die Haupt-Spec nennt nur das Gemeinsame.
+- Ein **Projekt** mit `**Art:** Prototyp` in seiner Kopfzeile zählt nie als Zeichen fürs Einfrieren. Seine Spec wartet auf den Bau, der es ablöst.
 
 ## Nach dem Einfrieren (Wege 3 und 5)
 
@@ -57,9 +61,11 @@ Alle smithy-Skills startest du selbst. Keiner startet von allein.
 
 ## Wo du nachschaust
 
-| Was                        | Wo                                                                          |
-| -------------------------- | --------------------------------------------------------------------------- |
-| Alle Ordner, wer sie nennt | `zaehlen\README.md`, Tabelle „Die Ordner“                                   |
-| Was diese Woche offen ist  | `reflections\<datum>-ordnung.md`. Öffnet sich bei Neuem selbst in Obsidian. |
-| Die Regel                  | `C\CLAUDE.md`, Regel 14                                                     |
-| Das Warum                  | `claude-notes\spec-lifetime.md`                                             |
+| Was | Wo |
+| --- | --- |
+| Alle Ordner, wer sie nennt | `zaehlen\README.md`, Tabelle „Die Ordner“ |
+| Was diese Woche offen ist | `reflections\<datum>-ordnung.md`. Öffnet sich bei Neuem selbst in Obsidian. |
+| Die Regeln | `C\CLAUDE.md`, Regel 14 (Kopfzeile) und Regel 15 (Einfrieren) |
+| Das Warum | `claude-notes\spec-lifetime.md` |
+| Die Wege im Bild | `claude-notes\skill-map.md`, Abschnitt „Ebene −1“ |
+| Der Zusammenbau von wwww | `handoffs\2026-11-26-wwww-zusammenbau-weg-5.md` |
