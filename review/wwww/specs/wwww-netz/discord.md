@@ -29,7 +29,7 @@ Stand 2026-11-12. **Nichts davon ist gebaut.**
 
 **Was hier nicht steht:** die Startseite selbst, die steht in `startseite.md`.
 
-**Verwandt:** `archive\handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md`, Abschnitt 15 (alle Möglichkeiten), `specs\wwww-main\zahlen.md` (die Zahlen des Rahmens), `specs\wwww-threejs\steuerung.md`, „Der Guide“ (braucht ebenfalls einen Dienst).
+**Verwandt:** `archive\handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md`, Abschnitt 15 (alle Möglichkeiten), `specs\wwww-main\zahlen.md` (die Zahlen des Rahmens), `specs\wwww-handy\steuerung.md`, „Der Guide“ (braucht ebenfalls einen Dienst).
 
 ---
 

@@ -43,7 +43,7 @@ Stand 2026-11-10. **Die Motive sind gesetzt, wo sie anklingen, ist zum Teil eine
 
 **Was hier nicht steht:** wie ein Motiv klingt. Das steht für die Modelle in `specs\wwww-installation\modelle.md` unter „Motive → Modelle“.
 
-**Verwandt:** `specs\wwww-main\raw\20260808 context infos.md` (die Quelle, mit weiteren Notizen zu Symmetrie und Mineral), `specs\wwww-threejs\steuerung.md` (der Motiv-Rahmen für die 12 Punkte, offen), `specs\wwww-main\review\review.canvas` (der Kasten „Motive“).
+**Verwandt:** `specs\wwww-main\raw\20260808 context infos.md` (die Quelle, mit weiteren Notizen zu Symmetrie und Mineral), `specs\wwww-handy\steuerung.md` (der Motiv-Rahmen für die 12 Punkte, offen), `specs\wwww-main\review\review.canvas` (der Kasten „Motive“).
 
 Die Motive stehen hier ausgeschrieben, weil `raw\` nicht in git liegt.
 

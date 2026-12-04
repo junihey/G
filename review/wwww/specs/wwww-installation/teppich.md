@@ -1,22 +1,22 @@
 ---
 tags: [spec, wwww-installation, fdn, teppich]
 created: 2026-09-28
-updated: 2026-11-02
-topic: 'Der Rauschteppich des Installationsrechners -- er entsteht aus den Antworten der Modelle auf die Handys, laesst jede einmal als erstes, zweites oder drittes Echo erklingen, verschluckt sie und umhuellt die Installation'
-verification: 'Zweck, Modelle, das Erklingen als Echo, die Wahl des Echos durch die Hoerweite und die Wiederkehr vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29 festgelegt. Der Raum als vierte Stimme statt ACE-Step am 2026-10-15. Aufteilung der Leitungen, Verschlucken und Zuordnung der Verfahren aus denselben Sitzungen, nicht bestaetigt. Nichts gebaut, nichts gehoert.'
+updated: 2026-11-29
+topic: 'Der Rauschteppich des Installationsrechners -- er entsteht aus den Antworten der Modelle auf die Handys, laesst jede einmal als erstes, zweites oder drittes Echo erklingen, verschluckt sie und umhuellt die Installation; die drei Genelec sind der Raum, ein vierter Lautsprecher ist die Zeit'
+verification: 'Zweck, Modelle, das Erklingen als Echo, die Wahl des Echos durch die Hoerweite und die Wiederkehr vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29 festgelegt. Der Raum als vierte Stimme statt ACE-Step am 2026-10-15. Aufteilung der Leitungen, Verschlucken und Zuordnung der Verfahren aus denselben Sitzungen, nicht bestaetigt. Raum und Zeit mit zwei Netzen und einem vierten Lautsprecher, die Fehler im Ruecklauf, die verfaelschte Wiederkehr und die Einspeisung ueber eine Rampe am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen. Dass ein Fehler rueckwaerts mit 1/g waechst, von Claude gerechnet, nicht gemessen. Nichts gebaut, nichts gehoert.'
 ---
 
 # Teppich — das Rauschen, das die Installation umhüllt
 
-Stand 2026-11-02. **Nichts davon ist gebaut.**
+Stand 2026-11-29. **Nichts davon ist gebaut.**
 
 > [!abstract] Der Teppich entsteht aus dem, was er verschluckt
-> Er hat keinen eigenen Rauschgenerator. Magenta RT2, AFTER und SA3 antworten auf die Handys, der Raum kommt in Fängen vom Mikrofon dazu. Jede Antwort erklingt einmal als erstes, zweites oder drittes Echo, die Hörweite auf dem Handy wählt welches. Danach versinkt sie im Teppich. Die Aufteilung der 16 Leitungen im Bild ist ein Vorschlag.
+> Er hat keinen eigenen Rauschgenerator. Magenta RT2, AFTER und SA3 antworten auf die Handys, der Raum kommt in Fängen vom Mikrofon dazu. Jede Antwort erklingt einmal als Echo auf den drei Genelec und versinkt dort im Teppich, in Netz B. Beim Kollaps läuft eine Kopie, Netz A, auf einem vierten Lautsprecher zurück, holt eine Antwort verfälscht wieder und speist ihre zweite Fassung in Netz B ein. Die Aufteilung der 16 Leitungen im Bild ist ein Vorschlag.
 >
 > ```mermaid
 > flowchart TD
 >   H[Handys] -->|OSC| MOD[Modelle]
->   MOD --> S[Gruppe 0<br/>4 Stimmen]
+>   MOD --> S[Netz B, Gruppe 0<br/>4 Stimmen]
 >   MIC[Raummikrofon] -->|Fang| S
 >   S -->|Echo k| G1
 >   S -->|Echo k| G2
@@ -28,6 +28,9 @@ Stand 2026-11-02. **Nichts davon ist gebaut.**
 >   T1 --> G1[Genelec 1]
 >   T2 --> G2[Genelec 2]
 >   T3 --> G3[Genelec 3]
+>   T3 -.->|Kollaps: Kopie| A[Netz A<br/>die Zeit]
+>   A --> V[vierter<br/>Lautsprecher]
+>   A -.->|Rampe| T3
 > ```
 
 ^blick
@@ -36,7 +39,25 @@ Stand 2026-11-02. **Nichts davon ist gebaut.**
 
 **Was hier nicht steht:** wie Rauschen aus einer Schleife entsteht und wie ein Klang darin versinkt. Das erklärt `learning\max-msp\fdn-6-rauschen-aus-der-schleife.md`, aufbauend auf den Teilen 1 bis 4 derselben Reihe. Verweise wie „Teil 6 §5“ zeigen dorthin. Die Liste aller sieben Teile steht in `fdn.md`.
 
-**Verwandt:** `fdn.md` (das Netz), `modelle.md` (welches Modell wo rechnet), `kommunikation.md` (Handys, Mikrofon, Genelec), `specs\wwww-threejs\steuerung.md` (Gesten, die 12 Punkte), `specs\wwww-main\morphing.md` (das Versinken als gebackene Tabelle; ein Vorschlag).
+**Verwandt:** `fdn.md` (das Netz), `modelle.md` (welches Modell wo rechnet), `kommunikation.md` (Handys, Mikrofon, Genelec), `specs\wwww-handy\steuerung.md` (Gesten, die 12 Punkte), `specs\wwww-main\morphing.md` (das Versinken als gebackene Tabelle; ein Vorschlag).
+
+---
+
+## Woraus gebaut wird
+
+| Quelle | Was übernommen wird |
+|---|---|
+| `learning\max-msp\fdn-6-rauschen-aus-der-schleife.md` | Phasen- und Spektralrauschen, Rausch-Leitungen, das Versinken als `k`-tes Echo, Umhüllen |
+| `learning\max-msp\fdn-4-freeze-und-rueckwaerts.md` | Freeze, Rückwärtslauf mit und ohne Abzug, wie weit er reicht, die trockene Wiederkehr (§18), welcher Baustein zurück taugt (§16) |
+| `learning\max-msp\fdn-3-drehen-statt-ueberblenden.md` | der Butterfly mit seinen Lagen, der Regler `d` |
+| `learning\max-msp\noise-invertierbarkeit.md` | welche Rechnung nicht umkehrbar ist, und wie stark eine Umkehrung Fehler verstärkt |
+| `specs\wwww-performance\setup.md` | der vierte Lautsprecher, den die Performance für den Geist ohnehin aufstellt |
+
+**Was die Vorlagen falsch machten und der Teppich nicht:**
+
+- `fdn-4` führt nicht umkehrbare Bausteine nur als „bleibt draußen“. Netz A nimmt sie absichtlich herein, für eine Erinnerung, die nicht stimmt.
+- `fdn-4` §11 sagt nur für den Tiefpass, dass rückwärts der Rundungsfehler wächst. Mit der Dämpfung wächst jeder Fehler mit `1/g`, auch ein absichtlicher. Netz A setzt seine Fehler deshalb erst kurz vor das Ziel.
+- In der Performance steht der vierte Lautsprecher nur für den Geist. Hier ist er die Zeit, und die drei Genelec bleiben der Raum.
 
 ---
 
@@ -48,10 +69,64 @@ Stand 2026-11-02. **Nichts davon ist gebaut.**
 | Stimmen | Magenta RT2, AFTER und SA3 antworten auf die Handys. Der Raum kommt in Fängen vom Raummikrofon dazu (`kommunikation.md`). ACE-Step läuft nicht live. | 2026-09-28, geändert 2026-10-15 |
 | Verschlucken | der Teppich verschluckt und umhüllt die Antworten immer wieder | 2026-09-28 |
 | **Erklingen als Echo** | Eine Antwort erklingt nicht trocken, sondern aus dem Netz: als erstes, zweites oder drittes Echo. Hörbar ist nur dieses eine Echo. | 2026-09-29 |
-| **Wahl des Echos** | Die **Hörweite** wählt, welches Echo hörbar wird. Die Besucherin stellt sie mit zwei Fingern ein, indem sie sie auseinander- oder zusammenzieht (`specs\wwww-threejs\steuerung.md`). Eng heißt Echo 1, nah und klar. Weit heißt Echo 3, fern und verändert. Bei gleicher Hörweite kommt dasselbe Echo. | 2026-09-29 |
-| **Wiederkehr** | Danach erklingt sie nur noch im Teppich. Klar taucht sie erst wieder auf, wenn sich die Wolke zurückrechnet. | 2026-09-29 |
-| **Wiederkehr trocken und vorwärts** | Das Netz hält im Fenster an, in dem die Antwort ganz und unverändert in ihrer Stimmen-Leitung lag, und kehrt um. Die Antwort erklingt, wie das Modell sie gemacht hat, mit dem Teppich darunter. | 2026-09-29 |
-| Maschine | das FDN aus `fdn.md`: Hadamard-Weg, 16 Leitungen | 2026-09-28 |
+| **Wahl des Echos** | Die **Hörweite** wählt, welches Echo hörbar wird. Die Besucherin stellt sie mit zwei Fingern ein, indem sie sie auseinander- oder zusammenzieht (`specs\wwww-handy\steuerung.md`). Eng heißt Echo 1, nah und klar. Weit heißt Echo 3, fern und verändert. Bei gleicher Hörweite kommt dasselbe Echo. | 2026-09-29 |
+| **Wiederkehr** | Danach erklingt sie nur noch im Teppich. Wieder auftauchen kann sie erst, wenn sich die Wolke zurückrechnet, auf dem vierten Lautsprecher. | 2026-09-29, geändert 2026-11-29 |
+| **Wiederkehr, wie Netz A sich erinnert** | Netz A hält im Fenster an, in dem die Antwort ganz in ihrer Stimmen-Leitung lag, und kehrt um. Die Antwort erklingt vorwärts, mit dem Teppich darunter, so wie Netz A sie erinnert. Bei `ε` = 0 klingt sie, wie das Modell sie gemacht hat. Je stärker die Fehler, desto mehr ist erfunden. Bis zum 2026-11-29 stand hier: trocken und unverändert. | 2026-09-29, geändert 2026-11-29 |
+| Maschine | das FDN aus `fdn.md`: Hadamard-Weg, 16 Leitungen, zwei Netze | 2026-09-28, geändert 2026-11-29 |
+| **Raum und Zeit** | Die drei Genelec sind der Raum, ein vierter Lautsprecher ist die Zeit. Siehe den Abschnitt unten. | 2026-11-29 |
+
+### Raum und Zeit: zwei Netze, vier Lautsprecher
+
+Festgelegt am 2026-11-29. Die Uhrzeiten unten sind ein Beispiel.
+
+**Im Raum versinkt jede Antwort. Aus der Zeit kehrt eine Antwort einmal zurück, umgeben von einem falsch erinnerten Teppich. Danach geht diese Erinnerung zurück in den Raum und versinkt dort noch einmal.**
+
+| Teil | Was es ist | Wo es klingt |
+|---|---|---|
+| **Netz B** | das FDN aus `fdn.md` mit 16 Leitungen. Es läuft immer vorwärts und rechnet nie zurück. | Genelec 1–3 |
+| **Netz A** | eine Kopie von Netz B, die nur beim Kollaps entsteht. Es läuft zurück, gibt die Wiederkehr aus, läuft anders vorwärts bis zum Kollaps nach seiner eigenen Uhr, hält dort an und wird in Netz B umgefüllt. | vierter Lautsprecher |
+| **Vierter Lautsprecher** | spielt die 16 Leitungen von Netz A zusammengemischt. Sonst schweigt er. | sein Ort ist offen |
+
+**Ein Beispiel:** Eine Besucherin an Punkt 2 hört weit. RT2 antwortet mit 2 s, die Stimmen-Leitung ist 3 s lang, die Nachhallzeit 60 s.
+
+**Netz A hat zwei Uhren.** Die echte Uhr im Raum läuft immer vorwärts. Die Uhr in Netz A sagt, bei welchem Zeitpunkt sein Teppich gerade steht: Beim Rücklauf läuft sie rückwärts.
+
+| Echte Uhr | Uhr in Netz A | Netz B, Genelec 1–3 | Netz A, vierter Lautsprecher |
+|---|---|---|---|
+| 0:00–0:02 | — | Die Antwort läuft in ihre Stimmen-Leitung. | gibt es nicht |
+| 0:06–0:08 | — | Echo 2 auf Genelec 1, dem Genelec von Punkt 2 | gibt es nicht |
+| 0:09 bis etwa 1:00 | — | Die Antwort versinkt im Teppich, erst die Höhen, dann die Tiefen. | gibt es nicht |
+| 4:00–4:40 | — | Kollaps: Fangen, Auflösen, Halten | gibt es nicht |
+| 4:40 | 4:40 | taut auf: `d` sinkt, das Tor öffnet sich | Max kopiert die 16 Leitungen. |
+| 4:40 → 8:30 | 4:40 → 0:12 | lebt weiter: Die Handys antworten, Antworten versinken. | läuft **exakt** zurück. Die Antworten treten rückwärts aus dem Rauschen. |
+| 8:30 → 8:40 | 0:12 → 0:02 | lebt weiter | läuft **mit Fehlern** zurück, die letzten 10 s vor dem Ziel. Der Rücklauf verschwimmt. |
+| 8:40 | 0:02 | lebt weiter | kehrt um |
+| 8:40 → 8:42 | 0:02 → 0:04 | lebt weiter | **Wiederkehr**, verfälscht nach der Stärke der Fehler |
+| 8:42 → 12:42 | 0:04 → 4:40 | lebt weiter | läuft vorwärts, mit anderem `d` und anderem Echo. Die Antworten, die damals zwischen 0:02 und 4:40 kamen, speist es aus der Aufzeichnung des Tors neu ein, jede zu ihrer alten Uhrzeit. Man hört dieselben 4½ Minuten noch einmal, aber anders. |
+| 12:42 | 4:40 | — | Netz A ist wieder beim Kollaps angekommen, nach seiner eigenen Uhr, aber bei einem anderen 4:40. Es hält an. |
+| 12:42 → 12:52 | steht bei 4:40 | Der stehende Klang von Netz A fließt herein und wird lauter. | hält, wird leiser und ist am Ende aus |
+| ab 12:52 | — | Der andere Teppich von 4:40 liegt über dem von jetzt und versinkt mit der Nachhallzeit von Netz B. | schweigt bis zum nächsten Kollaps |
+
+**Neue Fehler entstehen nur beim Zurücklaufen.** Ein Fehler heißt, dass der Schritt zurück nicht zum Schritt vorwärts passt. Ab 8:42 rechnet Netz A nur vorwärts. Es startet aber vom falschen 0:02, und dieser Fehler klingt im Vorwärtslauf mit der Nachhallzeit ab wie alles im Netz. Anderes `d` und anderes Echo sind keine Fehler, sondern andere Einstellungen.
+
+**Warum das andere 4:40 anders ist:** Netz A startete von einem leicht falschen 0:02, die Antworten zerflossen mit anderem `d` und erklangen mit anderen Echos. Sein Teppich zeigt, wie der Raum um 4:40 hätte klingen können.
+
+**Warum Netz B weiterlebt:** Stünde es während des Rücklaufs still, antwortete die Installation minutenlang nicht auf die Handys.
+
+**Warum Netz A so lange vorwärts läuft, wie es zurücklief:** Nur so bekommt jede spätere Antwort ihren ursprünglichen Zeitpunkt. Die zweite Fassung reicht dann genau bis zum Kollaps. Zwei Netze laufen dafür im Beispiel 8 Minuten.
+
+**Die Fehler** sitzen nur in Netz A, nur beim Zurücklaufen, nur in den Teppich-Leitungen 4 bis 15 und nur in den letzten Sekunden vor dem Ziel. Wie lange dieses Stück ist, ist ein Regler, im Beispiel 10 s. Es muss kurz sein: Rückwärts verstärkt das Netz bei jedem Umlauf um `1/g`, also auch jeden Fehler. Bei 60 s Nachhallzeit wächst ein Fehler in 4 Minuten um 240 dB, in 10 s nur um 10 dB. Die Antwort kommt trotzdem verfälscht zurück. Beim Kollaps liegt sie fast ganz im Teppich, und Netz A holt sie aus dem falsch erinnerten Teppich zurück. Welche Bausteine die Fehler machen, steht in `fdn.md`. Ihre Stärke heißt `ε`.
+
+**Was man hört:** Minutenlang läuft der Rücklauf klar. Kurz vor dem Ziel verschwimmt er. Die Antwort kommt verschmiert, gläsern oder körnig zurück, je nach Baustein. Netz A findet das Ziel trotzdem, denn es sucht das Fenster über den Sample-Zähler, nicht über den Klang.
+
+**Das Umfüllen:** Es überträgt einen einzigen Moment, das 4:40 von Netz A, nicht die letzten 10 s.
+
+1. Netz A kommt bei seinem 4:40 an und hält an, wie beim Halten im Kollaps. Die Dämpfung ist dafür umgangen (`fdn.md`). Der Klang dieses Moments steht still und klingt weiter.
+2. 10 s lang fließt dieser stehende Klang in die gleichnamigen Leitungen von Netz B. Dort wird er lauter, in Netz A leiser.
+3. Danach ist Netz A aus, und der vierte Lautsprecher schweigt.
+4. In Netz B versinkt der Moment mit der Nachhallzeit von B wie jede Antwort.
+
+Der stehende Klang ist kein kurzes Stück Audio. Er enthält das Nachklingen von allem, was Netz A vorher gespielt hat, das Neuere lauter, das Ältere leiser. Was älter als eine Nachhallzeit ist, ist schon 60 dB leiser. In B kommt also vor allem die letzte Minute der zweiten Fassung an, zusammengezogen in einem Klang. Die 10 s bestimmen nur, wie weich das geschieht. Die Lautheitskompensation am Ausgang fängt den Pegel ab. Das Umfüllen wird aufgezeichnet, damit der nächste Kollaps mit Abzug exakt läuft: bei 10 s, 16 Leitungen und Float64 rund 60 MB, gerechnet. Es geht nicht durch das Tor, denn das sperrte die Stimmen-Leitung des Raums gut 12 s lang für das Raummikrofon.
 
 ---
 
@@ -67,7 +142,7 @@ Das Bild dazu steht oben im Blick.
 
 | Gruppe | Leitungen | Rolle | Ausgang |
 |---|---|---|---|
-| 0 | 0–3, eine pro Stimme: RT2, AFTER, SA3, Raum | **Stimmen** | nur während des hörbaren Echos, auf dem Genelec des Punkts, von dem die Antwort ausging, beim Raum offen; bei der Wiederkehr noch einmal |
+| 0 | 0–3, eine pro Stimme: RT2, AFTER, SA3, Raum | **Stimmen** | nur während des hörbaren Echos, auf dem Genelec des Punkts, von dem die Antwort ausging, beim Raum offen. Die Wiederkehr klingt aus Netz A auf dem vierten Lautsprecher. |
 | 1 | 4–7 | **Teppich**, Punkte 1–4 | Genelec 1 |
 | 2 | 8–11 | Teppich, Punkte 5–8 | Genelec 2 |
 | 3 | 12–15 | Teppich, Punkte 9–12 | Genelec 3 |
@@ -89,7 +164,7 @@ Nach Teil 6 §6, Form „das `k`-te Echo“, für RT2, AFTER, SA3 und den Raum:
 1. **Hineinschreiben.** Die Antwort läuft in ihre Stimmen-Leitung. Die Leitung ist mindestens so lang wie die Antwort und wird nicht abgehört.
 2. **Das Echo `k`.** Die Hörweite wählt `k` = 1, 2 oder 3. Vorgeschlagen: das untere Drittel ihres Bereichs heißt 1, das mittlere 2, das obere 3. Bei RT2, das auf alle Handys an einem Punkt antwortet, zählt der Mittelwert der Hörweiten an diesem Punkt. Bei AFTER und SA3 zählt die Hörweite des Handys, das die Antwort ausgelöst hat. Einen Fang des Raums löst kein Handy aus; welches Echo er bekommt, ist offen. Nur während des Umlaufs `k` öffnet sich die Stimmen-Leitung, auf dem Genelec ihres Punkts. Bis dahin bleibt ihr `d` niedrig. Echo 1 ist die Antwort, wie sie hineinging. Echo 2 und 3 sind ein- oder zweimal durch Allpässe und Vorzeichen gelaufen und deshalb leicht verändert.
 3. **Zerfließen und Versinken.** Nach dem Umlauf `k` steigen `d` und die Kopplung zum Teppich. Die Kopplung ist frequenzabhängig: Erst wandern die Höhen hinüber, dann die Tiefen.
-4. **Wiederkehr.** Beim Zurückholen läuft das Netz rückwärts bis in das Fenster, in dem die Antwort ganz in ihrer Leitung lag, aber noch nie gelesen war. Dort kehrt es um und öffnet die Stimmen-Leitung für einen Umlauf. Die Antwort erklingt trocken und vorwärts, mit dem Teppich, der damals schon in der Leitung lag (Teil 4 §18).
+4. **Wiederkehr.** Beim Zurückholen läuft Netz A rückwärts bis in das Fenster, in dem die Antwort ganz in ihrer Leitung lag, aber noch nie gelesen war. Dort kehrt es um und öffnet die Stimmen-Leitung für einen Umlauf, auf dem vierten Lautsprecher. Die Antwort erklingt vorwärts, mit dem Teppich, der damals schon in der Leitung lag (Teil 4 §18). Trocken und unverändert ist sie nur bei `ε` = 0, siehe „Raum und Zeit“.
 
 **Ein Beispiel:** RT2 antwortet mit 2 s, die Stimmen-Leitung ist 3 s lang.
 
@@ -102,7 +177,7 @@ Nach Teil 6 §6, Form „das `k`-te Echo“, für RT2, AFTER, SA3 und den Raum:
 
 **Der Preis:** Die Antwort kommt `k` Leitungslängen nach dem Modell, hier 3, 6 oder 9 s.
 
-**Der Raum** bekommt die vierte Stimmen-Leitung, die bis zum 2026-10-15 ACE-Step gehörte. Ein Beispiel: Jemand lacht laut, der Raum-Anteil steigt über die Schwelle. Das Tor nimmt einen Atemzug vom Mikrofon auf, 3,33 s, roh oder durch RAVE v2. Bei einer Leitung von 4 s erklingt der Fang frühestens nach 4 s als Echo 1, und nur aus dem Netz. Danach fängt das Tor erst wieder, wenn das letzte Echo des Fangs verklungen ist, bei Echo 3 also nach gut 12 s. Sonst fängt das Mikrofon sein eigenes Echo, und der Teppich schaukelt sich auf.
+**Der Raum** bekommt die vierte Stimmen-Leitung, die bis zum 2026-10-15 ACE-Step gehörte. Ein Beispiel: Jemand lacht laut, der Raum-Anteil steigt über die Schwelle. Das Tor nimmt einen Atemzug vom Mikrofon auf, 3,33 s, roh oder durch RAVE v2. Die Leitung ist 3,33 s lang, also erklingt der Fang einen Atemzug später als Echo 1, und nur aus dem Netz (`specs\wwww-main\konzept.md`, „ein Atemzug hinterher“, seit 2026-12-02). Bis dahin stand hier eine Leitung von 4 s. Danach fängt das Tor erst wieder, wenn das Echo des Fangs verklungen ist, bei Echo 1 also nach knapp 7 s. Sonst fängt das Mikrofon sein eigenes Echo, und der Teppich schaukelt sich auf.
 
 ### Umhüllen
 
@@ -129,7 +204,7 @@ Alle Einträge sind Beispiele. Welches Modell auf welchem Rechner läuft, regelt
 | **AFTER** (`nn~`) | Installationsrechner, live | Handy-Daten über `fluid.kdtree~` oder ein Fang vom Raummikrofon | Phrasen | 1, 2 oder 3 | mindestens eine Phrase lang | Sekunden bis eine Minute |
 | **SA3 Small** | Installationsrechner, live | ein ☉ | ein Sample | 1, 2 oder 3 | mindestens so lang wie das Sample | offen |
 | **SA3 Medium** | Vorproduktion | Eintritt in einen der 12 Punkte | der vorab gerechnete Fächer, denoise 0,1 → 0,9 | 1, 2 oder 3 | mindestens so lang wie das gespielte Stück | Der Fächer ist die erste Hälfte, aufgelöst im Rauschen des Modells. Das Netz macht die zweite. |
-| **Raum** | Installationsrechner, live | Raum-Anteil über der Schwelle | ein Atemzug, 3,33 s, roh oder durch RAVE v2 | offen | mindestens 3,33 s | offen |
+| **Raum** | Installationsrechner, live | Raum-Anteil über der Schwelle | ein Atemzug, 3,33 s, roh oder durch RAVE v2 | 1, immer | genau 3,33 s | offen |
 
 SA3 Small und SA3 Medium teilen sich eine Stimmen-Leitung. Die vier Stimmen leben auf vier Zeitskalen: RT2 in Sekunden, AFTER in Phrasen, SA3 bei Ereignissen, der Raum in Atemzügen, wenn Menschen laut werden. **Der Teppich klingt nur, solange ihn jemand trägt** (`raum.md`, „Aktivierung“). Ist niemand da, schließen die Tore, und er verklingt mit seiner Nachhallzeit, dann ist es still. Festgelegt am 2026-11-02, davor stand hier: „Der Teppich hört nie auf.“
 
@@ -138,6 +213,8 @@ SA3 Small und SA3 Medium teilen sich eine Stimmen-Leitung. Die vier Stimmen lebe
 Je länger die Nachhallzeit des Teppichs, desto lauter wird er bei gleichem Zufluss (Teil 6 §8). Die Lautheitskompensation am Ausgang hält ihn hörbar gleich. Das Raummikrofon darf die Nachhallzeit steuern, wie in `fdn.md` unter „Steuerung“.
 
 ### Kollaps im Teppich
+
+Seit dem 2026-11-29 läuft der Kollaps zurück nur in Netz A, siehe „Raum und Zeit“. Netz B rechnet nie zurück.
 
 Solange jemand spielt, ist im Teppich der Eingang nie ganz zu. Deshalb geht der Kollaps mit oder ohne Abzug (Teil 4 §15):
 
@@ -148,7 +225,7 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 
 **Der Rückweg läuft in Echtzeit.** Fünf Minuten zurück dauern fünf Minuten. Schneller geht es, wenn das Netz pro ausgegebenem Sample mehrere Schritte zurückrechnet. Dann klingt es höher, wie ein Band im Rücklauf.
 
-**Nach dem Umkehren fehlen die späteren Antworten.** Mit Abzug nimmt der Rückweg alles heraus, was nach dem Ziel hineinging. Läuft das Netz danach vorwärts, sind diese Antworten nicht mehr im Teppich. In der Aufzeichnung des Tors sind sie noch.
+**Nach dem Umkehren fehlen die späteren Antworten.** Mit Abzug nimmt der Rückweg alles heraus, was nach dem Ziel hineinging. Läuft das Netz danach vorwärts, sind diese Antworten nicht mehr im Teppich. In der Aufzeichnung des Tors sind sie noch. Netz A speist sie von dort in ihrem Takt neu ein, und sie versinken noch einmal und anders (festgelegt am 2026-11-29).
 
 ---
 
@@ -161,6 +238,11 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Die Parameter einer Stimme folgen aus dem Sample-Zähler und ihrem Einsatz.** Nur so rechnet das Zurückholen sie rückwärts wieder aus (Teil 4 §13).
 - **Die Kopplung zwischen Stimme und Teppich geht nie ganz zurück.** Sonst kreist in der Stimmen-Leitung eine Schleife aus Teppich (Teil 6 §5).
 - **Das Raummikrofon geht nur in Fängen durchs Tor ins Netz, nie laufend** (`kommunikation.md`). Nach einem Fang fängt das Tor erst wieder, wenn sein letztes Echo verklungen ist.
+- **Netz B rechnet nie zurück.** Ein Kollaps läuft in seiner Kopie, Netz A.
+- **Fehler nur in Netz A**, nur beim Zurücklaufen, nur in den Teppich-Leitungen, nur in den letzten Sekunden vor dem Ziel.
+- **Netz A geht nie laufend in Netz B**, nur einmal pro Kollaps über die Rampe, und das Umfüllen wird aufgezeichnet.
+- **Der Raum-Anteil rechnet auch den vierten Lautsprecher mit** (`kommunikation.md`). Sonst fängt das Tor Netz A.
+- **Out 4 am iD14 ist der vierte Lautsprecher.** Für die Performance schaltet der Patch der Installation Out 4 auf die Summe (`specs\wwww-performance\setup.md`).
 
 ## Bewusst nicht drin
 
@@ -174,11 +256,16 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 
 ## Was offen ist
 
-- **Was mit den Antworten geschieht, die nach dem Ziel des Zurückholens kamen:** aus der Aufzeichnung des Tors neu einspeisen, sodass sie noch einmal und anders versinken, oder weglassen. Dasselbe gilt für Antworten, die während des Rückwärtslaufs kommen.
+- **Wo der vierte Lautsprecher steht.** In der Performance steht er außerhalb des Dreiecks der Genelec, hinter dem Saxophon-Mikrofon (`specs\wwww-performance\setup.md`).
+- **Ob der Mac mini zwei Netze zugleich schafft**, neben RT2, AFTER und SA3. Gemessen wird das in Schritt 6 des Bauplans in `fdn.md`.
+- **Wie stark `ε` ist, wie lang das Stück mit Fehlern vor dem Ziel und wie lang die Rampe.** Erst hörbar, wenn Netz A läuft.
+- **Ob eine Antwort beim Versinken von ihrem Genelec in die anderen beiden wandert.** Mit einer festen Vertauschung geht das nicht, denn eine Stimmen-Leitung gehört einem Modell, nicht einem Punkt. Zwei Wege, beide mit einem Konflikt:
+  - Die Stimmen-Leitung bleibt beim Versinken leise offen, und die Auskopplung führt sie vom Genelec ihres Punkts zu den anderen beiden. Die Auskopplung berührt den Zustand nicht, der Rücklauf bleibt also exakt (Teil 4 §12). Das bricht aber die Festlegung, dass nur ein Echo hörbar ist.
+  - Die Winkel zwischen Stimme und Teppich hängen vom Punkt ab, den das Tor aufzeichnet. Das geht nur, solange eine Stimmen-Leitung nicht zwei Antworten von verschiedenen Punkten zugleich trägt.
 - **Was der Teppich tut, wenn lange keine Antwort kommt:** verklingen oder in den Freeze gehen.
 - **Wer den Kollaps auslöst**, offen in `fdn.md`.
 - **Wie lange jedes Modell zum Versinken braucht**, und was das Versinken einer Antwort startet.
 - **Die Nachhallzeit des Teppichs**, und ob der Raumpegel sie steuert.
-- **Welches Echo ein Fang bekommt und auf welchem Genelec er erklingt.** Bei den anderen Stimmen wählt die Hörweite des auslösenden Handys das Echo, und es erklingt auf dem Genelec seines Punkts. Einen Fang löst kein Handy aus.
+- **Auf welchem Genelec ein Fang erklingt.** Bei den anderen Stimmen erklingt das Echo auf dem Genelec des Punkts, von dem die Antwort ausging. Einen Fang löst kein Handy aus. ~~Welches Echo er bekommt~~: entschieden am 2026-12-02, immer Echo 1, unverändert, damit man sich erkennt.
 - **Ob der Fächer von SA3 Medium neben SA3 Small bleibt.** Beide teilen sich eine Stimmen-Leitung.
 - **Ob der Zustand des Teppichs über Nacht gespeichert wird.** Er besteht nur aus den Delay-Puffern, wenige MB. Er enthielte dann auch Fänge vom Raum, und ein Fang wird nie als Datei gespeichert (`kommunikation.md`).

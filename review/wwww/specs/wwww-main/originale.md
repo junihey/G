@@ -50,10 +50,10 @@ Verschmolzen lässt sich die Erweiterung nicht mehr ausblenden. Das Original wä
 
 | Wo | Wie das Original zurückkommt |
 |---|---|
-| `wwww-threejs`, `steuerung.md` | ein Tap auf ein Werk blendet die Erweiterung aus und zeigt das Galerie-Schild |
+| `wwww-handy`, `steuerung.md` | ein Tap auf ein Werk blendet die Erweiterung aus und zeigt das Galerie-Schild |
 | `zaehlen\wwww-threejs-schichten\` | die Form-Ebenen zusammengeschoben ergeben exakt den Scan |
 
-**Was nur die Erweiterung trifft.** Das körnige Bewegungsbild aus `specs\wwww-threejs\welt.md` wirkt nie auf einen Scan. Es wächst damit, wie weit eine Erweiterung vom Scan abweicht. Bei zusammengeschobenen Form-Ebenen wirkt es gar nicht, denn sie sind dann der Scan. Festgelegt am 2026-11-10.
+**Was nur die Erweiterung trifft.** Das körnige Bewegungsbild aus `specs\wwww-handy\welt.md` wirkt nie auf einen Scan. Es wächst damit, wie weit eine Erweiterung vom Scan abweicht. Bei zusammengeschobenen Form-Ebenen wirkt es gar nicht, denn sie sind dann der Scan. Festgelegt am 2026-11-10.
 
 ## Warum das Original trennbar bleibt
 
@@ -81,7 +81,7 @@ Den letzten Satz schreibt nur, wer das Blatt in der Hand hatte. Eine KI, die den
 
 ## Was beim Digitalisieren mit entsteht
 
-Die Zeilen des Galerie-Schilds aus `specs\wwww-threejs\steuerung.md`:
+Die Zeilen des Galerie-Schilds aus `specs\wwww-handy\steuerung.md`:
 
 | Zeile | Beispiel |
 |---|---|
@@ -94,7 +94,7 @@ Die Zeilen des Galerie-Schilds aus `specs\wwww-threejs\steuerung.md`:
 | **Bildbeschreibung** | wie oben |
 | **Digitale Erweiterung** | was gescannt und was hinzugefügt wurde, wann und womit |
 
-Zeigt ein Mikroraum neues Bildmaterial (`specs\wwww-threejs\welt.md`), etwa ein Makrofoto des Blatts oder die Arbeit eines anderen Mitwirkenden, bekommt es eine Zeile unter „Digitale Erweiterung“. Zeigt es Kunst, braucht es auch eine eigene Bildbeschreibung.
+Zeigt ein Mikroraum neues Bildmaterial (`specs\wwww-handy\welt.md`), etwa ein Makrofoto des Blatts oder die Arbeit eines anderen Mitwirkenden, bekommt es eine Zeile unter „Digitale Erweiterung“. Zeigt es Kunst, braucht es auch eine eigene Bildbeschreibung.
 
 ## Wann die Regel weiterwandert
 

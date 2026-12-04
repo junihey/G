@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-main, wwww-threejs, webmcp, barrierefreiheit, agenten]
+tags: [spec, wwww-main, wwww-handy, webmcp, barrierefreiheit, agenten]
 created: 2026-10-14
 topic: 'Wie die wwww-Webseite für Agenten lesbar wird und ihre Szene über WebMCP als Werkzeuge anbietet'
 verification: 'Konzept vom 2026-10-14, von Claude vorgeschlagen, nichts davon vom Nutzer bestätigt, nichts gebaut. Der Stand von WebMCP kommt aus developer.chrome.com, gelesen am 2026-10-14. Ablauf und Verlängerung des Origin Trials stammen nur aus GitHub-Issues und blink-dev.'
@@ -22,7 +22,7 @@ Stand 2026-10-14. **Nichts davon ist gebaut, nichts davon ist festgelegt.** Jede
 
 ^blick
 
-**Grundlage:** die vier Web-Grundlagen aus dem Gespräch am 2026-10-14 (HTML, Accessibility, Performance, User Experience), `specs\wwww-threejs\steuerung.md` (Tasten, Ansagen, der Guide), `specs\wwww-main\originale.md` (Schild und Bildbeschreibung) und `zaehlen\wwww\ARCHITEKTUR.md` (drei Orte, Caddy).
+**Grundlage:** die vier Web-Grundlagen aus dem Gespräch am 2026-10-14 (HTML, Accessibility, Performance, User Experience), `specs\wwww-handy\steuerung.md` (Tasten, Ansagen, der Guide), `specs\wwww-main\originale.md` (Schild und Bildbeschreibung) und `zaehlen\wwww\ARCHITEKTUR.md` (drei Orte, Caddy).
 
 ---
 
@@ -31,7 +31,7 @@ Stand 2026-10-14. **Nichts davon ist gebaut, nichts davon ist festgelegt.** Jede
 - **Es gibt noch keine Anwendung.** `site/index.html` ist ein roter Würfel, siehe `zaehlen\wwww\OFFEN.md`. Dieses Konzept beschreibt also, wie die Anwendung von Anfang an gebaut wird, nicht einen Umbau.
 - **Für einen Agenten ist die Seite heute leer.** Der ganze Inhalt steckt im Canvas. Im HTML stehen ein Knopf „Enable Gyroscope", `lang="en"` und ein englischer Titel.
 - **`steuerung.md` trägt schon das meiste.** Echte Buttons, ein `aria-live`-Feld, Regler als `<input type="range">`, das Schild als HTML. Was einem Screenreader hilft, hilft einem Browser-Agenten genauso.
-- **`specs\wwww-threejs\raw\scene-tools.js` ist schon für zwei Abnehmer gebaut:** WebMCP und den eigenen Guide. Seine fünf Werkzeuge (`list_objects`, `set_color` und andere) stammen aus einer Demo und passen nicht zur Steuerung.
+- **`specs\wwww-handy\raw\scene-tools.js` ist schon für zwei Abnehmer gebaut:** WebMCP und den eigenen Guide. Seine fünf Werkzeuge (`list_objects`, `set_color` und andere) stammen aus einer Demo und passen nicht zur Steuerung.
 
 ## Wo WebMCP überhaupt wirkt
 
@@ -193,15 +193,7 @@ Die fünf Pakete selbst haben zusammen etwa 25 MB, gemessen mit `npm view` am 20
 
 ## Reihenfolge
 
-| Schritt | Wo | Wann |
-|---|---|---|
-| 0 · Ein lesendes Werkzeug auf `probe.html`, das den Text aus `#stand` zurückgibt. Mit Flag und Inspector einmal aufgerufen. | Stage | jetzt möglich |
-| 1 · Teil 1: HTML-Schicht, Werkseiten, JSON-LD, `?feld=` und `?werk=` | Stage | mit der ersten echten Szene |
-| 2 · Stufe 1: die drei lesenden Werkzeuge, eine Liste für Guide und WebMCP | Stage | sobald Taste `I` läuft |
-| 3 · Token und Header | Prod | wenn die Anwendung auf Prod geht, und nur wenn ein Trial dann noch läuft |
-| 4 · Stufe 2: die schreibenden Werkzeuge in Version 2 | Stage, dann Prod | wenn die drei Parameter feststehen |
-
-**Schritt 0 prüft die Kette, nicht wwww.** Flag, Anmeldung und Inspector laufen dann einmal, bevor eine echte Szene davon abhängt.
+Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\REIHENFOLGE.md`, Abschnitt „WebMCP“ (`C\CLAUDE.md`, Regel 15).
 
 ## Bewusst nicht drin
 

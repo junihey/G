@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-threejs, welt]
+tags: [spec, wwww-handy, welt]
 created: 2026-11-10
 topic: 'Die Welt, durch die man fliegt -- Raum, Schnatz, Nebel, Kaleidoskop, Mikroraeume, Ebenen, Grund, Bewegungsbild, Schleier und Renderer'
 verification: 'Vom Nutzer am 2026-11-10 Frage fuer Frage entschieden, ausgehend von handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md. Die Kurven der Ebenen sind gegen ihre Gleichungen nachgerechnet und als Skizze gezeichnet. Nichts davon ist gebaut, gehoert oder auf einem Handy gemessen. Bezuege auf Steiner und Adams sind Lesarten von Claude, soweit nicht anders vermerkt.'
@@ -24,9 +24,9 @@ Stand 2026-11-10. **Nichts davon ist gebaut.**
 
 ^blick
 
-**Was hier steht:** wie die Welt von `wwww-threejs` aussieht, was in ihr liegt und womit sie gezeichnet wird.
+**Was hier steht:** wie die Welt von `wwww-handy` aussieht, was in ihr liegt und womit sie gezeichnet wird.
 
-**Was hier nicht steht:** Gesten und Tasten, die stehen in `steuerung.md`. Der Klang des Aufstiegs und der Ebenen steht in `specs\wwww-rnbo\aufstieg.md`. Die Schnitte stehen in `specs\wwww-installation\schnitte.md`.
+**Was hier nicht steht:** Gesten und Tasten, die stehen in `steuerung.md`. Der Klang des Aufstiegs und der Ebenen steht in `specs\wwww-handy\aufstieg.md`. Die Schnitte stehen in `specs\wwww-installation\schnitte.md`.
 
 **Verwandt:** `handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md` (alle Möglichkeiten, aus denen hier gewählt ist), `specs\wwww-main\originale.md` (warum die Scans unberührt bleiben), `verraeumlichung.md` (Splats), `specs\wwww-main\konzept.md` (das Kaleidoskop).
 
@@ -72,7 +72,7 @@ Eine spiegelnde Kugel, die schnell durch die ganze Welt fliegt und klingt, wenn 
 
 **Gebaut in zwei Stufen.** Zuerst die Kugel allein, sie geht ohne Samples. Die OpenUtau-Samples gibt es noch nicht, denn die Gedichte des Hefts fehlen noch. Sobald sie da sind, schlagen ihre Körner die Kugel an. Die Karte lässt sich vorher mit Test-Samples bauen.
 
-**Er klingt im RNBO-Patch auf dem Handy**, zusammen mit den Feldern und dem Allpass-Netz der Ebenen (Nutzer, 2026-11-12, `specs\wwww-rnbo\aufstieg.md`).
+**Er klingt im RNBO-Patch auf dem Handy**, zusammen mit den Feldern und dem Allpass-Netz der Ebenen (Nutzer, 2026-11-12, `specs\wwww-handy\aufstieg.md`).
 
 ## Der Nebel
 
@@ -123,7 +123,7 @@ Aus der Liste des Nutzers vom 2026-11-05: „Bewegung des Aufsteigens, in dessen
 | Schicht | Die Ebene ist … |
 |---|---|
 | **Bild** | ein Schirm, auf dem die Arbeiten darunter als Licht erscheinen |
-| **Klang** | der Ort, an dem das Allpass-Netz im Gleichgewicht ist: kein Ton auf der Ebene, ein Ton dazwischen. Ausgearbeitet in `specs\wwww-rnbo\aufstieg.md`. |
+| **Klang** | der Ort, an dem das Allpass-Netz im Gleichgewicht ist: kein Ton auf der Ebene, ein Ton dazwischen. Ausgearbeitet in `specs\wwww-handy\aufstieg.md`. |
 | **Form** | eine Fadenschicht, die sich wölben und teilen kann |
 
 **Teilt sich eine Ebene, öffnet sich in der Mitte ein Spalt.** Durch ihn kann man aufsteigen. Im Bild erscheint das Abbild der Arbeiten doppelt, die Dopplung aus `konzept.md`. Im Klang entsteht mitten in der Ebene ein neues „Dazwischen“: eine Ebene in der Ebene, so wie das Allpass-Netz verschachtelt ist.
@@ -228,11 +228,15 @@ Vom Nutzer am 2026-11-26: „wie beim bewegen das aliasing kommt, ist es beim st
 
 ## Was offen ist
 
-- **Für die Installation:** was der Bildschirm V4 vom Schnatz und von den Mikroräumen zeigt, und welche Schnitte zu Schnatz, Ebene und Mikroraum gehören (`schnitte.md`).
-- **Später vielleicht:** ein farbiger Hof um jede Arbeit, in ihrer Hauptfarbe. Als Hinweis auf Mikroräume ein leiser Ton im Wind beim Vorbeifliegen (Helmholtz-Resonanz) oder frühe Reflexionen nahe der Stelle. Die stehende Lemniskatenfläche als Schacht des Aufstiegs.
-- **Vorerst nicht ausprobieren:** der Friedhof der Formen im Nebel, der zähe Zwischenraum.
-- **Erst ein Lauf zeigt:** ob die tiefsten Stellen der Tiefenkarte sinnvolle Räume sind, ob das Flimmern unter die Blitz-Grenze fällt.
-- **Die OpenUtau-Samples** gibt es noch nicht.
+- **W1 · Für die Installation:** was der Bildschirm V4 vom Schnatz und von den Mikroräumen zeigt, und welche Schnitte zu Schnatz, Ebene und Mikroraum gehören (`schnitte.md`).
+- **W2 · Später vielleicht:** ein farbiger Hof um jede Arbeit, in ihrer Hauptfarbe. Als Hinweis auf Mikroräume ein leiser Ton im Wind beim Vorbeifliegen (Helmholtz-Resonanz) oder frühe Reflexionen nahe der Stelle. Die stehende Lemniskatenfläche als Schacht des Aufstiegs.
+- **W3 · Vorerst nicht ausprobieren:** der Friedhof der Formen im Nebel, der zähe Zwischenraum.
+- **W4 · Erst ein Lauf zeigt:** ob die tiefsten Stellen der Tiefenkarte sinnvolle Räume sind, ob das Flimmern unter die Blitz-Grenze fällt.
+- **W5 · Die OpenUtau-Samples** gibt es noch nicht. Singen lässt sie der Baustein `gesang` in `zaehlen\max-bausteine\gesang\`, seit dem 30.11.2026 mit einem Regler pro Regel der Umschrift.
+- **W6 · Welche Stimmen** den ganzen Text singen, ist nicht entschieden.
+- **W7 · Alle 40 Gedichte** singen lassen, eine WAV pro Vers.
+- **W8 · Die Aufnahmen über den umgebauten Multiverb:** Effekte PTR, R-DDL-L, T-DDL und GAT, je drei Stellungen des Potis, Dateien wie `<stück>-<vers>__<effekt>__poti-<n>.wav`, die Stellung des Potis notieren.
+- **W9 · Eine Zeile in „Sein Klang“** über das Singen mit `gesang` und die Aufnahmen über den Multiverb. Claude schreibt sie erst nach dem Ja des Nutzers.
 
 ## Quellen
 

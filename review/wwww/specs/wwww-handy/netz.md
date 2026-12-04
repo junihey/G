@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-rnbo, netz]
+tags: [spec, wwww-handy, netz]
 created: 2026-11-27
 topic: 'Wie die OpenUtau-Samples auf dem Handy durch Schnatz, Loris, RAVE und FFT laufen -- die Mitte eines Felds bearbeitet, der Rand faerbt, die Grenze verbindet, mit einer Obergrenze fuer die Rechenlast'
 verification: 'Vom Nutzer am 2026-11-27 im Gespraech festgelegt: der Schnatz spielt die Samples unbearbeitet, jedes Feld hat Loris, RAVE oder beide, FFT-Effekte am Rand, FFT-Verbinder zwischen zwei Feldern. Die drei Regeln, die Zerlegung in Feldern mit beiden und der Verbinder nach Flugrichtung kommen von Claude; der Nutzer nahm sie mit "genau so" an. Nichts davon ist gebaut oder auf einem Handy gemessen.'
@@ -27,9 +27,9 @@ Stand 2026-11-27. **Nichts davon ist gebaut.**
 
 **Was hier steht:** woher der Klang der Handys M1 und M2 kommt, welcher Baustein an welchem Ort rechnet, wie sich zwei Felder verbinden und was höchstens gleichzeitig läuft.
 
-**Was hier nicht steht:** wie die Felder liegen und gemischt werden, das steht in `specs\wwww-threejs\steuerung.md`. Das Allpass-Netz der Stockwerke steht in `aufstieg.md`; es liegt hinter allem, was hier steht. Wie die Samples entstehen, steht in `zaehlen\max-bausteine\gesang\` und im Handoff `handoffs\2026-11-27-gesang-regeln.md`.
+**Was hier nicht steht:** wie die Felder liegen und gemischt werden, das steht in `specs\wwww-handy\steuerung.md`. Das Allpass-Netz der Stockwerke steht in `aufstieg.md`; es liegt hinter allem, was hier steht. Wie die Samples entstehen, steht in `zaehlen\max-bausteine\gesang\` und im Handoff `handoffs\2026-11-27-gesang-regeln.md`.
 
-**Verwandt:** `specs\wwww-installation\kommunikation.md`, „Was wo läuft“ (die Bausteine des Handys einzeln), `specs\wwww-installation\modelle.md` (RAVE v1 auf dem Handy), `specs\wwww-installation\artefakte.md` (Kreuzsynthese, Residuum), `specs\wwww-threejs\welt.md`, „Sein Klang“ (die Körner des Schnatzes).
+**Verwandt:** `specs\wwww-installation\kommunikation.md`, „Was wo läuft“ (die Bausteine des Handys einzeln), `specs\wwww-installation\modelle.md` (RAVE v1 auf dem Handy), `specs\wwww-installation\artefakte.md` (Kreuzsynthese, Residuum), `specs\wwww-handy\welt.md`, „Sein Klang“ (die Körner des Schnatzes).
 
 ---
 
@@ -38,9 +38,9 @@ Stand 2026-11-27. **Nichts davon ist gebaut.**
 | Quelle | Was übernommen wird |
 |---|---|
 | Gespräch mit dem Nutzer, 2026-11-27 | die Samples als Grundlage, der Schnatz unbearbeitet, Felder mit Loris, RAVE oder beiden, Effekte am Rand, Verbinder an der Grenze |
-| `specs\wwww-threejs\steuerung.md` | Felder als Kugeln mit Radius, die Gewichte, das Zwischenraum-Preset |
+| `specs\wwww-handy\steuerung.md` | Felder als Kugeln mit Radius, die Gewichte, das Zwischenraum-Preset |
 | `aufstieg.md` | das Allpass-Netz am Ende der Kette, die Säulen über den Arbeiten |
-| `specs\wwww-threejs\welt.md`, „Sein Klang“ | die Körner des Schnatzes und die Karte, aus der sie kommen |
+| `specs\wwww-handy\welt.md`, „Sein Klang“ | die Körner des Schnatzes und die Karte, aus der sie kommen |
 | `specs\wwww-installation\kommunikation.md`, `modelle.md` | RAVE v1 in onnxruntime-web neben RNBO, Loris spielt Teiltöne aus einer Analyse am PC |
 | `specs\wwww-installation\artefakte.md` | Kreuzsynthese und Residuum als Verbinder |
 | `raw\20260808 infos allgemein.md`, „fft“ | Bins nach Amplitude sortieren, Phasen für umkehrbares Rauschen, Logik zweier Spektren, Latent Generation |

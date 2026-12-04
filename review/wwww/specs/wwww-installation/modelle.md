@@ -1,13 +1,13 @@
 ---
-tags: [spec, wwww-installation, wwww-rnbo, modelle]
+tags: [spec, wwww-installation, wwww-handy, modelle]
 created: 2026-09-27
 topic: 'Welche Modelle wwww nimmt, auf welchem der drei Rechner, und welches Motiv jedes traegt'
-verification: 'Abschnitt "Festgelegt" vom Nutzer im Gespraech am 2026-09-27; Abschnitt "Vorgeschlagen" aus derselben Sitzung, nicht bestaetigt; jede Zeile von zaehlen\MODELLE.md gegen specs\wwww-main\raw\20260808 context infos.md gehalten; "Festgelegt" am 2026-10-15 vom Nutzer ergaenzt; Speicher von RT2 Small und SA3 Small am 2026-10-13 auf dem Mac mini gemessen (specs\wwww-main\kette-entwurf.md), Groessen der Sprachmodelle am 2026-10-15 ueber die Hugging-Face-API, mrt2~ ohne Signal-Eingang laut examples/max/mrt_tilde.mm'
+verification: 'Abschnitt "Festgelegt" vom Nutzer im Gespraech am 2026-09-27; Abschnitt "Vorgeschlagen" aus derselben Sitzung, nicht bestaetigt; jede Zeile von zaehlen\MODELLE.md gegen specs\wwww-main\raw\20260808 context infos.md gehalten; "Festgelegt" am 2026-10-15 vom Nutzer ergaenzt; Speicher von RT2 Small und SA3 Small am 2026-10-13 auf dem Mac mini gemessen (specs\wwww-netz\kette-entwurf.md), Groessen der Sprachmodelle am 2026-10-15 ueber die Hugging-Face-API, mrt2~ ohne Signal-Eingang laut examples/max/mrt_tilde.mm; SAM 3 nur offline am 2026-11-30 vom Nutzer'
 ---
 
 # Modelle — was wwww auf welchem Rechner rechnet
 
-Ausgearbeitet im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Außer dem Prototyp in `specs\wwww-rnbo\raw\rave-rnbo-web.zip`, einem RAVE-v1-Dummy im Browser, ist nichts gebaut.** Auf dem Mac mini gemessen sind RT2 Small und SA3 Small, am 2026-10-13.
+Ausgearbeitet im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Außer dem Prototyp in `specs\wwww-handy\raw\rave-rnbo-web.zip`, einem RAVE-v1-Dummy im Browser, ist nichts gebaut.** Auf dem Mac mini gemessen sind RT2 Small und SA3 Small, am 2026-10-13.
 
 > [!abstract] Wenige Modelle, jedes mit einer klaren Aufgabe
 > Die Regel kommt aus den Motiven: „Keine Entscheidung darf Kraft kosten“. Auf dem Handy ist RAVE v1 das einzige Modell. Der übrige Klang des Handys, RNBO mit FFT-Patches und Loris, steht in `kommunikation.md` unter „Was wo läuft“. Der Mac mini rechnet in Max, was live auf ☉ und Raummikrofon antwortet. Was nicht in 16 GB passt, läuft vorher auf dem PC.
@@ -47,8 +47,9 @@ Ausgearbeitet im Gespräch am 2026-09-27, ergänzt am 2026-10-15. **Außer dem P
 | Installationsrechner | **RAVE v2**, **AFTER** (`nn~`) | in Max; verwandeln die Fänge vom Raummikrofon (`kommunikation.md`, „Das Raummikrofon“) |
 | Installationsrechner | Transkription und Sprachmodell für den ☽ | lokal, ohne Internet; welche Modelle, entscheidet der Test unter „Was offen ist“ |
 | Vorproduktion | **SA3 Medium**, **ACE-Step** | nicht live; ACE-Step passt mit mindestens 6 GB nicht neben den Rest in 16 GB |
+| Vorproduktion | **SAM 3** | nur offline: rechnet einmal am PC die Masken der Fotos für die Projektion (`bild-schleife.md`, „Die Schichten des Bilds“). Nie live: am Kamerabild bräuchte es gut 5 GB Grafikspeicher, und der Mac mini steht schon bei 13,5 bis 14,5 von 16 GB. Ein Zusatz, nicht Teil der ersten Fassung. |
 
-Die Zeile Handy gilt seit 2026-09-27, alle anderen seit 2026-10-15.
+Die Zeile Handy gilt seit 2026-09-27, SAM 3 seit 2026-11-30, alle anderen seit 2026-10-15.
 
 ---
 
@@ -101,7 +102,7 @@ Die Zeile Handy gilt seit 2026-09-27, alle anderen seit 2026-10-15.
 | Analyse/Synthese; „fft manipulated samples into a corpus“ | zerlegen und neu zusammensetzen | FluCoMa | Vorproduktion |
 | Transferformat: „Regression zwischen k-dimensionalen Räumen“, „Verteilungsfunktionen“ | eine Position steuert viele Parameter | FluCoMa-Regression; Gaußverteilung | Vorproduktion → Handy |
 | 12 Motive als stille Kraftzentren; die Kugel | 12 feste Orte im Raum | der RAVE-Encoder setzt die Punkte; oder FluCoMa-UMAP | Vorproduktion → Handy |
-| 7 Bewegungen | – | keine Modellfrage: die Gesten in `specs\wwww-threejs\steuerung.md` | – |
+| 7 Bewegungen | – | keine Modellfrage: die Gesten in `specs\wwww-handy\steuerung.md` | – |
 | Schwere: Dichte, Reibung (warm), langsam | Wärme, Sättigung | NAM A2 | Installationsrechner oder Handy |
 
 ### Nicht genommen
@@ -113,15 +114,15 @@ Die Zeile Handy gilt seit 2026-09-27, alle anderen seit 2026-10-15.
 | kein Motiv fragt danach | RVC, Applio, DDSP-SVC (tauschen die Stimme und lassen die Wörter stehen, das Motiv Vokale will das Gegenteil); ACE-Step Lego (keine Begleitspur gesucht); ACE-Step Complete (als Gegenstück zu Extract denkbar, eine Stimme bekommt eine ganze Begleitung, Auflösen gegen Materialisieren, aber schwach) |
 | nicht verfügbar | archiviert: Seed-VC, so-vits-svc, DDSP-VST. Nur Paper oder ohne Gewichte: LiveBand, StreamMusicGen, Diff-A-Riff, StemGen, MusicGen-Stem, SingSong |
 | Werkzeug ohne Klangrolle | Essentia, CLAP, AudioSep, allin1; die Codecs EnCodec, Music2Latent, DAC |
-| zu groß für die 16 GB des Mac mini neben dem Rest | ACE-Step live; es bleibt in der Vorproduktion |
+| zu groß für die 16 GB des Mac mini neben dem Rest | ACE-Step live; es bleibt in der Vorproduktion. SAM 3 live am Kamerabild; es rechnet nur die Masken der Fotos vorab. Ob jemand vor der Kamera steht, erkennt `jit.vis.body` (`bild-schleife.md`, „Menschen erkennen“). |
 
 ---
 
 ## Speicher auf dem Mac mini
 
-Der Mac mini M6 hat 16 GB (`specs\mac-mini\einrichtung.md`), CPU und GPU teilen sie sich. Die Linux-VM hält im Alltag 8 GB. Für die Ausstellung muss sie auf 3 GB, sonst passt der Rest nicht. Dieser Schalter ist offen in `specs\wwww-main\kette-entwurf.md`.
+Der Mac mini M6 hat 16 GB (`specs\mac-mini\einrichtung.md`), CPU und GPU teilen sie sich. Die Linux-VM hält im Alltag 8 GB. Für die Ausstellung muss sie auf 3 GB, sonst passt der Rest nicht. Dieser Schalter ist offen in `specs\wwww-netz\kette-entwurf.md`.
 
-Zusammen sind es etwa 13 GB mit Qwen 2B und etwa 14 GB mit 4B, geschätzt. Die Werte pro Teil stehen seit 2026-10-16 mit RAM, GPU und CPU in `kommunikation.md` unter „Was wo läuft“, bei jedem Wert, ob er gemessen oder geschätzt ist. Die Einzelheiten der Messungen vom 2026-10-13 stehen in `specs\wwww-main\kette-entwurf.md`.
+Zusammen sind es etwa 13 GB mit Qwen 2B und etwa 14 GB mit 4B, geschätzt. Die Werte pro Teil stehen seit 2026-10-16 mit RAM, GPU und CPU in `kommunikation.md` unter „Was wo läuft“, bei jedem Wert, ob er gemessen oder geschätzt ist. Die Einzelheiten der Messungen vom 2026-10-13 stehen in `specs\wwww-netz\kette-entwurf.md`.
 
 ---
 
@@ -132,10 +133,10 @@ Zusammen sind es etwa 13 GB mit Qwen 2B und etwa 14 GB mit 4B, geschätzt. Die W
 - **Ob alles in die 16 GB passt.** Die Bilanz unter „Speicher auf dem Mac mini“ ist zur Hälfte geschätzt.
 - **Ob RT2 auf einzelne Wörter hörbar reagiert**, etwa auf „Widder“ oder „Saturn“, und in welcher Sprache. Das zeigt ein Test auf dem Mac mini.
 - **Welche Quellen ACE-Step Cover bekommt.** Cover behält die Melodie. Ein Madonna-Sample als Quelle bliebe erkennbar, auch mit ganz anderem Klang.
-- **Ob Magenta RT2 Base (2,4 Mrd. Parameter) statt Small auf dem M6 in Echtzeit läuft.** Small ist festgelegt. Der Test steht in `specs\wwww-main\kette-entwurf.md`.
+- **Ob Magenta RT2 Base (2,4 Mrd. Parameter) statt Small auf dem M6 in Echtzeit läuft.** Small ist festgelegt. Der Test steht in `specs\wwww-netz\kette-entwurf.md`.
 - **Ob `mrt2~` die Gewichte der Stil-Vorgaben als Max-Nachricht annimmt**, und wie viele Vorgaben es zugleich mischt.
 - **Wie RT2 die ☉ mischt.** Vorschlag: Jeder der 12 Punkte behält den letzten ☉, der dort geschrieben wurde. RT2 mischt diese Prompts, gewichtet nach der Zahl der Handys am Punkt.
 - **Welches Modell transkribiert.** Zuerst Apple SpeechTranscriber testen: laut Apple für „long-form and distant audio, such as lectures, meetings, and conversations“ gebaut, vom System verwaltet, ohne Max-Objekt, also über ein kleines Swift-Programm. Rückfall ist Whisper large-v3-turbo (1,61 GB). Parakeet v3 (2,51 GB) rechnet schneller, braucht aber mehr Speicher.
 - **Welches Sprachmodell den ☽ schreibt.** Test: ein Gespräch von 4 Minuten mit dem Einverständnis aller, die sprechen. Dasselbe Transkript und dieselben Prompts gehen an Qwen 3.5 0.8B, 2B und 4B in 4 Bit und an Apples Sprachmodell. Geprüft wird: Deutsch, zwei bis vier Sätze, zitiert niemanden, Dauer, Speicher. Das kleinste Modell, das nie zitiert, gewinnt; ein Zitat stünde öffentlich in der Historie. Qwen hat Vorrang vor Apple: Apples Filter lehnen laut Entwicklern im Apple-Forum auch Zusammenfassungen ab, ein abgelehnter ☽ fehlt in den 360 des Tages, und das Modell kann sich mit einem macOS-Update ändern. Qwen 0.8B, 2B und 4B liegen auf dem PC in `zaehlen\modelle\einzeln\`. Der Ablauf steht in `handoffs\2026-10-16-wwww-prototyp-mond.md`.
 - **Ob SA3 Small einen Fang als Startpunkt nimmt.** Audio-zu-Audio geht bei SA3 grundsätzlich, mit der MLX-Laufzeit ist es ungeprüft.
-- **Ob SA3 Medium statt Small live antwortet**, offen in `specs\wwww-main\kette-entwurf.md`.
+- **Ob SA3 Medium statt Small live antwortet**, offen in `specs\wwww-netz\kette-entwurf.md`.

@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-threejs, typografie, katalog]
+tags: [spec, wwww-handy, typografie, katalog]
 created: 2026-10-03
 topic: 'Welche Schrift-Animation in three.js es schon gibt, eine Zeile pro Animation'
 verification: 'aus dem Quelltext der vier Dateien gelesen am 2026-10-03, keine davon im Browser angesehen'

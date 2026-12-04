@@ -1,5 +1,5 @@
 ---
-tags: [spec, wwww-threejs, wwww-rnbo, steuerung]
+tags: [spec, wwww-handy, wwww-handy, steuerung]
 created: 2026-09-27
 topic: 'Wie der Spieler auf dem Handy durch den latenten Raum fliegt und wie das den RNBO-Klang steuert'
 verification: 'im Gespräch festgelegt am 2026-09-27, noch nicht gebaut'
@@ -9,7 +9,7 @@ verification: 'im Gespräch festgelegt am 2026-09-27, noch nicht gebaut'
 
 Festgelegt im Gespräch am 2026-09-27, Zeile für Zeile bestätigt. **Nichts davon ist gebaut.**
 
-**Grundlage:** `raw\20260927 threejs controls und gesten.md` (die Controls und Gesten von three.js) und `specs\wwww-rnbo\raw\20260907 three.js controls an rnbo koppeln.md` (wie ein Wert aus three.js bei RNBO ankommt).
+**Grundlage:** `raw\20260927 threejs controls und gesten.md` (die Controls und Gesten von three.js) und `specs\wwww-handy\raw\20260907 three.js controls an rnbo koppeln.md` (wie ein Wert aus three.js bei RNBO ankommt).
 
 > [!abstract] Ein Finger bewegt, zwei Finger formen den Klang, das Handy selbst schaut
 > Der Standpunkt entscheidet, welche Felder klingen, die Blickrichtung gewichtet unter ihnen. Daraus wird die Mischung der Presets, die RNBO auf dem Handy spielt. Festgelegt am 2026-09-27, nichts gebaut.
@@ -50,7 +50,7 @@ Festgelegt im Gespräch am 2026-09-27, Zeile für Zeile bestätigt. **Nichts dav
 
 In einem 3D-Koordinatensystem liegen Punkte des latenten Raums. Jeder Punkt trägt eine Position, einen Radius und ein RNBO-Preset als Vektor aus `normalizedValue`-Werten. Um jeden Punkt liegt ein kugelförmiges Feld.
 
-**Über den Arbeiten wird die Kugel zur Säule** mit demselben Radius, nach oben je Stockwerk ein Viertel leiser. Festgelegt am 2026-11-11 in `specs\wwww-rnbo\aufstieg.md`.
+**Über den Arbeiten wird die Kugel zur Säule** mit demselben Radius, nach oben je Stockwerk ein Viertel leiser. Festgelegt am 2026-11-11 in `specs\wwww-handy\aufstieg.md`.
 
 **Sichtbar ist der Punkt, als schwaches Licht.** Die Hülle der Kugel leuchtet nur auf, wenn der Spieler eintritt oder das Echolot sie trifft.
 
@@ -68,7 +68,7 @@ Die Grenze hat eine Hysterese: Eintritt bei 0,95 des Radius, Austritt bei 1,05. 
 
 **Der Standpunkt entscheidet, welche Felder klingen.** Ein Feld ist nur hörbar, wenn der Spieler in seiner Kugel ist.
 
-**Auf einer Ebene schweigt alles**, auch die Felder. Zwischen den Ebenen laufen sie durch ein verschachteltes Allpass-Netz, an den Arbeiten klingen sie pur. Festgelegt am 2026-11-11 in `specs\wwww-rnbo\aufstieg.md`.
+**Auf einer Ebene schweigt alles**, auch die Felder. Zwischen den Ebenen laufen sie durch ein verschachteltes Allpass-Netz, an den Arbeiten klingen sie pur. Festgelegt am 2026-11-11 in `specs\wwww-handy\aufstieg.md`.
 
 **Die Blickrichtung gewichtet unter diesen Feldern.** Das Feld, auf das der Spieler schaut, wird präsenter. Sie macht nie ein Feld hörbar, in dem er nicht steht.
 
@@ -96,7 +96,7 @@ Vier Festlegungen aus der RNBO-Notiz:
 | **halten** | Flug in Richtung der Zone, wird mit der Haltedauer schneller | die Geschwindigkeit steuert eine Wind- oder Rauschschicht |
 | **tippen** | kurzer Schub | kleiner Transient, wie ein Flügelschlag |
 | **Doppeltap** | Fokusflug: weicher Kameraflug zu dem Punkt, der am nächsten am Tap-Strahl liegt | blendet über ein bis zwei Sekunden zu dessen Preset |
-| **wischen, beliebige Richtung** | **Echolot**: ein leuchtendes Teilchen fliegt in die Wischrichtung | trifft es ein Feld, erklingt dessen Preset kurz aus der Ferne, leiser und mit Hall |
+| **wischen, beliebige Richtung** | **Echolot**: ein leuchtendes Teilchen fliegt in die Wischrichtung | trifft es ein Feld, erklingt dessen Preset kurz aus der Ferne, leiser und mit Hall, einen Atemzug nach dem Wischen, egal wie weit das Feld ist (seit 2026-12-02) |
 | **wischen nach unten** | **Lesezeichen ablegen**: an der Position erscheint eine kleine Kugel | sie speichert die Mischung, die gerade klingt, und spielt sie beim nächsten Besuch wieder, unabhängig von der Hörweite |
 | **wischen nach oben** | das letzte Lesezeichen verschwindet | — |
 
@@ -226,7 +226,7 @@ Ein Tap auf ein Werk löst vier Dinge zugleich aus:
 
 Weil das Schild HTML ist, lesen Screenreader, VoiceOver und TalkBack es vor.
 
-**Schließen:** ein zweiter Tap, oder weiterfliegen. Danach blendet die Erweiterung wieder ein.
+**Schließen:** ein zweiter Tap, oder weiterfliegen. Danach blendet die Erweiterung über einen Atemzug wieder ein, ohne Pause davor. Für diesen Moment steht der Scan fast allein (seit 2026-12-02).
 
 ### Der Boost
 
@@ -390,7 +390,7 @@ Der Bildschirm V4 liegt am Rand des Teppichs auf dem Boden, das feste Handy M1 h
 |---|---|
 | ein ☽, alle 240 s | setzt ein neues Ziel: wie weit die Parameter abweichen |
 | jeder Atemzug, alle 3,33 s | geht einen Schritt auf dieses Ziel zu |
-| jemand bedient M1 | V4 läuft M1 einen Atemzug (3,33 s) hinterher. Erst wenn der Spieler still hält, sind beide Bilder gleich. Lässt er M1 los, läuft V4 wieder auf sein Ziel zu. |
+| jemand bedient M1 | V4 läuft M1 einen Atemzug (3,33 s) hinterher. Erst wenn der Spieler still hält, sind beide Bilder gleich. Lässt er M1 los, erstarrt V4 einen Atemzug lang, fast gleich, und läuft dann voraus auf sein Ziel zu: erst Ahriman, dann Luzifer (`specs\wwww-main\konzept.md`, „Zwei Doppelgänger, nach Ort getrennt“, seit 2026-12-02). |
 
 Wer M1 spielt, sieht seine Welt doppelt. Wer zuschaut, sieht sie sich verwandeln.
 

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="system-ui, sans-serif" font-size="12">
+  <rect width="600" height="300" rx="10" fill="#15171c"/>
+  <!-- Beamer links, Lichtkegel zur Wand -->
+  <rect x="24" y="118" width="58" height="34" rx="5" fill="#2a2e36" stroke="#7d838a"/>
+  <circle cx="82" cy="135" r="7" fill="#e8b04a"/>
+  <text x="53" y="172" fill="#e8e8e8" font-size="11" text-anchor="middle">Beamer</text>
+  <polygon points="88,135 300,40 300,230" fill="#e8b04a" opacity="0.09"/>
+  <!-- Wand mit dem Bild: Spirale aus dem Feedback, Schatten eines Menschen -->
+  <rect x="300" y="40" width="150" height="190" fill="#23262d" stroke="#7d838a"/>
+  <g fill="none" stroke-width="2">
+    <path d="M375 135 m0 -6 a6 6 0 1 1 -6 6 a12 12 0 1 1 12 12 a20 20 0 1 1 -20 -20 a30 30 0 1 1 30 30 a42 42 0 1 1 -42 -42 a56 56 0 1 1 56 56" stroke="#d9534f" opacity="0.85"/>
+  </g>
+  <!-- Schatten eines Menschen -->
+  <g fill="#0b0c0f" opacity="0.9">
+    <circle cx="336" cy="128" r="10"/>
+    <path d="M322 230 L324 160 Q336 142 348 160 L350 230 Z"/>
+  </g>
+  <!-- Rand mit der Historie, ausserhalb des Kamerabilds -->
+  <rect x="452" y="40" width="22" height="190" fill="#2a2e36"/>
+  <g fill="#a0a8b0" font-size="8"><text x="455" y="62">☉</text><text x="455" y="82">☽</text><text x="455" y="102">☉</text><text x="455" y="122">✶</text></g>
+  <text x="463" y="248" fill="#a0a8b0" font-size="10" text-anchor="middle">Historie</text>
+  <!-- Mensch vor der Wand -->
+  <g fill="#78c8ff">
+    <circle cx="212" cy="168" r="9"/>
+    <path d="M200 262 L202 186 Q212 172 222 186 L224 262 Z"/>
+  </g>
+  <text x="212" y="280" fill="#78c8ff" font-size="11" text-anchor="middle">Mensch</text>
+  <!-- Kamera unten, Sichtfeld nur auf die Wand ohne Rand -->
+  <rect x="120" y="236" width="40" height="28" rx="4" fill="#2a2e36" stroke="#7d838a"/>
+  <circle cx="160" cy="250" r="5" fill="#78c8ff"/>
+  <polygon points="164,250 300,40 450,230" fill="#78c8ff" opacity="0.06"/>
+  <line x1="164" y1="250" x2="300" y2="40" stroke="#78c8ff" stroke-dasharray="3 4" opacity="0.6"/>
+  <line x1="164" y1="250" x2="450" y2="230" stroke="#78c8ff" stroke-dasharray="3 4" opacity="0.6"/>
+  <text x="140" y="290" fill="#e8e8e8" font-size="11" text-anchor="middle">Kurokesu C3</text>
+  <!-- Schichten rechts -->
+  <g font-size="10" fill="#e8e8e8">
+    <text x="492" y="40" font-size="11" fill="#e8b04a">Schichten</text>
+    <text x="492" y="60">Fotos, jit.geom</text>
+    <text x="492" y="78">Formen</text>
+    <text x="492" y="96">Shade</text>
+    <text x="492" y="114">Tiefe</text>
+    <text x="492" y="132">Pixelation</text>
+    <text x="492" y="150" fill="#d9534f">Feedback</text>
+    <text x="492" y="168">Mapping</text>
+  </g>
+  <text x="492" y="200" fill="#a0a8b0" font-size="10">Kamera minus</text>
+  <text x="492" y="214" fill="#a0a8b0" font-size="10">gesendetes Bild</text>
+  <text x="492" y="228" fill="#78c8ff" font-size="10">= der Mensch</text>
+  <text x="24" y="28" fill="#e8e8e8" font-size="11">Was der Beamer zeigt, filmt die Kamera wieder</text>
+</svg>
