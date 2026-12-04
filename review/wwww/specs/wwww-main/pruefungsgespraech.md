@@ -64,17 +64,17 @@ Das Gespräch zählt also wenig. Die Konzeption trägt die Note, und sie muss di
 
 **Der Satz für alles:** „Man erkennt sich, merkt, dass es der Doppelgänger ist, merkt, dass man es doch nicht war, und im nächsten Moment setzt sich das Ich neu. Meine Arbeit macht diesen Moment in jedem Medium sichtbar, und jedes Mal ist der Doppelgänger einen Atemzug hinterher.“
 
-**Der Rahmen:** Die Hausarbeit zu Rebentisch unterscheidet Stufe 2, „interagieren“, mit der Freiheit der Wahl, und Stufe 3, „reflektieren“, mit der Freiheit zum Objekt → [[specs/rebentisch/uebersicht#Vier Stufen|Rebentisch, Übersicht, Vier Stufen]]. Dort sind es zwei Werke. wwww ist der Übergang zwischen beiden, in einem Werk.
+**Der Rahmen:** Die Hausarbeit zu Rebentisch unterscheidet Stufe 2, „interagieren“, mit der Freiheit der Wahl, und Stufe 3, „reflektieren“, mit der Freiheit zum Objekt → [[specs/rebentisch/uebersicht_4#Vier Stufen|Rebentisch, Übersicht, Vier Stufen]]. Dort sind es zwei Werke. wwww ist der Übergang zwischen beiden, in einem Werk.
 
 | Medium | Satz | Theorie in den Hausarbeiten |
 |---|---|---|
-| **Dropout**, in allen Medien | „Jede Handlung schneidet in Klang, Bild und Handy zugleich. Am Schnitt wird man sich bewusst, dass ein Algorithmus arbeitet.“ | Agamben, Zeitgenossenschaft als Zäsur, „die sie allererst lesbar machen“ → [[specs/rebentisch/uebersicht#Warum die Maschine eine Frage der Gegenwartsästhetik ist|Rebentisch, Übersicht]] |
+| **Dropout**, in allen Medien | „Jede Handlung schneidet in Klang, Bild und Handy zugleich. Am Schnitt wird man sich bewusst, dass ein Algorithmus arbeitet.“ | Agamben, Zeitgenossenschaft als Zäsur, „die sie allererst lesbar machen“ → [[specs/rebentisch/uebersicht_4#Warum die Maschine eine Frage der Gegenwartsästhetik ist|Rebentisch, Übersicht]] |
 | **Bild** | „Vor der Projektion stehen zwei Schatten, der echte und der digitale. Erst decken sie sich, dann folgt der digitale einen Atemzug später, im Schwarz verschwinden beide.“ | Foucaults Spiegel, „eine Art Schatten, der mir meine eigene Sichtbarkeit gibt“ → [[specs/virilio/virilio - schriftliche zusammenfassung (fassung 8 – Technikdeterminismus)|Virilio, Kapitel 5 „Unterwelt“, Wahrnehmungsbedingungen]]. Lozano-Hemmers *Body Movies*, Schatten als Interaktion → [[specs/rebentisch/rebentisch_4#5 · Zwei Fälle|Rebentisch, Kapitel 5]] |
 | **Handy M1** | „Im Flug flimmert das Bild. Im Stillhalten wird es ruhig, und man erkennt sich, aber der Schleier bleibt dort stehen, wo man war.“ | Lacans Spiegelstadium: Man erkennt sich zuerst als Bild, das einem gegenübersteht → [[specs/rebentisch/rebentisch_4#3 · Der Satz, der sich selbst bespricht|Rebentisch, Kapitel 3, zu Fried]] und [[specs/rebentisch/rebentisch_4#6.5 Das Symbolische und die KI (Beschluss C, Weg 2)|6.5]] |
-| **Zwilling V4** | „Oben hängt das Handy, unten liegt sein Zwilling. Hält man still, sind beide gleich, spielt man, ist er einen Atemzug hinterher.“ | Das Werk zeigt die Bedingungen seiner eigenen Erfahrung → [[specs/rebentisch/uebersicht#Grundbegriffe|Rebentisch, Grundbegriffe, „Der Satz, der sich selbst bespricht“]] |
-| **Teppich, der Klang** | „Was man im Raum sagt, kommt einmal als Echo zurück, erst wie es war, dann verändert, und versinkt dann im Teppich.“ | Resonanz als gehaltene Differenz, beide Seiten behalten ihre Stimme → [[specs/rebentisch/uebersicht#Grundbegriffe|Rebentisch, Grundbegriffe, „Resonanz“]] |
+| **Zwilling V4** | „Oben hängt das Handy, unten liegt sein Zwilling. Hält man still, sind beide gleich, spielt man, ist er einen Atemzug hinterher.“ | Das Werk zeigt die Bedingungen seiner eigenen Erfahrung → [[specs/rebentisch/uebersicht_4#Grundbegriffe|Rebentisch, Grundbegriffe, „Der Satz, der sich selbst bespricht“]] |
+| **Teppich, der Klang** | „Was man im Raum sagt, kommt einmal als Echo zurück, erst wie es war, dann verändert, und versinkt dann im Teppich.“ | Resonanz als gehaltene Differenz, beide Seiten behalten ihre Stimme → [[specs/rebentisch/uebersicht_4#Grundbegriffe|Rebentisch, Grundbegriffe, „Resonanz“]] |
 | **Der Raum, physisch** | „Man zieht die Schuhe aus und steht auf einem Spiegel. Im Schwarz bleibt nur der Körper.“ | „Ich bin da, wo meine Füße die Erde berühren.“ → [[specs/virilio/virilio - schriftliche zusammenfassung (fassung 8 – Technikdeterminismus)|Virilio, Kapitel 7 „Wende“]] |
-| **Autorschaft** | „Ein Tap blendet meine Erweiterung aus. Übrig bleibt der Scan, und an der Wand hängt das Original.“ | Freiheit zum Objekt: Das Werk entzieht sich der Aneignung → [[specs/rebentisch/uebersicht#Grundbegriffe|Rebentisch, Grundbegriffe]]. Dazu Groys und Foucault → [[einordnung#Die Theorie|Einordnung, Die Theorie]] |
+| **Autorschaft** | „Ein Tap blendet meine Erweiterung aus. Übrig bleibt der Scan, und an der Wand hängt das Original.“ | Freiheit zum Objekt: Das Werk entzieht sich der Aneignung → [[specs/rebentisch/uebersicht_4#Grundbegriffe|Rebentisch, Grundbegriffe]]. Dazu Groys und Foucault → [[einordnung#Die Theorie|Einordnung, Die Theorie]] |
 
 **Zwei Grenzen beim Zitieren.** Die beiden Hausarbeiten erwähnen einander nicht und erwähnen wwww nicht (`specs\rebentisch\CLAUDE.md`). Die Verbindung zieht nur dieses Gespräch. Und beide Hausarbeiten sind noch Fassungen: Die Links zeigen auf den Stand vom 2026-12-01.
 
@@ -137,7 +137,7 @@ Verschoben aus `einordnung.md` am 2026-12-01. Positionen und Belege stehen dort.
 
 **Der Satz:** „Der Entzug ist gewollt. Er ist kurz, er ist angekündigt, und die Rückkehr ist persönlich: Das Bild wächst aus dem eigenen Umriss neu.“
 
-Die Theorie dazu: Rebentischs Freiheit zum Objekt ist Entzug, das Werk entzieht sich der Verfügung → [[specs/rebentisch/uebersicht#Grundbegriffe|Rebentisch, Grundbegriffe]]. Wie es gebaut ist, steht in `specs\wwww-installation\schnitte.md`, „Hinausgeworfen?“.
+Die Theorie dazu: Rebentischs Freiheit zum Objekt ist Entzug, das Werk entzieht sich der Verfügung → [[specs/rebentisch/uebersicht_4#Grundbegriffe|Rebentisch, Grundbegriffe]]. Wie es gebaut ist, steht in `specs\wwww-installation\schnitte.md`, „Hinausgeworfen?“.
 
 ## Fragen, die kommen können
 
