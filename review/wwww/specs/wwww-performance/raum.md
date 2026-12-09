@@ -159,7 +159,7 @@ Nach jeder Stufe zeigt die Wache die Rechenlast. Drei Raum-Plätze mit sechs `ge
 - **Welche Bahnen auf Regler 2 liegen**, und in welcher Reihenfolge. Vorschlag von Claude, gebaut am 2026-11-30, nicht entschieden: alle elf in Stufen, von ruhig nach wild (steht, Pendel, Kreis, Ellipse, Spirale, Lissajous, Punkte, Zufallsweg, 1/f, Lorenz, LFO). Die Liste im Feld steht noch aus. Dazu die Form: Jede Bahn beginnt an der Heimat und bleibt im Raum, Weite reicht bis zum fernsten Lautsprecher (`max-bausteine\raum\README.md`, „Stufe 2“).
 - **Ob die Bewegungen aus „Die Stimmen im Raum“ als Presets mitkommen**, etwa Peter 2 mit Sprüngen am Anschlag, Yoga 1 langsam über 16 s mit Zittern.
 - **Was die vierte Zeile der EC4-Gruppe stellt.** Vorschlag von Claude am 2026-12-09: Bahn, Tempo, Weite und Zittern aller Raum-Stimmen zugleich.
-- **Ob der Geist im Raum wandert,** statt fest auf OUT 4 zu bleiben, wie es „Vier Lautsprecher“ festlegt. Wunsch des Nutzers vom 2026-12-09, mit Saxophon, Yoga und Peter als vier Stimmen; der Bau steht in `zaehlen\max-bausteine\raum\README.md`, P4.
+- **Wie Saxophon, Yoga und Peter je eine Bahn bekommen:** ein Raum-Platz mit vier Stimmen (dazu der Rückweg aus dem Rack) oder drei Plätze mit je zwei Stimmen. Der Geist bleibt fest auf OUT 4, so entschieden vom Nutzer am 2026-12-09. Der Bau steht in `zaehlen\max-bausteine\raum\README.md`, P4.
 
 ## Was `setup.md` dafür geändert hat
 
