@@ -57,6 +57,7 @@ Stand 2026-11-30. **Bestätigt. Gebaut sind Stufe 1 und 2:** der Raum-Platz Saxo
 | Vier Lautsprecher | Der Panner spielt auf OUT 1 bis 4: die drei Genelec und den Lautsprecher des Geists hinter dem Organ Drive, unter Stoff. Eine Stimme, die dorthin wandert, bekommt Röhre und Stoff als Farbe (Kapitel 18.3, Lautsprecher als Farbe). Der Geist selbst bleibt fest auf OUT 4. | 2026-11-14 |
 | Räume frei eintragen | Die Positionen der Lautsprecher stehen nicht im Patch, sondern pro Raum in einer Datei. Jeder Ort, an dem gespielt wird, bekommt seinen eigenen Eintrag, siehe „Die Räume“. | 2026-11-14 |
 | EC4-Gruppe der Spieler | Eine Gruppe des EC4 spielen die drei Spieler gemeinsam. Jeder hat eine Zeile aus vier Encodern: trocken auf die Lautsprecher, Anteil im Geist, Eingang in den Raum-Platz, Weg ins Rack. Die vierte Zeile gehört dem Raum. Sie ersetzt das Lightpad, das vom 2026-11-26 an über einen zweiten Modulations-Mixer die Raum-Plätze steuern sollte. Die Ziele und was dafür fehlt: `zaehlen\wwww-performance\mix\README.md`, P34. | 2026-12-09 |
+| Ein Raum-Platz, vier Stimmen | Saxophon, Yoga, Peter und der Rückweg aus dem Rack wandern in einem Raum-Platz, jede mit eigener Bahn und vier Reglern: Pegel, Bahn, Tempo, Weite. Yoga und Peter gehen je als eine Stimme hinein. Der Geist bleibt fest auf OUT 4. Statt der drei Raum-Plätze aus den Baustufen. Der Bau: `zaehlen\max-bausteine\raum\README.md`, P4. | 2026-12-09 |
 
 ## Bestätigt am 2026-11-14
 
@@ -159,7 +160,6 @@ Nach jeder Stufe zeigt die Wache die Rechenlast. Drei Raum-Plätze mit sechs `ge
 - **Welche Bahnen auf Regler 2 liegen**, und in welcher Reihenfolge. Vorschlag von Claude, gebaut am 2026-11-30, nicht entschieden: alle elf in Stufen, von ruhig nach wild (steht, Pendel, Kreis, Ellipse, Spirale, Lissajous, Punkte, Zufallsweg, 1/f, Lorenz, LFO). Die Liste im Feld steht noch aus. Dazu die Form: Jede Bahn beginnt an der Heimat und bleibt im Raum, Weite reicht bis zum fernsten Lautsprecher (`max-bausteine\raum\README.md`, „Stufe 2“).
 - **Ob die Bewegungen aus „Die Stimmen im Raum“ als Presets mitkommen**, etwa Peter 2 mit Sprüngen am Anschlag, Yoga 1 langsam über 16 s mit Zittern.
 - **Was die vierte Zeile der EC4-Gruppe stellt.** Vorschlag von Claude am 2026-12-09: Bahn, Tempo, Weite und Zittern aller Raum-Stimmen zugleich.
-- **Wie Saxophon, Yoga und Peter je eine Bahn bekommen:** ein Raum-Platz mit vier Stimmen (dazu der Rückweg aus dem Rack) oder drei Plätze mit je zwei Stimmen. Der Geist bleibt fest auf OUT 4, so entschieden vom Nutzer am 2026-12-09. Der Bau steht in `zaehlen\max-bausteine\raum\README.md`, P4.
 
 ## Was `setup.md` dafür geändert hat
 
