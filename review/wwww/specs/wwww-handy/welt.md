@@ -47,7 +47,7 @@ Eine spiegelnde Kugel, die schnell durch die ganze Welt fliegt und klingt, wenn 
 | Teil | Festgelegt |
 |---|---|
 | **Bahn** | Eine geschlossene Kurve durch die 12 Punkte. Wo er ist, hängt nur von der Uhrzeit ab, also sehen ihn alle Handys am selben Ort. |
-| **Bewegung** | Sprünge mit kurzem Verweilen. Nur im Flug zwischen zwei Halten weicht er aus, wenn man nah kommt, und nur auf dem eigenen Handy, als kleiner Versatz von der gemeinsamen Kurve. Beim Verweilen lässt er Nähe zu. |
+| **Bewegung** | Sprünge mit kurzem Verweilen. Nur im Flug zwischen zwei Halten weicht er aus, wenn man nah kommt, und nur auf dem eigenen Handy, als kleiner Versatz von der gemeinsamen Kurve. Beim Verweilen lässt er Nähe zu. Jede Runde ist anders: Die Abschnitte dauern ungleich lang, durch manche Punkte fliegt er ohne Halt, und im Flug schlägt er Haken im Zickzack. Alles das hängt nur von der Uhrzeit ab, gilt also auf allen Handys gleich (Nutzer, 2026-12-10). |
 | **Spiegel** | Bei jedem Halt nimmt eine Kamera an seinem Ort ein Rundumbild von etwa 128 px auf. Im Flug bleibt es stehen. **Der Spiegel zeigt keinen Nebel**: Der Schnatz zeigt die fernen Arbeiten klar, die man selbst nur verschleiert sieht. |
 | **Treffer** | Ein Tap zählt bis etwa 44 px neben ihm, jederzeit, auch im Flug. Am PC: Klick auf die Bildmitte oder `T`, in Version 2 trifft `T` ohne Zielen. Die Einzelheiten stehen in `steuerung.md`. |
 | **Bewegung reduzieren** | Er fliegt langsamer und verweilt länger. |
