@@ -1,43 +1,217 @@
 {
 	"nodes": [
 		{
+			"id": "g-allgemein",
+			"type": "group",
+			"label": "Legende und Treffen",
+			"x": -4635,
+			"y": -215,
+			"width": 2460,
+			"height": 1280
+		},
+		{
 			"id": "g-raum",
 			"type": "group",
+			"label": "Der Raum · 2026-11-17 · aus aufbau.json",
 			"x": -175,
 			"y": -215,
 			"width": 2560,
 			"height": 8167,
-			"color": "4",
-			"label": "Der Raum · 2026-11-17 · aus aufbau.json"
+			"color": "4"
+		},
+		{
+			"id": "raum-karte",
+			"type": "file",
+			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-insel.svg",
+			"x": -135,
+			"y": -135,
+			"width": 2070,
+			"height": 1689
+		},
+		{
+			"id": "raum-legende",
+			"type": "text",
+			"text": "**Groß: Insel**, wenn eine freie Fläche im Raum da ist. Klein darunter: Bahn und Ecke.\nNur in Insel: O21. **Offen, in keinem Plan:** .\n\n| Kürzel | Element | Kürzel | Element |\n|---|---|---|---|\n| **O9** | Papier-Blätter · „barfuß“ | **L1** | Blaue LEDs |\n| **O8** | Teppich aus gewebten Kacheln | **V4** | Ultrawide-Bildschirm |\n| **O10** | Tetraeder | **O11** | Farbstiftzeichnung · Johannes Myller · „Kortex“ |\n| **R1** | Installationsrechner | **O30** | Ölbild · Peter Piek · „Blaues Bild“ |\n| **A1** | Audio-Interface | **O13** | Calcit-Stufe |\n| **A2** | Nahfeld-Monitore | **O12** | Hibiskus-Blätter |\n| **A5** | Raum-Mikrofon | **O14** | Papier-Blätter · „einlesen“ |\n| **V1** | Tageslicht-Beamer | **E1** | Stromanschluss |\n| **V2** | Tageslicht-Kamera | **O18** | Versandkarton |\n| **V3** | Projektionsfläche | **O19** | Vogelmaske |\n| **N1** | WLAN-Router | **O20** | Getreide-Sack |\n| **N2** | QR-Codes · Standorte A, B, C | **O21** | Toast-Scheiben |\n| **M1** | Festes Handy | **O22** | Teppich aus Hafermilchpackungen |\n| **M2** | Besucher-Handys | **O23** | Eurobehälter |\n| **O1** | Apfelstab | **B1** | Federzug |\n| **O3** | Heft · Kommentarspalte „Himmel“ | **O25** | Quarz-Stufe |\n| **O4** | Veröffentlichung · Herz | **O26** | Granit-Quader |\n| **O5** | Big Bag | **O28** | Feldspat-Turmalin-Handstück |\n| **O6** | Baumscheiben | **O29** | Gneis-Azurit-Perlenkette |\n| **O7** | Big Bag |  |  |",
+			"x": -135,
+			"y": 1594,
+			"width": 2070,
+			"height": 940
+		},
+		{
+			"id": "raum-titel-bahn",
+			"type": "text",
+			"text": "**Bahn**, wenn ein Flur oder ein langer Streifen frei ist",
+			"x": -135,
+			"y": 2574,
+			"width": 1015,
+			"height": 120
+		},
+		{
+			"id": "raum-karte-bahn",
+			"type": "file",
+			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-bahn.svg",
+			"x": -135,
+			"y": 2714,
+			"width": 1015,
+			"height": 587
+		},
+		{
+			"id": "raum-titel-ecke",
+			"type": "text",
+			"text": "**Ecke**, wenn zwei Wände frei sind",
+			"x": 920,
+			"y": 2574,
+			"width": 1015,
+			"height": 120
+		},
+		{
+			"id": "raum-karte-ecke",
+			"type": "file",
+			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-ecke.svg",
+			"x": 920,
+			"y": 2714,
+			"width": 758,
+			"height": 801
 		},
 		{
 			"id": "g-konzept",
 			"type": "group",
+			"label": "Konzept",
 			"x": -2015,
 			"y": -215,
 			"width": 1680,
 			"height": 6508,
-			"color": "1",
-			"label": "Konzept"
+			"color": "1"
 		},
 		{
-			"id": "g-allgemein",
-			"type": "group",
-			"x": -4635,
-			"y": -215,
-			"width": 2460,
-			"height": 1280,
-			"label": "Legende und Treffen"
+			"id": "konzept",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, gilt für alle Teile von wwww\n> \n> **Bezug**\n> → **raum**: was die Arbeit ist und wie sie steht\n> ← **calcit**: der Doppelgänger zum Drehen\n> ← **einordnung**: antwortet auf die Kritik des Professors\n> ← **welt**: ein Ort für das Kaleidoskop\n\n**[[review/wwww/specs/wwww-main/konzept.md|konzept]]**\n\n![[review/wwww/specs/wwww-main/konzept.md#^blick]]",
+			"x": -1995,
+			"y": -155,
+			"width": 760,
+			"height": 1166
+		},
+		{
+			"id": "nachbarn",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, steht neben der Arbeit, keine Quelle\n\n**[[review/wwww/specs/wwww-main/nachbarn.md|nachbarn]]**\n\n![[review/wwww/specs/wwww-main/nachbarn.md#^blick]]",
+			"x": -1115,
+			"y": -155,
+			"width": 760,
+			"height": 1214
+		},
+		{
+			"id": "motive",
+			"type": "text",
+			"text": "> [!info] Motive\n> Zehn Motive ziehen sich durch die ganze Arbeit. Jede Karte nennt im blauen Kasten, welche bei ihr vorkommen. **„Ausdrücklich“** heißt, ihre Spec nennt das Motiv selbst. **„Klingt an“** ist eine Lesart, nicht festgelegt.\n\n**[[review/wwww/specs/wwww-main/motive.md|motive]]**\n\n![[review/wwww/specs/wwww-main/motive.md#^blick]]\n\n![[review/wwww/specs/wwww-main/motive.md#^orte]]",
+			"x": -1995,
+			"y": 1179,
+			"width": 1640,
+			"height": 2418
+		},
+		{
+			"id": "einordnung",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, ordnet die Arbeit ein, kein Teil im Raum\n> \n> **Bezug**\n> → **konzept**: antwortet auf die Kritik des Professors\n> ← **originale**: der Grund, warum wwww nicht aneignet\n\n**[[review/wwww/specs/wwww-main/einordnung.md|einordnung]]**\n\n![[review/wwww/specs/wwww-main/einordnung.md#^blick]]",
+			"x": -1995,
+			"y": 3717,
+			"width": 760,
+			"height": 978
+		},
+		{
+			"id": "originale",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“ · **O30** Ölbild · Peter Piek · „Blaues Bild“\n> \n> **Bezug**\n> → **einordnung**: der Grund, warum wwww nicht aneignet\n> → **vereinbarung**: macht den Widerruf technisch möglich\n> → **daten**: die Bildbeschreibung als Pflichtfeld\n\n**[[review/wwww/specs/wwww-main/originale.md|originale]]**\n\n![[review/wwww/specs/wwww-main/originale.md#^blick]]",
+			"x": -1115,
+			"y": 3717,
+			"width": 760,
+			"height": 1162
+		},
+		{
+			"id": "vereinbarung",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“ · **O30** Ölbild · Peter Piek · „Blaues Bild“\n> \n> **Bezug**\n> → **daten**: der Widerruf als Spalte\n> ← **originale**: macht den Widerruf technisch möglich\n\n**[[review/wwww/specs/wwww-main/vereinbarung.md|vereinbarung]]**\n\n![[review/wwww/specs/wwww-main/vereinbarung.md#^blick]]",
+			"x": -1995,
+			"y": 4999,
+			"width": 760,
+			"height": 1102
+		},
+		{
+			"id": "pruefungsgespraech",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, bereitet das Prüfungsgespräch vor, kein Teil im Raum\n\n**[[review/wwww/specs/wwww-main/pruefungsgespraech.md|pruefungsgespraech]]**\n\n![[review/wwww/specs/wwww-main/pruefungsgespraech.md#^blick]]",
+			"x": -1115,
+			"y": 4999,
+			"width": 760,
+			"height": 1254
+		},
+		{
+			"id": "kopf",
+			"type": "text",
+			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 10.12. · **welt** · wwww-handy: Der Schnatz fliegt jede Runde anders -- ungleicher Takt, Punkte ohne Halt, Haken im Flug\n2. 10.12. · **teppich** · wwww-installation: Klang und Bild sind zwei Patches, die nur ueber OSC reden -- und Jitter spart Speicher fuer die Modelle\n3. 10.12. · **bild-schleife** · wwww-installation: Klang und Bild sind zwei Patches, die nur ueber OSC reden -- und Jitter spart Speicher fuer die Modelle\n4. 09.12. · **raum der Performance** · wwww-performance: Saxophon, Yoga, Peter und Rack wandern in einem Raum-Platz -- der Geist bleibt fest\n5. 09.12. · **setup der Performance** · wwww-performance: Das Lightpad faellt weg -- eine Gruppe am EC4 spielen die drei Spieler gemeinsam\n6. 04.12. · **pruefungsgespraech** · rebentisch: Jede Fassung hat ihre eigene Uebersicht -- und Steyerls Werk haengt seit 2022 im Albertinum, nicht seit 2019\n7. 02.12. · **Der Raum** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
+			"x": -3755,
+			"y": -155,
+			"width": 1560,
+			"height": 1180
+		},
+		{
+			"id": "raum",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O9** Papier-Blätter · „barfuß“ · **O5** Big Bag · **O7** Big Bag · **O10** Tetraeder\n> \n> **Bezug**\n> → **teppich**: die Ruhe als Regel\n> → **kommunikation**: das Raummikrofon\n> ← **konzept**: was die Arbeit ist und wie sie steht\n\n**[[review/wwww/specs/wwww-installation/raum.md|raum]]**\n\n![[review/wwww/specs/wwww-installation/raum.md#^blick]]",
+			"x": -155,
+			"y": 3595,
+			"width": 760,
+			"height": 1346
+		},
+		{
+			"id": "heft",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O3** Heft · Kommentarspalte „Himmel“ · **B1** Federzug\n> \n> **Bezug**\n> → **zahlen**: dieselbe Zahl 25920\n> \n> **Motive, klingt an:** 3 in 1 in 3 · Vokale\n\n## Heft · Kommentarspalte „Himmel“\n![[review/wwww/specs/wwww-main/review/bilder/heft-25920.png]]\n60 Seiten, A5, Risodruck in Schwarz und Zitronengelb: außen die Geschichte Widmanstätten, innen der Gedichtteil „25920“. Hängt am Federzug über dem festen Handy.\n\n**Stand:** das Buch seit 15.11., die Motive seit 28.10.\n**Öffnen:** [Vorschau des Buchs](file:///C:/Users/nolte/Desktop/zaehlen/heft-25920/ausgaben/buch/vorschau.html) · [Übersicht der Druckseiten](file:///C:/Users/nolte/Desktop/zaehlen/heft-25920/ausgaben/uebersicht.html)\n\n> [!danger] Frage an dich\n> Liest man das Heft als Schlüssel zur Installation oder als eigene Arbeit daneben?",
+			"x": -155,
+			"y": 5061,
+			"width": 760,
+			"height": 1248,
+			"color": "3"
+		},
+		{
+			"id": "herz",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **O4** Veröffentlichung · Herz\n\n## Herz Wasserstoff\nEine weitere Veröffentlichung, die ausliegt. Das Material: Herz, Wasserstoff, Wärmeäther, die sechs Nebenübungen.\n\n**Stand:** Sammlung, Format noch offen.\n**Öffnen:** [[review/wwww/specs/wwww-installation/raw/herz wasserstoff/wasserstoff.md|wasserstoff.md]]\n\n> [!danger] Frage an dich\n> Welche Form trägt das Material: ein Heft wie 25920, ein Faltblatt oder ein Plakat?",
+			"x": 725,
+			"y": 5061,
+			"width": 760,
+			"height": 1108,
+			"color": "3"
+		},
+		{
+			"id": "qr",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **N2** QR-Codes · Standorte A, B, C · **O14** Papier-Blätter · „einlesen“\n\n## QR-Codes, Reihe v19\nScannbare QR-Codes für die Domain wwww, als schraffierte Schreckwesen. DreamShaper 8 mit QR Code Monster v2. **Handy draufhalten.**\n\n![[review/wwww/zaehlen/comfyui-qr-monster/ausgaben/monster/gnom_v19_q140_base_00002_.png|330]] ![[review/wwww/zaehlen/comfyui-qr-monster/ausgaben/monster/gnom_v19_q140_hires_00001_.png|330]]\n\nZwei Motive mit derselben Stärke q140. Links Motiv 6, Scan-Wert 16. Rechts Motiv 5, nicht gemessen.\n\n> [!danger] Frage an dich\n> Laden die Schreckwesen an den drei Standorten zum Eintreten ein, oder schrecken sie ab?",
+			"x": 1605,
+			"y": 5061,
+			"width": 760,
+			"height": 1136,
+			"color": "2"
+		},
+		{
+			"id": "calcit",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> kein Element, Ort im Raum noch offen, noch nicht in aufbau.json\n> \n> **Bezug**\n> → **konzept**: der Doppelgänger zum Drehen\n\n**[[review/wwww/specs/wwww-installation/calcit.md|calcit]]**\n\n![[review/wwww/specs/wwww-installation/calcit.md#^blick]]",
+			"x": -155,
+			"y": 6429,
+			"width": 760,
+			"height": 1158
 		},
 		{
 			"id": "g-handy",
 			"type": "group",
+			"label": "Handy",
 			"x": 2545,
 			"y": -215,
 			"width": 1680,
 			"height": 10769,
-			"color": "6",
-			"label": "Handy"
+			"color": "6"
 		},
 		{
 			"id": "schichten",
@@ -142,12 +316,12 @@
 		{
 			"id": "g-klang",
 			"type": "group",
+			"label": "Rechner und Klang",
 			"x": 4385,
 			"y": -215,
 			"width": 3440,
 			"height": 7867,
-			"color": "5",
-			"label": "Rechner und Klang"
+			"color": "5"
 		},
 		{
 			"id": "kommunikation",
@@ -281,12 +455,12 @@
 		{
 			"id": "g-bild",
 			"type": "group",
+			"label": "Bild",
 			"x": 7985,
 			"y": -215,
 			"width": 3440,
 			"height": 7424,
-			"color": "2",
-			"label": "Bild"
+			"color": "2"
 		},
 		{
 			"id": "granit",
@@ -308,6 +482,26 @@
 			"height": 1418
 		},
 		{
+			"id": "tiefe",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **vermutet:** **V1** Tageslicht-Beamer\n> \n> **Bezug**\n> → **granit-projektion**: Punkte, Linien, Nebel\n> → **bild-schleife**: Schicht 5\n\n## max-bausteine/tiefe\n![[review/wwww/specs/wwww-main/review/bilder/schema-tiefe.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/tiefe.png]]\n![[review/wwww/specs/wwww-main/review/bilder/tiefe-filter.png]]\n![[review/wwww/specs/wwww-main/review/bilder/tiefe-punkte.png]]\n*Oben Gitter, in der Mitte die vier Filter in Reihe (Linien, Licht, Nebel, Unschärfe), unten Punkte, alle mit Testbild und Depth Map.*\n\nEin Foto und seine Depth Map werden räumlich: Linien, Licht, Nebel, Unschärfe, Gitter, Punktwolke. Bausteine für Jitter.\n\n**Stand:** Alle Bausteine und alle drei Demos zeigen das Testbild, gesehen am 30.10.\n**Start:** `review\\start.cmd` öffnet alle drei Demos zugleich, jede in ihrem eigenen Fenster. Gitter und Punkte drehen sich langsam, `tiefe-filter` zeigt alle vier Filter. Alle laden Testbild und Depth Map von selbst.\n\n> [!danger] Frage an dich\n> Passt ein Raum aus einem Foto zur Bild-Schleife, oder wird er ein zweites Bild neben ihr?",
+			"x": 9765,
+			"y": -155,
+			"width": 760,
+			"height": 2700,
+			"color": "2"
+		},
+		{
+			"id": "vektor",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **vermutet:** **V1** Tageslicht-Beamer\n> \n> **Bezug**\n> → **bild-schleife**: Formen in Schicht 2\n> \n> **Motive, klingt an:** Polaritäten, Dopplung, Symmetrie, Zwilling · Verwandlung, Metamorphose, Kaleidoskop\n\n## max-bausteine/vektorfiguren\n![[review/wwww/specs/wwww-main/review/bilder/schema-vektor.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/vektorfiguren.png]]\n![[review/wwww/specs/wwww-main/review/bilder/vektorfiguren-figur.png]]\n*Oben das Fenster `look`, unten das Fenster `figur`, beide halb zwischen Geländer und Wald.*\n\nEin Editor in Jitter für Figuren aus Punkten, Linien und Flächen. Eine Bewegung legt sich darüber, auf Ankern sitzen Kopien von Formen. Das Fenster `look` blendet zwischen Bild A und Bild B über.\n\n**Stand:** drei Ebenen und die Überblendung seit 16.10., Speichern und Laden seit 21.10. Seit 29.10. liegen drei Stände über Nachtfotos. Zwischen Geländer und Wald wandern Punkte und Foto zugleich, die Pfosten werden zu Stämmen.\n**Start:** `max\\figur-editor.maxpat` lädt Stand 2 und 3 mit ihren Fotos von selbst. Das Zahlenfeld „Überblenden Stand 2 → 3“ unten links morpht vom Geländer in den Wald.\n\n> [!danger] Frage an dich\n> Handgesetzte Figuren neben generierten Bildern: wofür stehen sie im Raum?",
+			"x": 10645,
+			"y": -155,
+			"width": 760,
+			"height": 2256,
+			"color": "2"
+		},
+		{
 			"id": "schnitte",
 			"type": "text",
 			"text": "> [!info] Im Raum\n> **V2** Tageslicht-Kamera · **M2** Besucher-Handys · **A5** Raum-Mikrofon\n> \n> **Bezug**\n> ← **artefakte-digital**: harte Schnitte im Audio ?\n> ← **bild-schleife**: Bild-Anteil, Zurücksetzen, Halten mit Fängen\n\n**[[review/wwww/specs/wwww-installation/schnitte.md|schnitte]]**\n\n![[review/wwww/specs/wwww-main/review/bilder/schema-schnitte.svg]]\n\n![[review/wwww/specs/wwww-installation/schnitte.md#^blick]]",
@@ -324,6 +518,16 @@
 			"y": 2637,
 			"width": 760,
 			"height": 1486
+		},
+		{
+			"id": "sam3",
+			"type": "text",
+			"text": "> [!info] Im Raum\n> **V2** Tageslicht-Kamera\n> \n> **Bezug**\n> → **bild-schleife**: nur offline, Masken der Fotos\n\n## sam3-osc\n![[review/wwww/specs/wwww-main/review/bilder/schema-sam3.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/sam3-sterne.png]]\n![[review/wwww/specs/wwww-main/review/bilder/sam3-waesche.png]]\n*Das Gartenfoto der Vektorfiguren mit „star lamp“ (oben, alle drei Sterne, Score 0,86 bis 0,89) und „laundry“ (unten, das rote Tuch, Score 0,63), am 30.10. mit `standbild.py`.*\n\nErkennt Meta SAM 3 live, was im Kamerabild ist? Der Textprompt kommt aus Max, Klassen, Größen und Positionen gehen per OSC zurück.\n\n**Stand:** läuft mit OSC seit 29.09., mit einem Video getestet. Mit der echten Kamera noch nicht.\n**Start:** `review\\start.cmd`. Ohne Kamera läuft ein Testvideo, etwa 3 Bilder pro Sekunde.\n\n> [!danger] Frage an dich\n> Soll die Kamera erkennen, was im Raum ist, etwa „person“ oder „hand“? Oder reicht, wie viel sich bewegt? Die Schnitte brauchen nur die Bewegung.",
+			"x": 9765,
+			"y": 2637,
+			"width": 760,
+			"height": 2072,
+			"color": "2"
 		},
 		{
 			"id": "funken",
@@ -347,12 +551,12 @@
 		{
 			"id": "g-performance",
 			"type": "group",
+			"label": "Performance",
 			"x": 11585,
 			"y": -215,
 			"width": 1680,
 			"height": 1322,
-			"color": "4",
-			"label": "Performance"
+			"color": "4"
 		},
 		{
 			"id": "performance-setup",
@@ -373,21 +577,11 @@
 			"height": 1222
 		},
 		{
-			"id": "marke-steuerung",
+			"id": "marke-welt",
 			"type": "text",
-			"text": "**geändert 02.12.**",
-			"x": 3905,
-			"y": -185,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
-		},
-		{
-			"id": "marke-interaktionen",
-			"type": "text",
-			"text": "**geändert 02.12.**",
+			"text": "**geändert 10.12.**",
 			"x": 3025,
-			"y": 9389,
+			"y": 4359,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
@@ -395,7 +589,7 @@
 		{
 			"id": "marke-teppich",
 			"type": "text",
-			"text": "**geändert 02.12.**",
+			"text": "**geändert 10.12.**",
 			"x": 6625,
 			"y": -185,
 			"width": 280,
@@ -403,175 +597,39 @@
 			"color": "#ff2d95"
 		},
 		{
-			"id": "raum-titel-bahn",
+			"id": "marke-bild-schleife",
 			"type": "text",
-			"text": "**Bahn**, wenn ein Flur oder ein langer Streifen frei ist",
-			"x": -135,
-			"y": 2574,
-			"width": 1015,
-			"height": 120
+			"text": "**geändert 10.12.**",
+			"x": 8465,
+			"y": 4827,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
 		},
 		{
-			"id": "raum-karte-bahn",
-			"type": "file",
-			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-bahn.svg",
-			"x": -135,
-			"y": 2714,
-			"width": 1015,
-			"height": 587
-		},
-		{
-			"id": "raum-titel-ecke",
+			"id": "marke-performance-raum",
 			"type": "text",
-			"text": "**Ecke**, wenn zwei Wände frei sind",
-			"x": 920,
-			"y": 2574,
-			"width": 1015,
-			"height": 120
-		},
-		{
-			"id": "raum-karte-ecke",
-			"type": "file",
-			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-ecke.svg",
-			"x": 920,
-			"y": 2714,
-			"width": 758,
-			"height": 800
-		},
-		{
-			"id": "konzept",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, gilt für alle Teile von wwww\n> \n> **Bezug**\n> → **raum**: was die Arbeit ist und wie sie steht\n> ← **einordnung**: antwortet auf die Kritik des Professors\n> ← **welt**: ein Ort für das Kaleidoskop\n\n**[[review/wwww/specs/wwww-main/konzept.md|konzept]]**\n\n![[review/wwww/specs/wwww-main/konzept.md#^blick]]",
-			"x": -1995,
-			"y": -155,
-			"width": 760,
-			"height": 1138
-		},
-		{
-			"id": "motive",
-			"type": "text",
-			"text": "> [!info] Motive\n> Zehn Motive ziehen sich durch die ganze Arbeit. Jede Karte nennt im blauen Kasten, welche bei ihr vorkommen. **„Ausdrücklich“** heißt, ihre Spec nennt das Motiv selbst. **„Klingt an“** ist eine Lesart, nicht festgelegt.\n\n**[[review/wwww/specs/wwww-main/motive.md|motive]]**\n\n![[review/wwww/specs/wwww-main/motive.md#^blick]]\n\n![[review/wwww/specs/wwww-main/motive.md#^orte]]",
-			"x": -1995,
-			"y": 1179,
-			"width": 1640,
-			"height": 2418
-		},
-		{
-			"id": "einordnung",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, ordnet die Arbeit ein, kein Teil im Raum\n> \n> **Bezug**\n> → **konzept**: antwortet auf die Kritik des Professors\n> ← **originale**: der Grund, warum wwww nicht aneignet\n\n**[[review/wwww/specs/wwww-main/einordnung.md|einordnung]]**\n\n![[review/wwww/specs/wwww-main/einordnung.md#^blick]]",
-			"x": -1995,
-			"y": 3717,
-			"width": 760,
-			"height": 978
-		},
-		{
-			"id": "vereinbarung",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“ · **O30** Ölbild · Peter Piek · „Blaues Bild“\n> \n> **Bezug**\n> → **daten**: der Widerruf als Spalte\n> ← **originale**: macht den Widerruf technisch möglich\n\n**[[review/wwww/specs/wwww-main/vereinbarung.md|vereinbarung]]**\n\n![[review/wwww/specs/wwww-main/vereinbarung.md#^blick]]",
-			"x": -1995,
-			"y": 4999,
-			"width": 760,
-			"height": 1102
-		},
-		{
-			"id": "pruefungsgespraech",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, bereitet das Prüfungsgespräch vor, kein Teil im Raum\n\n**[[review/wwww/specs/wwww-main/pruefungsgespraech.md|pruefungsgespraech]]**\n\n![[review/wwww/specs/wwww-main/pruefungsgespraech.md#^blick]]",
-			"x": -1115,
-			"y": 4999,
-			"width": 760,
-			"height": 1254
-		},
-		{
-			"id": "marke-konzept",
-			"type": "text",
-			"text": "**geändert 02.12.**",
-			"x": -1535,
+			"text": "**geändert 09.12.**",
+			"x": 12945,
 			"y": -185,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
 		},
 		{
-			"id": "raum-karte",
-			"type": "file",
-			"file": "review/wwww/specs/wwww-main/review/bilder/aufbau-karte-insel.svg",
-			"x": -135,
-			"y": -135,
-			"width": 2070,
-			"height": 1688
-		},
-		{
-			"id": "raum-legende",
+			"id": "marke-performance-setup",
 			"type": "text",
-			"text": "**Groß: Insel**, wenn eine freie Fläche im Raum da ist. Klein darunter: Bahn und Ecke.\nNur in Insel: O21. **Offen, in keinem Plan:** .\n\n| Kürzel | Element | Kürzel | Element |\n|---|---|---|---|\n| **O9** | Papier-Blätter · „barfuß“ | **L1** | Blaue LEDs |\n| **O8** | Teppich aus gewebten Kacheln | **V4** | Ultrawide-Bildschirm |\n| **O10** | Tetraeder | **O11** | Farbstiftzeichnung · Johannes Myller · „Kortex“ |\n| **R1** | Installationsrechner | **O30** | Ölbild · Peter Piek · „Blaues Bild“ |\n| **A1** | Audio-Interface | **O13** | Calcit-Stufe |\n| **A2** | Nahfeld-Monitore | **O12** | Hibiskus-Blätter |\n| **A5** | Raum-Mikrofon | **O14** | Papier-Blätter · „einlesen“ |\n| **V1** | Tageslicht-Beamer | **E1** | Stromanschluss |\n| **V2** | Tageslicht-Kamera | **O18** | Versandkarton |\n| **V3** | Projektionsfläche | **O19** | Vogelmaske |\n| **N1** | WLAN-Router | **O20** | Getreide-Sack |\n| **N2** | QR-Codes · Standorte A, B, C | **O21** | Toast-Scheiben |\n| **M1** | Festes Handy | **O22** | Teppich aus Hafermilchpackungen |\n| **M2** | Besucher-Handys | **O23** | Eurobehälter |\n| **O1** | Apfelstab | **B1** | Federzug |\n| **O3** | Heft · Kommentarspalte „Himmel“ | **O25** | Quarz-Stufe |\n| **O4** | Veröffentlichung · Herz | **O26** | Granit-Quader |\n| **O5** | Big Bag | **O28** | Feldspat-Turmalin-Handstück |\n| **O6** | Baumscheiben | **O29** | Gneis-Azurit-Perlenkette |\n| **O7** | Big Bag |  |  |",
-			"x": -135,
-			"y": 1594,
-			"width": 2070,
-			"height": 940
-		},
-		{
-			"id": "nachbarn",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> kein Element, steht neben der Arbeit, keine Quelle\n\n**[[review/wwww/specs/wwww-main/nachbarn.md|nachbarn]]**\n\n![[review/wwww/specs/wwww-main/nachbarn.md#^blick]]",
-			"x": -1115,
-			"y": -155,
-			"width": 760,
-			"height": 1214
-		},
-		{
-			"id": "originale",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O11** Farbstiftzeichnung · Johannes Myller · „Kortex“ · **O30** Ölbild · Peter Piek · „Blaues Bild“\n> \n> **Bezug**\n> → **einordnung**: der Grund, warum wwww nicht aneignet\n> → **vereinbarung**: macht den Widerruf technisch möglich\n> → **daten**: die Bildbeschreibung als Pflichtfeld\n\n**[[review/wwww/specs/wwww-main/originale.md|originale]]**\n\n![[review/wwww/specs/wwww-main/originale.md#^blick]]",
-			"x": -1115,
-			"y": 3717,
-			"width": 760,
-			"height": 1162
-		},
-		{
-			"id": "raum",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O9** Papier-Blätter · „barfuß“ · **O5** Big Bag · **O7** Big Bag · **O10** Tetraeder\n> \n> **Bezug**\n> → **teppich**: die Ruhe als Regel\n> → **kommunikation**: das Raummikrofon\n> ← **konzept**: was die Arbeit ist und wie sie steht\n\n**[[review/wwww/specs/wwww-installation/raum.md|raum]]**\n\n![[review/wwww/specs/wwww-installation/raum.md#^blick]]",
-			"x": -155,
-			"y": 3595,
-			"width": 760,
-			"height": 1346
-		},
-		{
-			"id": "heft",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O3** Heft · Kommentarspalte „Himmel“ · **B1** Federzug\n> \n> **Bezug**\n> → **zahlen**: dieselbe Zahl 25920\n> \n> **Motive, klingt an:** 3 in 1 in 3 · Vokale\n\n## Heft · Kommentarspalte „Himmel“\n![[review/wwww/specs/wwww-main/review/bilder/heft-25920.png]]\n60 Seiten, A5, Risodruck in Schwarz und Zitronengelb: außen die Geschichte Widmanstätten, innen der Gedichtteil „25920“. Hängt am Federzug über dem festen Handy.\n\n**Stand:** das Buch seit 15.11., die Motive seit 28.10.\n**Öffnen:** [Vorschau des Buchs](file:///C:/Users/nolte/Desktop/zaehlen/heft-25920/ausgaben/buch/vorschau.html) · [Übersicht der Druckseiten](file:///C:/Users/nolte/Desktop/zaehlen/heft-25920/ausgaben/uebersicht.html)\n\n> [!danger] Frage an dich\n> Liest man das Heft als Schlüssel zur Installation oder als eigene Arbeit daneben?",
-			"x": -155,
-			"y": 5061,
-			"width": 760,
-			"height": 1248,
-			"color": "3"
-		},
-		{
-			"id": "herz",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **O4** Veröffentlichung · Herz\n\n## Herz Wasserstoff\nEine weitere Veröffentlichung, die ausliegt. Das Material: Herz, Wasserstoff, Wärmeäther, die sechs Nebenübungen.\n\n**Stand:** Sammlung, Format noch offen.\n**Öffnen:** [[review/wwww/specs/wwww-installation/raw/herz wasserstoff/wasserstoff.md|wasserstoff.md]]\n\n> [!danger] Frage an dich\n> Welche Form trägt das Material: ein Heft wie 25920, ein Faltblatt oder ein Plakat?",
-			"x": 725,
-			"y": 5061,
-			"width": 760,
-			"height": 1108,
-			"color": "3"
-		},
-		{
-			"id": "qr",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **N2** QR-Codes · Standorte A, B, C · **O14** Papier-Blätter · „einlesen“\n\n## QR-Codes, Reihe v19\nScannbare QR-Codes für die Domain wwww, als schraffierte Schreckwesen. DreamShaper 8 mit QR Code Monster v2. **Handy draufhalten.**\n\n![[review/wwww/zaehlen/comfyui-qr-monster/ausgaben/monster/gnom_v19_q140_base_00002_.png|330]] ![[review/wwww/zaehlen/comfyui-qr-monster/ausgaben/monster/gnom_v19_q140_hires_00001_.png|330]]\n\nZwei Motive mit derselben Stärke q140. Links Motiv 6, Scan-Wert 16. Rechts Motiv 5, nicht gemessen.\n\n> [!danger] Frage an dich\n> Laden die Schreckwesen an den drei Standorten zum Eintreten ein, oder schrecken sie ab?",
-			"x": 1605,
-			"y": 5061,
-			"width": 760,
-			"height": 1136,
-			"color": "2"
+			"text": "**geändert 09.12.**",
+			"x": 12065,
+			"y": -185,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
 		},
 		{
 			"id": "marke-pruefungsgespraech",
 			"type": "text",
-			"text": "**geändert 02.12.**",
+			"text": "**geändert 04.12.**",
 			"x": -655,
 			"y": 4969,
 			"width": 280,
@@ -579,60 +637,11 @@
 			"color": "#ff2d95"
 		},
 		{
-			"id": "kopf",
-			"type": "text",
-			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 02.12. · **Der Raum** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n2. 02.12. · **konzept** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n3. 02.12. · **pruefungsgespraech** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n4. 02.12. · **raum** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n5. 02.12. · **steuerung** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n6. 02.12. · **interaktionen** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n7. 02.12. · **teppich** · wwww: Erst bin ich hinter mir, dann stehe ich still, dann bin ich vor mir -- V4 erstarrt einen Atemzug, bevor er vorauslaeuft\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
-			"x": -3755,
-			"y": -155,
-			"width": 1560,
-			"height": 1180
-		},
-		{
-			"id": "tiefe",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **vermutet:** **V1** Tageslicht-Beamer\n> \n> **Bezug**\n> → **granit-projektion**: Punkte, Linien, Nebel\n> → **bild-schleife**: Schicht 5\n\n## max-bausteine/tiefe\n![[review/wwww/specs/wwww-main/review/bilder/schema-tiefe.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/tiefe.png]]\n![[review/wwww/specs/wwww-main/review/bilder/tiefe-filter.png]]\n![[review/wwww/specs/wwww-main/review/bilder/tiefe-punkte.png]]\n*Oben Gitter, in der Mitte die vier Filter in Reihe (Linien, Licht, Nebel, Unschärfe), unten Punkte, alle mit Testbild und Depth Map.*\n\nEin Foto und seine Depth Map werden räumlich: Linien, Licht, Nebel, Unschärfe, Gitter, Punktwolke. Bausteine für Jitter.\n\n**Stand:** Alle Bausteine und alle drei Demos zeigen das Testbild, gesehen am 30.10.\n**Start:** `review\\start.cmd` öffnet alle drei Demos zugleich, jede in ihrem eigenen Fenster. Gitter und Punkte drehen sich langsam, `tiefe-filter` zeigt alle vier Filter. Alle laden Testbild und Depth Map von selbst.\n\n> [!danger] Frage an dich\n> Passt ein Raum aus einem Foto zur Bild-Schleife, oder wird er ein zweites Bild neben ihr?",
-			"x": 9765,
-			"y": -155,
-			"width": 760,
-			"height": 2700,
-			"color": "2"
-		},
-		{
-			"id": "vektor",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **vermutet:** **V1** Tageslicht-Beamer\n> \n> **Bezug**\n> → **bild-schleife**: Formen in Schicht 2\n> \n> **Motive, klingt an:** Polaritäten, Dopplung, Symmetrie, Zwilling · Verwandlung, Metamorphose, Kaleidoskop\n\n## max-bausteine/vektorfiguren\n![[review/wwww/specs/wwww-main/review/bilder/schema-vektor.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/vektorfiguren.png]]\n![[review/wwww/specs/wwww-main/review/bilder/vektorfiguren-figur.png]]\n*Oben das Fenster `look`, unten das Fenster `figur`, beide halb zwischen Geländer und Wald.*\n\nEin Editor in Jitter für Figuren aus Punkten, Linien und Flächen. Eine Bewegung legt sich darüber, auf Ankern sitzen Kopien von Formen. Das Fenster `look` blendet zwischen Bild A und Bild B über.\n\n**Stand:** drei Ebenen und die Überblendung seit 16.10., Speichern und Laden seit 21.10. Seit 29.10. liegen drei Stände über Nachtfotos. Zwischen Geländer und Wald wandern Punkte und Foto zugleich, die Pfosten werden zu Stämmen.\n**Start:** `max\\figur-editor.maxpat` lädt Stand 2 und 3 mit ihren Fotos von selbst. Das Zahlenfeld „Überblenden Stand 2 → 3“ unten links morpht vom Geländer in den Wald.\n\n> [!danger] Frage an dich\n> Handgesetzte Figuren neben generierten Bildern: wofür stehen sie im Raum?",
-			"x": 10645,
-			"y": -155,
-			"width": 760,
-			"height": 2256,
-			"color": "2"
-		},
-		{
-			"id": "sam3",
-			"type": "text",
-			"text": "> [!info] Im Raum\n> **V2** Tageslicht-Kamera\n> \n> **Bezug**\n> → **bild-schleife**: nur offline, Masken der Fotos\n\n## sam3-osc\n![[review/wwww/specs/wwww-main/review/bilder/schema-sam3.svg]]\n\n![[review/wwww/specs/wwww-main/review/bilder/sam3-sterne.png]]\n![[review/wwww/specs/wwww-main/review/bilder/sam3-waesche.png]]\n*Das Gartenfoto der Vektorfiguren mit „star lamp“ (oben, alle drei Sterne, Score 0,86 bis 0,89) und „laundry“ (unten, das rote Tuch, Score 0,63), am 30.10. mit `standbild.py`.*\n\nErkennt Meta SAM 3 live, was im Kamerabild ist? Der Textprompt kommt aus Max, Klassen, Größen und Positionen gehen per OSC zurück.\n\n**Stand:** läuft mit OSC seit 29.09., mit einem Video getestet. Mit der echten Kamera noch nicht.\n**Start:** `review\\start.cmd`. Ohne Kamera läuft ein Testvideo, etwa 3 Bilder pro Sekunde.\n\n> [!danger] Frage an dich\n> Soll die Kamera erkennen, was im Raum ist, etwa „person“ oder „hand“? Oder reicht, wie viel sich bewegt? Die Schnitte brauchen nur die Bewegung.",
-			"x": 9765,
-			"y": 2637,
-			"width": 760,
-			"height": 2072,
-			"color": "2"
-		},
-		{
 			"id": "marke-raum-karte",
 			"type": "text",
 			"text": "**geändert 02.12.**",
 			"x": 1635,
 			"y": -165,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
-		},
-		{
-			"id": "marke-raum",
-			"type": "text",
-			"text": "**geändert 02.12.**",
-			"x": 305,
-			"y": 3565,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
