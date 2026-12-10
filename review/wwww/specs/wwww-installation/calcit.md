@@ -2,7 +2,8 @@
 tags: [spec, wwww-installation, calcit, licht, doppelgaenger]
 created: 2026-12-10
 topic: 'Neun Steine aus doppelbrechendem Islandspat liegen ueber Text und werden von unten beleuchtet -- acht dreht der Besucher von Hand ueber dem Wort "drehen", unter dem neunten, festen Stein dreht eine Maschine das Wort "ich"'
-verification: 'Die Steine hat der Nutzer bestellt, Stand 2026-12-10; einige sind nicht klar. Text ueber Licht, die Woerter "drehen" und "ich", die Aufteilung zwischen Mensch und Maschine vom Nutzer im Gespraech am 2026-12-10, die Mechanik und die Begruendung von Claude vorgeschlagen und vom Nutzer angenommen. Polieren, Optik, Versatz und Preise von Claude aus dem Gedaechtnis, nichts gemessen. Nichts gebaut, nichts gesehen.'
+verification: 'Die Steine hat der Nutzer bestellt, Stand 2026-12-10; einige sind nicht klar. Text ueber Licht, die Woerter "drehen" und "ich", die Aufteilung zwischen Mensch und Maschine vom Nutzer im Gespraech am 2026-12-10, die Mechanik und die Begruendung von Claude vorgeschlagen und vom Nutzer angenommen. Polieren, Optik, Versatz und Preise von Claude aus dem Gedaechtnis, nichts gemessen. Polfolie unter allen Steinen und der Tisch von 30 cm Hoehe vom Nutzer am 2026-12-10; Grundflaeche 50 x 50 cm und 12 V statt USB am selben Tag von Claude gerechnet. Nichts gebaut, nichts gesehen.'
+updated: 2026-12-10
 ---
 
 # Calcit — der Text, der sich doppelt
@@ -73,6 +74,8 @@ Pro Fläche etwa eine halbe bis eine Stunde. Zuerst am schlechtesten Stein üben
 
 **Ohne Polfolie verdoppelt sich der Text immer.** Beide Bilder sind gleich hell, wie man den Stein auch dreht. Die Polfolie unter dem Text bringt eins dazu: Ein Bild kann verschwinden, während das andere bleibt.
 
+**Festgelegt am 2026-12-10: mit Polfolie, unter allen neun Steinen.** Sonst fehlte den acht Steinen der Schritt „Nicht ich“. Die Folie polarisiert **linear**. Eine zirkulare Folie, wie in 3D-Brillen, lässt kein Bild verschwinden.
+
 | | Stein steht still | Stein dreht sich über still liegendem Text |
 |---|---|---|
 | **ohne Polfolie** | zwei gleich helle Bilder | Das zweite Bild kreist um das erste, das erste steht still. |
@@ -94,13 +97,15 @@ Mit Polfolie zeigt ein Stein die Schritte aus `konzept.md`:
 
 ## 4 · Der Lichtkasten
 
-1. **Kasten:** ein tiefer Bilderrahmen oder vier Leisten auf einer Holzplatte, 4 bis 5 cm tief. Den Boden weiß streichen.
-2. **Licht:** LED-Streifen mit 5 V und USB-Stecker, Neutralweiß (4000 K), in Reihen auf den Boden geklebt, alle 3 bis 4 cm eine. Ein Handy-Ladegerät reicht.
-3. **Streuung:** obendrauf 3 mm Acrylglas opal (milchweiß). Der Abstand zwischen LEDs und Platte ist mindestens so groß wie der Abstand der Reihen, sonst sieht man einzelne Lichtpunkte.
+**Der Tisch ist 30 cm hoch und 50 × 50 cm groß,** festgelegt am 2026-12-10. Er besteht aus einem Sockel aus Sperrholz, 25 cm hoch, und darauf dem Lichtkasten, 5 cm hoch. Man kniet davor. Die 50 cm folgen aus dem Raster: drei Löcher von etwa 12 cm und vier Stege von 3 cm.
 
-Etwa 35 €: Streifen 10 €, Acrylplatte 40 × 40 cm etwa 15 €, Rahmen 10 €. Kein Halogen, denn Calcit verträgt keine plötzliche Wärme.
+1. **Kasten:** vier Leisten 20 × 50 mm auf dem Deckel des Sockels, 5 cm tief. Der Deckel ist der Boden des Kastens. Ihn weiß streichen.
+2. **Licht:** LED-Streifen mit 12 V, 60 LEDs pro Meter, Neutralweiß (4000 K). 10 Reihen zu 46 cm, alle 5 cm eine, zusammen 4,6 m. Dazu ein Netzteil 12 V, 3 A. **Nicht 5 V über USB:** Der Streifen braucht gerechnet über 20 W, mehr als ein USB-Ladegerät liefert.
+3. **Streuung:** obendrauf 3 mm Acrylglas opal (milchweiß), 50 × 50 cm. Der Abstand zwischen LEDs und Platte ist mindestens so groß wie der Abstand der Reihen, hier 5 cm. Sonst sieht man einzelne Lichtpunkte.
 
-Ein fertiges A3-Leuchtpad für etwa 25 € ist billiger und flacher. Der eigene Kasten lohnt sich, weil der Motor für das „ich“ darin Platz braucht, siehe 6.
+Etwa 50 €: Streifen 15 €, Netzteil 10 €, Acrylplatte 20 €, Leisten 5 €. Dazu der Sockel. Kein Halogen, denn Calcit verträgt keine plötzliche Wärme.
+
+Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der eigene Kasten lohnt sich ohnehin, weil der Motor für das „ich“ darin Platz braucht, siehe 6.
 
 ## 5 · Die Wörter
 
@@ -126,8 +131,9 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist billiger und flacher. Der eigene 
 
 | Schicht | Unter den acht Steinen | Unter dem neunten |
 |---|---|---|
+| Sockel | Sperrholz, 25 cm hoch, 50 × 50 cm | dasselbe |
 | Lichtkasten | LED-Streifen, Acrylglas opal | dasselbe, dazu der Motor |
-| Polfolie | eine Folie, fest, mit einem Loch für den neunten | auf der drehenden Scheibe |
+| Polfolie | linear, ein Stück unter jedem Stein, fest | auf der drehenden Scheibe |
 | Text | Folie mit „drehen“, fest | Folie mit „ich“, auf der drehenden Scheibe |
 | Glasplatte, 3 mm | schützt den Text, auf ihr gleiten die Scheiben | trägt den Stein |
 | Lochplatte, etwa 5 mm | neun runde Löcher, schwarz gestrichen | dasselbe Loch |
@@ -141,7 +147,7 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist billiger und flacher. Der eigene 
 - **Die Geschwindigkeit:** Das Rad hat 1 cm Durchmesser, die Scheibe etwa 12 cm. Die Scheibe dreht sich zwölfmal langsamer als der Motor. An 5 V läuft er etwas langsamer als angegeben, die Scheibe also etwa 0,7-mal pro Minute. Etwa alle 20 s verschwindet eines der beiden Bilder.
 - **Der Strom:** Der Motor hängt direkt an einem USB-Ladegerät, ohne Mikrocontroller.
 
-**Teile**, Preise sind Richtwerte aus dem Gedächtnis:
+**Teile**, Preise sind Richtwerte aus dem Gedächtnis. Die ganze Liste mit Mengen, auch für Sockel und Lichtkasten, steht in `zaehlen\wwww-ausstellung\EINKAUF.md`, Abschnitt „Calcit-Tisch“.
 
 | Teil | Preis |
 |---|---|
@@ -150,12 +156,11 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist billiger und flacher. Der eigene 
 | Glasplatte 3 mm, im Baumarkt zugeschnitten | etwa 10 € |
 | N20-Getriebemotor, Gummirad, USB-Kabel | etwa 5 € |
 | UV-Kleber für Glas | etwa 8 € |
-| Polfolie A3 | 10 bis 15 € |
+| Polfolie, linear, 2 Bögen A3 | 20 bis 30 € |
 
 ## Was offen ist
 
 - **Dicke und Größe der Steine.** Die Dicke bestimmt den Versatz und damit die Schriftgröße. Die Größe bestimmt die Löcher: etwa 2 cm größer als der Stein. Unter 8 cm Stein reichen Scheiben von 10 cm.
-- **Polfolie ja oder nein** unter den acht Steinen. Ohne sie kreist der Doppelgänger nur. Mit ihr verschwindet er auch.
 - **Die Geschwindigkeit des „ich“.** Ob 0,7 Umdrehungen pro Minute ruhig genug wirken, zeigt erst der Versuch.
-- **Wo der Tisch steht**, und in welcher Höhe. Danach kommt er als Element in `aufbau.json`.
+- **Wo der Tisch steht.** Danach kommt er als Element in `aufbau.json`.
 - **Der Dropout, ein Vorschlag von Claude.** Hängen LEDs und Motor an einem ESP32, kann beim Dropout das Licht unter den Steinen ausgehen und das „ich“ stehen bleiben. Mit dem Licht verschwinden beide Bilder, wie im Bild die beiden Schatten (`schnitte.md`).
