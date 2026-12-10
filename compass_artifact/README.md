@@ -89,15 +89,7 @@ Die README verweist auf beide, statt etwas daraus zu wiederholen. **Ausnahme:** 
 
 ## Layout prüfen
 
-**`werkzeug\layout.py` prüft jeden Patch auf ein einheitliches Bild.** `python werkzeug\layout.py pruefen <datei.maxpat>` meldet Objekte, die sich überlappen, Kommentare, deren Text über ihren Kasten läuft, Schrift- und Symbolgrößen, die vom Maß abweichen, und `bpatcher`, die ihren Inhalt abschneiden. Seit dem 22.11.2026 auch: ein Bedienelement ohne kurzen Namen daneben (höchstens 6 Wörter), ein Testpatch, Modul oder Anwendungspatch ohne `[r diagnose]`, und Kabel über 600 px, die über `send`/`receive` gehören. `pruefen --alle` nimmt alle Patches hier und jede Anwendung in `zaehlen`, dazu jedes Bedienfeld gegen das Fenster `feld` im Platz. **Eine Anwendung** ist ein Patch, neben dem `<name>.presets.json` mit Einträgen `platzN::modul` liegt; `werkzeug\anwendungen.py` findet sie, ohne ein Projekt beim Namen zu kennen (Regel 17 im Vault), am 27.11.2026 `mix` und `rack` in `wwww-performance`. **`python werkzeug\layout.py namen`** meldet einen Dateinamen, der in max-bausteine zweimal vorkommt, und eine Datei in einem Max-Projekt in `zaehlen`, die wie ein Baustein heißt und ihn deshalb verdeckt. Der `pre-commit` ruft es bei jedem Commit auf. **Seit dem 27.11.2026 außerdem:** `pruefen` meldet `pfad`, einen festen Pfad wie `C:/Users/…` in einem Patch (Regel 17 im Vault), und `hoerprobe`, eine Anwendung ohne den Baustein `hoerprobe`. `python werkzeug\layout.py hoertest` listet die Module ohne Hörtest; der `pre-commit` bricht ab, wenn ein Commit ein neues `*.modul.maxpat` ohne Hörtest bringt, und warnt für die alten. Ausgenommen sind `durch`, `leer` und `tiefpass`, Hilfsmodule für den Test des Platzes. **Zwei Hook-Ordner:** `.githooks\` mit allem, für max-bausteine und `wwww-performance`; `.githooks-namen\` nur mit der Namensprüfung, für die anderen Max-Projekte (am 27.11.2026 eingeschaltet in `sa3-medium`, `sa3-sfx-matrix`, `idraw`, `sam3-osc`, `wwww`, `wwww-ausstellung`, `maxmsp-mcp`). Ein neues Repo bekommt ihn nicht von selbst: `git config core.hooksPath C:/Users/nolte/Desktop/zaehlen/max-bausteine/.githooks-namen`. `bild <datei> <png> --ansicht praesentation` zeichnet einen Patch und färbt, was nicht passt, rot. Das Maß steht nur dort, in `MASS`. Die Textbreite ist geschätzt, aus Schriftgröße und Zeichenzahl. **Seit dem 29.11.2026:** `pruefen --ohne kabel <datei>` nennt ein zu langes Kabel nur als Hinweis und bricht deswegen nicht ab, für jede Art und mehrmals. Das braucht ein Arbeiter von cupola, dessen lange Kabel erst der `pre-commit` mit `kabel.py` repariert.
-
-**`python werkzeug\vertrag.py <vertrag.json>`** prüft die Patches eines Projekts gegen seinen Vertrag, seit dem 29.11.2026. Der `pre-commit` ruft es bei jedem Commit auf, wenn das Repo eine `vertrag.json` trägt, auch ohne `.maxpat` im Commit. Was es nicht sieht: Module, die ein Platz zur Laufzeit lädt, Abstraktionen in eigenen Dateien und `; name …` in Nachrichtenboxen.
-
-**Stand am 22.11.2026, erster Lauf:** 2259 Befunde in 52 Dateien: 932 Schriftgrößen, 840 Symbolgrößen, 377 Überlappungen, 105 Texte zu groß für ihren Kasten, 5 abgeschnittene Bedienfelder. Das Fenster `feld` im Platz ist 320 × 110 groß; Analyse, Hüllkurve, Mixer, Raum und Takt brauchen mehr, die Hüllkurve 321 × 310. Neu geordnet wird in Stufen, mit einem Bild vorweg; erst danach lässt der Hook einen Patch nur mit null Befunden durch. Der Plan steht in `C\handoffs\2026-11-20-wwww-performance-aufbau.md`.
-
-**Ordnen mit `werkzeug\ordnen.py` und `ordnen_anwendung.py`.** `ordnen_anwendung.py` ordnet jede Anwendung: alle Plätze in einer Reihe, rechts daneben der Baustein `hoerprobe` und jede `wahl`. Liegt neben dem Patch eine `<name>.ordnung.json`, ordnet es nach ihr: Titel der Plätze, Reihen in Bau- und Spielansicht, feste Bedienfelder, was rechts und unter einem Platz steht. Seit dem 27.11.2026 hat der Mix-Patch so eine Datei; vorher stand sein Rezept im Werkzeug. Geprüft an einer Kopie: Die Spielansicht ist mit dem alten Rezept Byte für Byte gleich, und ein ganzer Lauf setzt jedes Objekt an dieselbe Stelle. Das erste setzt Platz, jedes Bedienfeld und den Modulations-Mixer nach dem Maß: 4 × 4 Platz-Regler mit Namen, das Bedienfeld nur mit dem, was kein Platz-Regler ist, die Bauansicht auseinandergezogen, bis nichts überlappt. Das zweite ordnet einen Patch, der Plätze benutzt: Bauansicht in Reihen, Titel in einer Zeile mit dem ganzen Satz als Hover-Text, und eine Spielansicht (Präsentation) nur mit dem, was man spielt. Ein neues Bedienfeld bekommt dort eine Beschreibung. Stand am 22.11.2026: Platz, alle Bedienfelder, Modulations-Mixer, Mix- und Rack-Patch ohne Befund. Offen, Stufe 3b: Twins, Testpatches, die inneren Modul-Patches.
-
-**Lange Kabel ersetzt `werkzeug\kabel.py`** durch `send`/`receive`: `python werkzeug\kabel.py <datei.maxpat>`, mit `--probe` nur die Liste. Das `[s]` steht unter dem Ausgang, das `[r]` über dem Eingang, an der nächsten freien Stelle. Ein Signal geht über `send~`, ein Bündel über `mc.send~` mit der Kanalzahl aus `mc.pack~`, `mcs.matrix~` oder dem Kommentar „<n> Signale“ eines Ein- oder Ausgangs; fehlt sie, bleibt das Kabel. Im Modul, Bedienfeld, Platz und Modulations-Mixer beginnt der Name mit `#0`, sonst mit dem Patchnamen. **Stand am 23.11.2026, Stufe 3b-1:** 222 Kabel ersetzt in Platz, Bedienfeldern, Modulations-Mixer, fünf Modulen, Mix- und Rack-Patch und `rung_divisions_test`; der Diagnose-Block steckt in allen Modulen und Testpatches außer `a196_test`, Twins, `tiefe` und `vektorfiguren`. `pruefen --alle`: 4497 Befunde in 32 Dateien, davon 337 Kabel, alle in Twins, Preset-Editor, `tiefe` und `vektorfiguren`. Nach einem Neustart von Max gemessen: `send~`, `mc.send~` mit 8 und 16 Kanälen und die Diagnose von Mixer, Analyse, Merkmale und Phase Distortion tragen, siehe `wwww-performance\mix\README.md`. `leer.modul` und `durch.modul` haben `[r diagnose]`, aber ihr Tor bleibt leer: Sie stehen in jeder unbenutzten Hälfte eines Platzes, und jede Nachricht stünde sonst doppelt in der Konsole. Neu geordnet am 23.11.2026, nach Bildern, die der Nutzer gesehen hat: `rung_divisions_test` (Regler und Name rücken als Paar, 8 px dazwischen), `mixer.modul` (`route 1 2 3 4 5 6 7 8` so breit wie die acht Spalten, die Kabel laufen senkrecht), `merkmale.modul` und `tiefpass.modul`, alle ohne Befund. `pruefen --alle`: 4305 Befunde in 28 Dateien. **Twins seit dem 23.11.2026 nach dem Maß** (Stufe 3b-2): `digital-twins\werkzeug\gen_patches.py` erzeugt alle Ansichten ohne Befund, Looper und Federn im eigenen Fenster; `spreizen(p, namen_mitnehmen=True)` in `ordnen.py` hält jeden Namen an seinem Bedienelement. `pruefen --alle`: 359 Befunde in 20 Dateien. **Stufe 3b-3 am 23.11.2026:** `tiefe`, `vektorfiguren`, `a-196` und die Reste in Modulen und Testpatches geordnet, Namen an 21 Reglern, die Diagnose nach der neuen Regel. Seitdem meldet `pruefen --alle` **0 Befunde** in allen Patches hier und in `wwww-performance`. Offen außerhalb von `tiefe`, `vektorfiguren` und `a-196`: in `platz_test` und `huellkurve_test` Knöpfe in 24 statt 22 px, und ihr `bpatcher` schneidet den Platz ab.
+**Die Werkzeuge in `werkzeug\` prüfen und ordnen jeden Patch, ihre Anleitung steht in [werkzeug/README.md](werkzeug/README.md).** `python werkzeug\layout.py pruefen <datei.maxpat>` meldet, was vom Maß abweicht, `pruefen --alle` nimmt alle Patches hier und jede Anwendung in `zaehlen`. `layout.py namen` findet doppelte Dateinamen, `layout.py hoertest` Module ohne Hörtest. Der `pre-commit` ruft alle drei auf.
 
 ## Was jeder Testpatch trägt
 
@@ -164,7 +156,7 @@ Das Max-Paket **go** (*Generating Sound & Organizing Time*, Graham Wakefield und
 
 ## Was offen ist
 
-**Hier steht, was mehrere Familien betrifft oder eine neue bringt.** Was nur eine Familie betrifft, steht in deren README. Beginnt die Arbeit an einem Punkt in einer Familie, zieht er dorthin um und wird hier durchgestrichen, mit Datum und Ziel. Jeder Punkt hat eine feste Nummer; ein erledigter wird durchgestrichen, mit Datum und Commit, nicht gelöscht. Die Form folgt `zaehlen\wwww-performance\README.md`, „Was offen ist“.
+**Hier steht, was mehrere Familien betrifft oder eine neue bringt.** Was nur eine Familie betrifft, steht in deren README. Beginnt die Arbeit an einem Punkt in einer Familie, zieht er dorthin um und wird hier durchgestrichen, mit Datum und Ziel. Jeder Punkt hat eine feste Nummer. Ein erledigter Punkt wird eine durchgestrichene Zeile: Nummer, Titel, Datum, Commit. Sein Text fällt weg, er steht im Commit. Gelöscht wird die Zeile nie, sonst findet ein Handoff seine Nummer nicht mehr. Zieht ein Punkt in einen spezifischeren Ordner um, nimmt er seinen Text mit. Die Form folgt `zaehlen\wwww-performance\README.md`, „Was offen ist“.
 
 **In welcher Reihenfolge die Punkte drankommen, steht in der Reihenfolge des Termins, der sie braucht,** heute `zaehlen\wwww-performance\REIHENFOLGE.md`, mit dem Weg: Session, cupola oder Probe. Ein Baustein hat keinen eigenen Termin und deshalb keine eigene Reihenfolge (`C\CLAUDE.md`, Regel 15). Bis zum 30.11.2026 lag die Datei hier.
 
@@ -240,121 +232,3 @@ Die Punkte P1 bis P6 sind mit dem Nutzer am 30.11.2026 ausgearbeitet, P7 und P8 
 - Warum: Mehr Steuersignale im Ganzen. Phase Distortion kann ihre Hüllkurve zeigen, Raum die Position jeder Stimme, PM-Bank Tonhöhe und Lautstärke, Sidechain seinen Druck. Alles geht in den Modulations-Mixer und von dort auf jeden Platz. Mehr Steuersignale gibt es aber erst, wenn ein Modul seinen zweiten Ausgang füllt.
 - Rechenleistung: 8 Signale mehr pro Platz, meist 0. Gemessen wird es trotzdem.
 - Für `signalnetz` und `oszi` (P7, P8): Mit dem zweiten Ausgang bekommt jeder Platz-Knoten im Signalnetz eine zweite Reihe Buchsen, Klang oben, Steuersignale unten. Die Lupe hört dann am zweiten Ausgang. Bis dahin hört sie am ersten, wo die reinen Steuermodule ihre Signale schon heute haben. Einen Ausgang, der nur 0 führt, zeichnet das Signalnetz blass.
-
-### P3 Sidechain, mit Multiband-Kompressor auf der Diagonale
-
-**Was der Nutzer will.** Viele Stimmen in denselben Bändern werden Matsch. Ein Modul soll jeder ihren Platz geben, sehr allgemein und vielseitig einstellbar, und der Raum soll mitspielen.
-
-**Entschieden:**
-
-- **Eine neue Familie `sidechain`**, ein Modul im Platz. Es steht vor einem Mixer, in Zeile 3 einer Anwendung. Der Mixer selbst ändert sich dafür nicht.
-- **Kein Messen vorweg.** Die Stimmen ändern sich zu sehr; das Modul wird stattdessen so allgemein, dass es sich einstellen lässt.
-- **8 Signale hinein, 8 heraus, in derselben Reihenfolge.**
-- **Ein Raster 8 × 8:** wie stark Kanal j auf Kanal i drückt. Es liegt als Daten bei der Anwendung, wie die Wege in `mixer.json`, und als Zustand im Preset.
-- **Die Diagonale:** Ein Kanal kann sich selbst drücken. Damit ist das Modul auch ein Multiband-Kompressor, ohne Mehrarbeit.
-- **Drei Bänder** mit zwei verschiebbaren Grenzen. Ein Kanal wird nur dort leiser, wo der drückende Kanal gerade Energie hat (dynamischer EQ).
-- **Im `gen~`:** pro Kanal ein Hüllkurvenfolger und eine Teilung in drei Bänder.
-- **Die Platz-Regler:** Anstieg, Abfall, Schwelle, Tiefe, zwei Bandgrenzen, drei Gewichte der Bänder, „Vorrang“.
-- **„Vorrang“** füllt das Raster aus einer Reihenfolge: Jeder Kanal drückt alle unter ihm.
-- **Ein Auslöser aus einem anderen Bündel** kommt über einen Namen, der als Daten bei der Anwendung steht, etwa `mix_in1`. So hört ein Sidechain vor dem einen Mixer eine Stimme, die im anderen liegt.
-- **Der Druck**, 8 Signale von 0 bis 1, wie stark jeder Kanal gerade gedrückt wird, geht über den zweiten Ausgang des Platzes (P2). Von dort in den Modulations-Mixer und weiter auf jeden Platz, etwa den Raum auf „weiter weg“ oder einen Hall auf „mehr“. Das Modul weiß nichts vom Raum.
-- **Fertig ist es** mit allem aus `CLAUDE.md` dieses Repos: Anleitung, Hover-Texte, README, Datenblatt, Hörprobe.
-
-**Zu beachten, keine Grenze des Baus:** Eine Stimme, die über ein Gerät zurückkommt, kann eine Schleife bilden. Das Saxophon geht ins Rack; drückt das Rack auf IN 7 das Saxophon, pumpt es. Eine solche Einstellung meidet man.
-
-**Korrigiert am 30.11.2026:** Ein Signal hinter dem Mixer ist keine Grenze. Der Hall ist der Platz „Fahne“ vor dem Mixer, und was zurückkommt, kommt wie jeder Eingang herein.
-
-**Vor dem Bau prüfen:** ob eine Familie darum wachsen kann (Abschnitt „Was ein Baustein sein soll“); `huellkurve` kann folgen.
-
-### P4 Ein gemeinsamer Kern für Mixer und Modulations-Mixer
-
-**Was der Nutzer will.** Den Mixer verbessern, nach drei Vorbildern, deren Handbücher in `Desktop\E in C importieren\OEß Äther O Niere\Neuer Ordner (2)\repros\` liegen: `jumbler-manual.pdf` (Make Noise Jumbler: Rotate, Radiate), `morph-4-user-manual.pdf` (Joranalogue Morph 4) und `manual-wmd-sequential-matrix-switch.pdf` (WMD Sequential Switch Matrix). Auch für Merkmale und Panner bedenken.
-
-**Entschieden: ein Kern in `gen~` für `mixer` und den Modulations-Mixer in `modulation`.**
-
-- Er ersetzt `matrix~`, das jeden Weg als Nachricht bekommt. Mit Modulation alle 20 ms wären das 64 Nachrichten, 3200 pro Sekunde; im `gen~` sind es 64 Multiplikationen pro Sample, und jeder Regler lässt sich ohne Stufen modulieren.
-- Die Fenster rechnet der Kern nur neu, wenn sich ein Regler ändert.
-- Der Preis: Der laufende Mixer bekommt einen neuen Kern. Danach dieselbe Messung wie am 20.11.2026: `sig~ 0.5` in Zeile 2 des Mixers Eingänge, Platz-Regler 2 auf 0,794, 0,5006 auf OUT 1 bis 3.
-
-**Entschieden: eine Fensterfunktion, zweimal genutzt.** Die Funktion bekommt Abstand und Breite: Lautstärke = 1 − Abstand ÷ Breite, nie unter 0, ein Dreieck.
-
-| Einsatz | Achse | Lage | Breite | Entscheidet |
-|---|---|---|---|---|
-| Morph (Morph 4) | über die Zeilen, die Eingänge | Morph | pro Zeile eigene Position und Breite, als Daten im Feld | welche Stimme klingt; außerhalb des Fensters ist sie still |
-| Rotate und Radiate (Jumbler) | über die Spalten, die Ausgänge | Rotate | Radiate, für alle gleich | wohin jede Stimme geht; sie bleibt hörbar, nur woanders |
-
-- Pro Weg: Lautstärke der Zeile aus Morph × Lautstärke der Spalte aus Rotate und Radiate × Wert im Raster.
-- Auf einen einzelnen Ausgang geschaut, sind beide gleich: Rotate wandert wie der Scanner des Morph 4 über die Stimmen, Radiate ist die Breite. Am ganzen Raster unterscheiden sie sich, deshalb beide.
-- **Der Rand ist einstellbar:** „aus“ wie beim Jumbler, wo an den Enden von Rotate alles still ist, oder „ringsum“, dann wandert eine Stimme von OUT 8 auf OUT 1.
-
-**Entschieden: Szenen nach der Sequential Switch Matrix.** Bis zu 16 Raster als Szenen in `mixer.json`. Ein Regler wählt die Szene; ein Zwischenwert blendet zwischen zwei Szenen. Das WMD schaltet hart, das Blenden ist eine Erweiterung. Ein zweiter Regler setzt die Länge, die Obergrenze wie „Top“ am WMD.
-
-**Entschieden: die Platz-Regler des Mixers.** 1 bis 8 bleiben die Pegel der Zeilen. 9 Rotate, 10 Radiate, 11 Morph, 12 Tiefe des Morph (0 heißt aus), 13 Szene, 14 Länge. 15 und 16 bleiben frei.
-
-**Entschieden: Merkmale und Raum.** Merkmale bleibt, wie es ist; welches Merkmal wohin geht, entscheidet der Modulations-Mixer, und der hat den Kern. Raum bekommt nichts davon: Rotate entspricht seiner geplanten Bahn „Kreis“ für alle Stimmen zugleich, Radiate seiner „Weite“, beide geplant in `zaehlen\wwww-performance\mix\README.md`, P27. Dort wird verwiesen, nicht kopiert.
-
-~~**Offen:** Die Handbücher gehören nach `mixer\eingaben\`.~~ Erledigt am 03.12.2026, `0ae8cc5`; die README des Mixers nennt sie.
-
-### P5 Ein Sequencer als Steuermodul
-
-**Entschieden:** Der Sequencer gehört nicht in den Mixer. Ein Steuermodul geht bei jedem Puls einen Schritt weiter, vor, zurück oder zufällig, mit einer Länge, und gibt die Nummer als Signal aus.
-
-- Über den Modulations-Mixer fährt es den Regler „Szene“ des Mixers (P4).
-- Dasselbe Modul schaltet Presets einer Anwendung weiter, für `wwww-performance` P16.
-- Den Puls gibt, wer will: `rung_divisions`, die Hüllkurve, eine Taste, der Puls von Laguerre (P6).
-
-**Vor dem Bau prüfen:** ob `rung-divisions` oder `zufallsweg` darum wachsen kann, statt einer neuen Familie.
-
-### P6 Laguerre als Steuermodul
-
-**Entschieden: eine neue Familie, ein `gen~`.** Vorlage ist `C\katalog\patches\laguerre.md`. Im Rack braucht der Patch vier Disting-Algorithmen zugleich (Verhältnis, Subtraktion, Logarithmus, Quadrat), ein Disting rechnet nur einen; im `gen~` ist das kein Problem. `modulation` mischt nur, `zufallsweg` geht zufällig, keine Familie rechnet Geometrie.
-
-- Ein Oszillator gibt die Quadratur I und J. Ein Regler stellt die Phase zwischen beiden: 90° ist ein Kreis, sonst eine Ellipse.
-- Zwei Richtungen u und u′ kommen als Regler oder über Modulation.
-- Daraus das Doppelverhältnis DV(u, u′, I, J) und sein Logarithmus. Läuft u an I oder J vorbei, springt er gegen unendlich: die Singularitäten. Ein Regler begrenzt sie weich.
-
-| Ausgang | Signal |
-|---|---|
-| 1 | ω, der Winkel aus der Laguerre-Formel |
-| 2 | der Logarithmus des Doppelverhältnisses, weich begrenzt |
-| 3, 4 | I und J |
-| 5 | Energie I² + J² |
-| 6 | Momentanfrequenz |
-| 7 | Spirale: ω mal eine abfallende Kurve, neu ausgelöst an jeder Singularität |
-| 8 | ein Puls an jeder Singularität |
-
-- Im Mix-Patch gehen die Ausgänge in den Modulations-Mixer, im Rack-Patch über den Mixer auf das ES-8, zum PM-Eingang des Generate 3 und zum Phaser A-101-3.
-- `gen~` rechnet mit Audiorate; die Signale taugen auch als Klang.
-- Der Puls an Ausgang 8 kann den Sequencer (P5) weiterschalten: Dann bestimmt die Geometrie, wann Degradation in Synthese kippt (`wwww-performance` P16).
-
-### P7 Ein Signalnetz: Pegel und Anteile jedes Wegs
-
-**Entschieden am 03.12.2026 mit dem Nutzer.** Ein Werkzeug wie `pegel`: Es hört nur mit und ändert keinen Signalweg. Ein eigener Patch in einem eigenen Fenster, neben den Patches der Anwendung. Es zeigt, wo Signal fließt, wie laut, und aus welchen Quellen sich ein Pegel zusammensetzt. Damit lassen sich einzelne Signalwege lernen.
-
-| Knoten | Pegel |
-|---|---|
-| Buchsen am Rechner: jedes Audio-Interface mit seinen Ein- und Ausgängen | gemessen |
-| Plätze der Anwendung, jeder Kanal ihres Ausgangs | gemessen |
-| Geräte außerhalb von Max, etwa im Rack | nicht gemessen, nur der Weg nach den gesteckten Kabeln |
-
-- **Kabel außerhalb von Max** kommen aus dem Abschnitt „## Kabel“ einer Aufbau-Notiz im Katalog, `Desktop\C\katalog\aufbau\<aufbau>.md`, in der Form `Gerät: Buchse -> Gerät: Buchse | art`. Aus derselben Liste zeichnet `katalog\patch-canvas.mjs` das Canvas; gelesen wird die Liste, nicht das Canvas. Welche Notiz, steht als Daten bei der Anwendung. Ein `filewatch` lädt neu, sobald die Datei gespeichert wird.
-- **Wege in Max** kommen aus der `mixer.json` der Anwendung und den aktuellen Rastern der Mixer (`zustand`).
-- **Anteile:** Pro Ausgang eines Mixers wird jede Zeile einzeln gemessen und mit ihrer Verstärkung multipliziert. Der Anteil ist ihre Leistung an der Summe. Genau bei unabhängigen Quellen, eine Näherung, wenn zwei Zeilen dasselbe Signal tragen, etwa eine Stimme und ihr Hall. Ein Klick auf einen Ausgang zeigt die Anteile als Balken.
-- **Leuchten:** Ein Kabel leuchtet so hell, wie Pegel darauf liegt. Ein Gerät ohne Messung leuchtet, wenn ein Kabel in es hinein leuchtet. So zeigt sich ein Weg durchs Rack von selbst, ohne Liste.
-- **Zeichnen** mit `v8ui` und `mgraphics`, 15 Bilder pro Sekunde. Kein `jweb`, also kein Browser in Max.
-- **Mehrere Max-Instanzen:** Das Fenster läuft in einer. Jede andere Instanz der Anwendung schickt ihre Pegel per UDP als Liste, 15-mal pro Sekunde. Port und Form stehen im Vertrag der Anwendung.
-- **Die Lupe:** Ein Klick auf einen Knoten mit Steuersignal öffnet `oszi` (P8) für genau diesen Knoten, im selben Fenster.
-- **Signalweg-Presets gehören der Anwendung,** nicht dem Baustein: ein eigener Speicher, der wie der Speicher des ganzen Patches alles stellt, sodass nur ein Weg klingt. Das Signalnetz zeigt den Weg, weil es zeigt, was Pegel trägt. Für `wwww-performance` steht das in P18 dort.
-
-**Vor dem Bau prüfen:** ob `pegel` die Messung hergibt, statt eine zweite daneben zu stellen. `pegel` misst die Spitze mit `peakamp~`, für die Anteile braucht es die Leistung.
-
-### P8 Ein Oszilloskop, das stillsteht
-
-**Entschieden am 03.12.2026 mit dem Nutzer.** `scope~` läuft durch; für Steuersignale soll die Form einer Periode zu bewerten sein. Ein Werkzeug, für sich als `bpatcher` und als Lupe im Signalnetz (P7).
-
-- **Eine Periode, stehend:** ein `gen~` mit Trigger. Steigt die Referenz über eine Schwelle, beginnt die Aufnahme; die nächste Überschreitung beendet sie. Die Periode wird auf 512 Punkte gebracht, gleich ob 1 ms oder 30 s lang, und ersetzt das Bild erst, wenn sie fertig ist. Bei gleicher Form bleibt das Bild ruhig.
-- **Phasenversatz:** Alle acht Kanäle hängen am selben Trigger. Die Referenz ist wählbar: der Kanal selbst, ein anderer Kanal oder ein Puls, etwa der Puls der Hüllkurve. So zeigt die Ansicht `alle`, um wie viel ein Kanal später steigt.
-- **Ansicht:** Reiter `1` bis `8` für einen Kanal groß, `alle` übereinander auf einer Zeitachse. Dazu **Halten** und **Einzelschuss** für Kurven ohne Periode, etwa eine Hüllkurve, die folgt.
-- **Eingang:** ein Bündel mit 8 Kanälen, also ein Platz-Ausgang. Bis P2 gebaut ist, der erste Ausgang; dort liegen die Signale der reinen Steuermodule `huellkurve`, `merkmale`, `laguerre`, `sequencer` und `modulation`. Mit P2 der zweite.
-- **Aus einer anderen Max-Instanz:** Dort nimmt die Instanz die Periode selbst auf und schickt sie fertig, 512 Zahlen pro Kanal, einmal pro Periode, über denselben UDP-Weg wie die Pegel. Die Wellenform geht nicht als Audio über das Netz.
-- **Zeichnen** mit `v8ui` aus dem Buffer, wie im Signalnetz.
