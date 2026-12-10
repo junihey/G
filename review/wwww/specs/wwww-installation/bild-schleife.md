@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, jitter, bild-schleife, kamera, beamer]
 created: 2026-11-30
 topic: 'Die Bild-Schleife von wwww -- Beamer, Wand, Kurokesu C3 und Jitter auf dem Mac mini: was das Bild zeigt, wie das Feedback rechnet, wie die Kamera Menschen erkennt und was vor dem Bau getestet wird'
-verification: 'Im Gespraech am 2026-11-30 entwickelt. "Vom Nutzer" sind Entscheidungen aus diesem Gespraech und aus raw\20260810 info.md. Kette, Startwerte und Kamera-Regeln aus der Recherche zum Video-Feedback, seit 2026-11-30 in raw\, nicht nachgeprueft. Wandernde Schichten, zwei Schatten und der erste Test am Bildschirm am 2026-11-30 ergaenzt. Daten von C3 und ViewSonic aus den Handbuechern in katalog\dateien\geraete\. Objekte jit.vis.* aus den Referenzseiten des Pakets Vision in Documents\Max 9\Packages\Vision\docs\. Bild-Anteil, Schnitte als Messung, Speicherrechnung und Kollaps im Bild von Claude vorgeschlagen. Nichts gebaut, nichts gemessen, nichts gesehen.'
+verification: 'Im Gespraech am 2026-11-30 entwickelt. "Vom Nutzer" sind Entscheidungen aus diesem Gespraech und aus raw\20260810 info.md. Kette, Startwerte und Kamera-Regeln aus der Recherche zum Video-Feedback, seit 2026-11-30 in raw\, nicht nachgeprueft. Wandernde Schichten, zwei Schatten und der erste Test am Bildschirm am 2026-11-30 ergaenzt. Daten von C3 und ViewSonic aus den Handbuechern in katalog\dateien\geraete\. Objekte jit.vis.* aus den Referenzseiten des Pakets Vision in Documents\Max 9\Packages\Vision\docs\. Bild-Anteil, Schnitte als Messung, Speicherrechnung und Kollaps im Bild von Claude vorgeschlagen. Die Trennung von Klang-Patch und Bild-Patch am 2026-12-10 vom Nutzer festgelegt, von Claude vorgeschlagen. Die Regeln unter Speicher sparen am 2026-12-10 von Claude vorgeschlagen und vom Nutzer aufgenommen, die Groessen der Texturen gerechnet, nicht gemessen. Nichts gebaut, nichts gemessen, nichts gesehen.'
 ---
 
 # Bild-Schleife — Beamer, Wand, Kamera und Jitter
@@ -73,6 +73,7 @@ Stand 2026-12-01. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 | Die mittleren Schichten wandern bei jedem Fang vom Raummikrofon. | 2026-11-30 |
 | Echter und digitaler Schatten folgen dem Perspektivwechsel: erst gedeckt, dann der digitale einen Atemzug hinterher, im Dropout beide weg. Das Kaleidoskop gehört zum Kern. | 2026-12-01 |
 | Der Kollaps bekommt im Bild nur Fangen und Halten. Halten ist ein Standbild, in das die Kamera im Takt des Atemzugs kurz hineinfängt, wenn jemand da ist. Ein digitaler Schatten bleibt zurück, getrennt vom physischen. | 2026-11-30 |
+| Klang und Bild sind zwei Patch-Dateien. Sie reden nur über OSC auf `127.0.0.1` miteinander, ohne Signalkabel und ohne `send` und `receive` über die Grenze. | 2026-12-10 |
 
 ---
 
@@ -458,10 +459,28 @@ Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\
 - **Die Historie liegt außerhalb des Kamerabilds.** Der Ausschnitt der Kamera ist fest.
 - **SAM 3 läuft nie auf dem Mac mini.**
 - **Keine Automatik regelt in der Schleife,** weder in der Kamera noch im Beamer.
+- **Der Bild-Patch hat kein Audio, DSP bleibt aus.** Zum Klang-Patch schickt er über OSC den Kamerawert für `d` im FDN (`fdn.md`), die Zahl der Personen und den Bild-Anteil. Vom Klang-Patch bekommt er Schnitt und Kollaps. Ein Weg über `127.0.0.1` dauert etwa 1 ms, klein gegen die 83 ms zwischen Schnitt im Klang und Schwarz im Bild.
+
+### Speicher sparen
+
+Grafikkarte und Prozessor des Mac mini teilen sich denselben RAM. Jede Textur in Jitter fehlt also den Modellen (`kommunikation.md`, „Was wo läuft“). Eine Textur mit 1920 × 1080 und vier Kanälen kostet in `char` 8 MB, in `float16` 16,6 MB, in `float32` 33 MB. Ein Foto mit 6000 × 4000 kostet 96 MB. Jedes `jit.gl.slab` und jedes `jit.gl.pix` hat eine eigene Ausgabe-Textur.
+
+Nach Wirkung geordnet:
+
+1. **Die Fotos aus „Herz Wasserstoff“ vorher am PC auf 1920 Pixel Breite verkleinern.** Das ist der größte Hebel. Geladen wird nur das Foto, das gerade gebraucht wird, in ein einziges `jit.gl.texture`, nicht alle im Voraus.
+2. **`float16` nur für den Speicher des Feedbacks.** Dort braucht es die Genauigkeit gegen den Rest, der nie verschwindet. Alle anderen Schichten laufen in `char`.
+3. **Alles bleibt auf der GPU.** `jit.grab @output_texture 1`, keine `jit.matrix` in voller Größe dazwischen. Jede Matrix ist eine zweite Kopie im RAM.
+4. **`jit.vis.body` und `jit.vis.bgsubtract` bekommen ein verkleinertes Bild,** etwa 480 × 270. Sie sollen nur Menschen finden, dafür reicht das. Es spart Speicher und Rechenzeit.
+5. **Feste Größen:** `@dim 1920 1080` bei `jit.gl.node @capture 1` und am Ausgang. Ohne diese Angabe passt sich die Größe dem Fenster an, auf einem Retina-Bildschirm also der doppelten Auflösung.
+6. **Keine Kantenglättung im Fenster (`@fsaa 0`) und keine Mipmaps, wo nichts verkleinert gezeigt wird.** Kantenglättung vervielfacht den Bildpuffer, Mipmaps kosten ein Drittel mehr pro Textur.
+7. **Kein `jit.pwindow` im Ausstellungspatch.** Jede Vorschau zeichnet zusätzlich.
+
+Mit diesen Regeln bleibt Jitter grob bei einigen hundert MB, geschätzt. Die Zahl liefert der Lasttest aus `handoffs\2026-10-16-wwww-prototyp-mac-last.md`.
 
 ## Was offen ist
 
 - Welche Variante: Beamer, Bildschirm, beide, Schaukasten.
+- Ob Klang-Patch und Bild-Patch in einem Max laufen oder in zwei. Zwei schützen den Klang vor einem Absturz im Bild und kosten ein zweites Max im RAM. Der Lasttest misst beides.
 - Welcher Beamer, und ob er ein Farbrad hat.
 - Welches Objektiv an der C3: Die Brennweite folgt aus Abstand und Größe der Fläche.
 - Wo das Kamerabild in den Schichten dazukommt: über allem oder unter Tiefe und Pixelation.
