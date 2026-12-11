@@ -74,6 +74,8 @@ Stand 2026-12-01. **Nichts davon ist gebaut.** Welche Variante es wird, entschei
 | Echter und digitaler Schatten folgen dem Perspektivwechsel: erst gedeckt, dann der digitale einen Atemzug hinterher, im Dropout beide weg. Das Kaleidoskop gehört zum Kern. | 2026-12-01 |
 | Der Kollaps bekommt im Bild nur Fangen und Halten. Halten ist ein Standbild, in das die Kamera im Takt des Atemzugs kurz hineinfängt, wenn jemand da ist. Ein digitaler Schatten bleibt zurück, getrennt vom physischen. | 2026-11-30 |
 | Klang und Bild sind zwei Patch-Dateien. Sie reden nur über OSC auf `127.0.0.1` miteinander, ohne Signalkabel und ohne `send` und `receive` über die Grenze. | 2026-12-10 |
+| Die Fotografien aus `zaehlen\quellen\input\bladder` laufen als Bilderfolge durch die Projektion. Sortiert und ausgewählt sind sie noch nicht. | 2026-12-11 |
+| Zwei Ströme: Belichtungsreihen vorab mit Mertens zusammengefügt, einzelne Fotos für sich. Einige ausgewählte Reihen mischt `belichtung.fusion` live, wenn die Folge anhält; dort wandert die Belichtung. Alle Aufnahmen einer Reihe nacheinander (`--ohne-fusion`) bleibt die Alternative. EXR aus hdrmerge und darktable erst, wenn RAW-Reihen gezielt in die Auswahl kommen. Die Wege stehen in `C\learning\darktable\fotos-zu-jitter.md`, die Bausteine in `zaehlen\max-bausteine\belichtung\`, `bildfolge\` und `exr\`. | 2026-12-11 |
 
 ---
 
