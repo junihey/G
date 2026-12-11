@@ -1,69 +1,51 @@
 ---
 tags: [spec, wwww-main, zahlen, harmonik]
 created: 2026-10-03
-topic: 'Das Zahlensystem aus Atem und sieben Planeten -- was die vier Matrizen liefern, wo sie brechen und wie ihre Verhaeltnisse hoerbar werden'
-verification: 'zusammengefasst aus raw\zahlen\ am 2026-10-03; das Rechenbeispiel und die vier Matrix-Dateien und berechnungsgrundlagen.html am 2026-10-03 nachgerechnet; nichts davon ist fuer einen Teil von wwww entschieden'
+topic: 'Das Zahlensystem aus Atem und sieben Planeten -- eine Bewegung, gefaltet auf die Skala k, projiziert in Zahlenraeume mit Spielmodi, auf jeder Ebene und in jedem Medium von wwww'
+verification: 'zusammengefasst aus raw\zahlen\ am 2026-10-03; am 2026-12-11 erweitert um Kreisbild, Planetenmodi, Zahlenraeume, Skala k, Spielmodi und Partitur, gebaut als Kern zaehlen\himmel; jede Zahl dort gegen ihre Quelle getestet (npm test, 36 Tests); das Modul himmel in Max gemessen'
 ---
 
 # Zahlen — Atem, sieben Planeten und ihre Verhältnisse
 
-Stand 2026-10-03. Gilt für jeden Teil von wwww, der Zahlenverhältnisse zur Komposition nutzt.
+Stand 2026-12-11. Gilt für jede Stelle von wwww, an der es Rhythmen, Verhältnisse oder Bewegungen gibt: Klang, Bild, Raum, Zeichnung, Text und Handlung, auf jeder Skala vom Sample bis zum Abend.
 
-> [!abstract] Ein Tag aus 25920 Atemzügen, dazu sieben Planeten
-> 18 Atemzüge pro Minute über 1440 Minuten ergeben 25920 am Tag. Der Atem ⟁ und die sieben Planeten bilden 28 Paare, und vier Matrizen lesen jedes Paar als ein anderes Verhältnis. Die Oktavreduktion faltet ein Verhältnis in einen hörbaren Bereich, die Rundung auf Primzahlen hält die Längen teilerfremd. Wo das benutzt wird, ist offen.
+> [!abstract] Eine Bewegung, und jede Stelle sieht sie durch einen eigenen Zahlenraum
+> Der Atem und die sieben Planeten laufen nach der Uhr, auf jedem Gerät gleich. Jede Stelle faltet diese Bewegung auf ihre Skala k und projiziert sie in einen Zahlenraum, in dem nur dessen Gesetze gelten; ein Spielmodus legt fest, welche Verhältnisse erlaubt sind. Mehrere Zahlenräume gelten zugleich, und eine Partitur lässt die Bewegung zwischen ihnen wählen.
 >
 > ```mermaid
 > flowchart TD
->   A["⟁ Atem<br/>25920 am Tag"] --> P[28 Paare]
->   PL["7 Planeten<br/>♄ ♃ ♂ ☉ ♀ ☿ ☽"] --> P
->   P --> M["4 Matrizen<br/>projektiv · überlagert<br/>Geschwindigkeit · synodisch"]
->   M -->|Oktavreduktion| O[eine Oktave]
->   O -->|auf Primzahlen runden<br/>höchstens 6 Cent| L["Längen, Tonhöhen, Tempi"]
->   L -.->|offen| FDN[16 Leitungen im FDN]
->   L -.->|offen| TH[Bewegung in three.js]
->   A -.->|offen| T["3,33 s als Takt<br/>des Teppichs"]
+>   U["Uhr"] --> B["Bewegung<br/>⟁ ♄ ♃ ♂ ☉ ♀ ☿ ☽"]
+>   B -->|"Oktavfaltung"| K["Skala k<br/>Sample bis Abend"]
+>   K --> R["Zahlenraum<br/>ℕ ℤ ℚ ℝ ℂ ℍ 𝕆"]
+>   S["Spielmodus<br/>Teiler · Planetenmodi<br/>Matrizen"] --> R
+>   P["Partitur"] -.->|"wählt"| R
+>   R --> A["Anschluss<br/>je Medium"]
 > ```
 
 ^blick
 
-**Was hier steht:** das Zahlensystem selbst und der Weg von seinen Zahlen zum Klang.
+**Was hier steht:** das Zahlensystem, seine Quellen und wie eine Stelle es nutzt.
 
-**Was hier nicht steht:** wo es benutzt wird. Das entscheidet jeder Teil von wwww für sich. Bis dahin ist jede Verwendung unten nur eine offene Zeile.
+**Was hier nicht steht:** welche Stelle welchen Raum spielt. Das steht in der Partitur der Anwendung, etwa `zaehlen\wwww-performance\rack\himmel.partitur.json`.
 
-Die Formeln stehen hier ausgeschrieben, weil `raw\` nicht in git liegt.
+**Gebaut** als Kern `zaehlen\himmel`, mit dem Modul `himmel` in `max-bausteine` und dem Baustein `himmel` in `three-bausteine`. Jede Zahl steht nur im Kern. Die Quellen und ihre Zahlen stehen im Katalog: `katalog\zahlen\`, als Tabelle [[zahlen.base]].
 
 ---
 
-## Die Basis: 25920
+## Woraus gebaut wird
 
-| Rechnung | Ergebnis |
+| Quelle | Was übernommen ist |
 |---|---|
-| 18 Atemzüge pro Minute × 1440 Minuten | 25920 Atemzüge am Tag |
-| 18 Atemzüge × 4 Pulsschläge pro Atemzug | 72 Schläge pro Minute |
-| 25920 Jahre Präzession ÷ 360° | 72 Jahre pro Grad |
+| `heft-25920\src\matrizen.py`, Legende [[2_matrizen.html]] | die vier Matrizen Zahl, Raum, Bewegung, Zeit mit allen 64 Zellen; die Werte des Elements: n, d, T |
+| `heft-25920\src\kreisbild.py`, Legende [[1_kreisbild.html]], [[platonisches-weltenjahr.html]] | die 70 Teiler von 25920, Dur auf 24, Moll auf 360; Atem, Leben, Weltenjahr als dieselbe Zahl |
+| [[berechnungsgrundlagen.html]] und die vier `matrix_*.html` | die Herleitung jeder Matrix; der Atem in jeder Matrix |
+| [[planetenmodi-2.html]] | die sieben Leitern nach Hamilton, die Auswahlregel, was zwingend und was gesetzt ist |
+| [[primzahlen-harmonik-hall.html]] | Primzahl-Limit, teilerfremde Längen im Hall |
+| [[zahlenraeume.md]], Auszug aus `raw\20260808 context infos.md` | die Zahlenräume ℕ bis 𝕆, ihre Operationen und Projektionen, die Rauschen auf jeder Ebene |
 
-Die 72 steht also dreimal: als Ruhepuls, als Präzession pro Grad und als klassische Lebenserwartung. 18 pro Minute und 4:1 sind Richtwerte, keine Naturkonstanten.
+Die Quelldateien liegen als Kopien in `katalog\dateien\zahlen\`, die Originale bleiben in `raw\` und im Heft.
 
-**Die Indexmenge** ist in allen Matrizen gleich: der Atem ⟁ und die sieben Planeten der okkulten Reihe ♄ ♃ ♂ ☉ ♀ ☿ ☽. Acht Elemente, also 28 Paare.
-
-Ein Atemzug dauert 3,33 s. Das ist die Basisperiode des Atems in jeder Matrix.
-
-## Vier Matrizen, vier Bedeutungen von „Verhältnis“
-
-Jede Matrix vergleicht dieselben 28 Paare, aber jede meint mit „Verhältnis“ etwas anderes.
-
-| Matrix | Zelle `M_ij` | Was die Zahl ist | Wo sie bricht |
-|---|---|---|---|
-| projektiv | `DV_j / DV_i`, mit `DV_n = (t²+1)/(t²−3)`, `t = tan(π/n)` | eine reine Zahl aus einer Winkelkonstruktion, ohne Zeit | Saturn (`n` = 3): der Nenner wird null, `DV` ist unendlich |
-| überlagert | `d_j / d_i`, `d` ist ein Teiler von 25920 | wie oft ein Zyklus in den anderen passt, meist ein glatter Bruch | Saturn: der Lemniskaten-Radius auf der Diagonale wird imaginär |
-| geschwindigkeit | `v_j / v_i`, mit `v = 360° / T · 3600` Bogensekunden pro Tag, `T` siderisch | ein gemessener Geschwindigkeitsvergleich | der Atem hat keine Bahn, er geht nur als „Atemzüge pro Grad“ hinein: `25920 · T / 360` |
-| synodisch | `1/T_syn = |1/T_i − 1/T_j|` | eine Zeitspanne, bis zwei Körper wieder gleich zueinander stehen | der Atem ist zu schnell, ohne Oktavreduktion ist jede Schwebung mit ihm gleich |
-
-**Die Diagonale** der ersten beiden ist derselbe Lemniskaten-Radius `r = √(2 · 720 · cos(2π/n))`, mit `n` = 18 für den Atem und 3 bis 9 für die Planeten. Das ist dieselbe Rechnung zweimal, keine Bestätigung.
-
-**Zufälle, die wie Muster aussehen.** Sonne zu Jupiter ist in einer Matrix genau 2, Mars zu Jupiter in einer anderen auch. Der Goldene Schnitt erscheint nur in der projektiven Matrix, bei Mars (`n` = 5). Beides folgt aus kleinen ganzen Zahlen in der Konstruktion, nicht aus den Planeten.
-
-**Nachgerechnet am 2026-10-03: die Zellen stimmen fast überall, der Text oft nicht.** Maßgeblich für jede Zahl ist `berechnungsgrundlagen.html`. Alle 64 Zellen jeder Matrix stimmen dort. In `matrix_projektiv.html` sind zehn Zellen falsch, die übrigen Dateien rechnen richtig.
+**Was die Vorlagen falsch machten.** Die HTML-Dateien vom 2026-10-03 rechnen die Zellen fast überall richtig, ihr Text oft nicht. Maßgeblich ist das Heft, `matrizen.py`; der Kern stimmt mit ihm auf 10⁻⁹. Die alten Namen: projektiv heißt im Heft Raum (dort mit δ = 1 + 2 cos(360°/n) statt DV = −1/δ, dieselben Verhältnisse), überlagert heißt Zahl, Geschwindigkeit heißt Bewegung, synodisch heißt Zeit.
 
 | Datei | falsch | richtig |
 |---|---|---|
@@ -83,29 +65,105 @@ Jede Matrix vergleicht dieselben 28 Paare, aber jede meint mit „Verhältnis“
 | `berechnungsgrundlagen.html` | Mars hat den kleinsten Radius der Planeten; −1/2 der Sonne ist der einzige glatte DV-Wert | Jupiter hat den kleineren Radius (0) und ebenfalls einen glatten DV-Wert (−1). |
 | `berechnungsgrundlagen.html` | „Matrix 4: Saturn hat 774.664 Atemzüge pro Grad“ | Die Zahl stammt aus Matrix 3. |
 
+## Die Basis: 25920
+
+| Rechnung | Ergebnis |
+|---|---|
+| 18 Atemzüge pro Minute × 1440 Minuten | 25920 Atemzüge am Tag |
+| 72 Jahre × 360 Tage | 25920 Tage in einem Leben |
+| 72 Jahre je Grad × 360 Grad | 25920 Jahre Weltenjahr |
+| 4 Pulsschläge je Atemzug | Puls zu Atem 4 : 1, eine Doppeloktave |
+
+Ein Atemzug dauert 86400 s / 25920 = 3⅓ s. 18 pro Minute und 4:1 sind Richtwerte, keine Naturkonstanten.
+
+**Die Indexmenge** ist überall gleich: der Atem ⟁ und die sieben Planeten der chaldäischen Reihe ♄ ♃ ♂ ☉ ♀ ☿ ☽. Acht Elemente, 28 Paare.
+
+**Die Teiler.** 25920 = 2⁶ · 3⁴ · 5 hat 70 Teiler. Jedes Verhältnis zweier Teiler enthält nur Oktaven, Quinten und Terzen. Darum lassen sich Dur (auf 24) und Moll (auf 360) ganz aus Teilern bilden. Notiz: [[70 Teiler von 25920]], [[Dur auf 24]], [[Moll auf 360]].
+
+## Vier Matrizen
+
+| Matrix | Zelle `M_ij` | Diagonale | Wo sie bricht |
+|---|---|---|---|
+| I Zahl | `d_j / d_i`, Teiler von 25920 | Radius der Lemniskate, r² = 1440 · cos(360°/n) | Saturn: der Radius wird imaginär |
+| II Raum | `δ_i / δ_j`, δ = 1 + 2 cos(360°/n) | −½ · ln δ | Saturn: δ = 0, die Zeile 0, die Spalte unendlich |
+| III Bewegung | `T_i / T_j`, siderisch | Bogensekunden je Tag | der Atem hat keine Bahn, er geht als Atemzüge je Grad hinein |
+| IV Zeit | synodische Periode, darunter die Umläufe dazwischen | Kulminationsintervall | der Atem ist zu schnell, ohne Oktavfaltung ist jede Schwebung gleich |
+
+Jupiter (n = 4) ist die Mitte: Radius 0, Doppelverhältnis −1. Sonne zu Jupiter ist 8/9, Mars zu Jupiter 2. Das folgt aus kleinen ganzen Zahlen, nicht aus den Planeten. Notizen: [[Matrix Zahl]], [[Matrix Raum]], [[Matrix Bewegung]], [[Matrix Zeit]].
+
+## Planetenmodi
+
+Nach Hamilton (1953) hat jeder Planet eine Leiter aus der gleichen Teilung einer Saite. Die Determinanten 16 bis 28 sind die Obertöne 8 bis 14, verdoppelt. Zwingend ist die Rechnung, gesetzt sind der Ausschluss der 15 und die Planeten selbst. Die Leitern brauchen 7, 11 und 13, die Teiler von 25920 kennen nur 2, 3 und 5. Das ist kein Widerspruch, den man auflösen muss: Beide sind Spielmodi, zwischen denen man wählt oder mischt. Notiz: [[Spielmodus Planetenmodi]].
+
+## Die Skala k
+
+**Eine Skala ist eine Zahl: k = log₂(Dauer / Atemzug).** k sagt, wie oft man den Atemzug verdoppeln oder halbieren muss, um eine Dauer zu erreichen. Die Skala ist damit selbst eine Oktavfaltung, dieselbe Rechnung, die einen Planeten hörbar macht. Mars braucht 24 Halbierungen bis zum Atemzug.
+
+| Dauer | k |
+|---|---|
+| ein Sample bei 48 kHz | −17,3 |
+| eine Periode von 440 Hz | −10,5 |
+| ein Bild bei 60 fps | −7,6 |
+| ein Pulsschlag | −2 genau |
+| **ein Atemzug** | **0** |
+| eine Minute | 4,2 |
+| ein Tag | 14,7 |
+| das Weltenjahr | 37,8 |
+
+**Jedes Medium benennt seine Feinheitsgrade auf diesem Lineal selbst.** Die Grenzen stehen im Kern in `medien.mjs`; zwei sind nicht gesetzt: Ton zu Takt bei 20 Hz (k −6,1) und die Zeile = ein Atemzug (k 0).
+
+| Medium | Feinheitsgrade, fein nach grob |
+|---|---|
+| Klang | Sample · Ton · Takt · Form |
+| Bild | Einzelbild · Bewegung · Einstellung · Szene |
+| Raum | Zittern · Geste · Bahn · Lage |
+| Zeichnung | Schritt · Strich · Figur · Blatt |
+| Text | Zeichen · Silbe · Zeile · Strophe · Gedicht |
+| Handlung | Tippen · Geste · Antwort · Besuch |
+
+**Die Samplerate ist 48 kHz für alle Geräte.** Bei 44,1 kHz läge die feinste Skala 0,12 Oktaven anders, und zwei Ebenen liefen auf verschiedenen Rastern. Eine Bildrate legt der Kern nicht fest; er rechnet mit der Zeit selbst.
+
+## Zahlenräume
+
+**Ein Zahlenraum ist eine Projektion der ganzen Bewegung in eine Welt, in der nur seine Gesetze gelten.** Die Bewegung ändert dort ihren Charakter. Er gehört zu einer Stelle, einer Ebene und einem Bereich von k, nicht zu einer Ebene: Auf derselben Ebene kann die Form in ℚ laufen, der Takt in ℕ und das Sample in ℤ, zugleich.
+
+Dasselbe Beispiel in allen sieben: Die Sonne läuft 1,88-mal so schnell wie Mars, auf der Skala des Atems 1,063.
+
+| Raum | Gesetz | Was aus 1,063 wird |
+|---|---|---|
+| ℕ | nur zählen | 16 Schritte gegen 15: Puls |
+| ℤ | dazu die Richtung | dasselbe, rückwärts, wenn Mars rückläufig ist |
+| ℚ | nur Brüche | 16/15 genau, alles kehrt wieder |
+| ℝ | stetig | 1,063, nie genau wiederkehrend |
+| ℂ | Drehung in der Ebene | zwei Zeiger, die sich decken: eine Begegnung |
+| ℍ | Drehung im Raum, die Reihenfolge zählt | Mars-dann-Sonne ist nicht Sonne-dann-Mars |
+| 𝕆 | acht Einheiten, die Klammer zählt | der Atem als reelle Einheit, die Planeten e1 bis e7; die Fano-Ebene trägt die 28 Paare |
+
+Dieselben Gesetze gelten auf jeder Skala. Auf der kleinsten sind es die DSP-Operationen aus [[zahlenraeume.md]]: Jitter in ℕ, Clipping in ℤ, Quantisierung in ℚ, Filter in ℝ, FFT-Phasen in ℂ, Dekorrelation in ℍ, turbulentes Rauschen in 𝕆. Zwischen zwei Skalen liegt eine Projektion; jede Stelle endet am Lautsprecher, am Pixel oder am Motor in ℝ, ℤ oder ℕ.
+
+Was die Achse eines Körpers in ℍ ist und welcher Planet in 𝕆 auf welchem Punkt der Fano-Ebene sitzt, ist eine Setzung des Kerns. Notizen: [[Natuerliche Zahlen]] bis [[Oktonionen]].
+
+## Spielmodi
+
+**Ein Spielmodus ist ein Raster: welche Verhältnisse erlaubt sind.**
+
+| Spielmodus | Woher | Raster |
+|---|---|---|
+| Teiler | Glöckler | 27 Verhältnisse 3^b · 5^c, 5-Limit |
+| Planetenmodi | Hamilton | die Leiter jedes Planeten, bis 13-Limit |
+| Matrizen | die vier Matrizen | kein Raster, gemessen |
+
+Gemischt wird mit Gewichten, etwa 70 % Teiler und 30 % Planetenmodi: Jeder rastet für sich ein, dann mischt der Kern in Cent. Mars zu Sonne: Teiler 16/15 (112 Cent), Planetenmodi 14/13 (128 Cent), gemischt 117 Cent. Weitere Spielmodi kommen als eine Datei in `zaehlen\himmel\spielmodi\` und eine Notiz in `katalog\zahlen\` dazu.
+
+## Die Partitur
+
+**Du setzt pro Stelle, was erlaubt ist; die Bewegung wählt darunter.** Eine Stelle nennt Ebene, Medium und Feinheitsgrad, die erlaubten Zahlenräume und Spielmodi und eine Regel: fest, alle n Sekunden, bei jeder Begegnung zweier Planeten, oder nach der Richtung eines Planeten. Die Partitur liegt bei der Anwendung. Form und Beispiel: `zaehlen\himmel\README.md`.
+
 ## Primzahlen, zweimal und gegensätzlich
 
-**In der Harmonik schaffen Primzahlen Übereinstimmung.** Ein Intervall ist ein Verhältnis ganzer Zahlen. Die größte Primzahl darin heißt sein Limit.
+**In der Harmonik schaffen Primzahlen Übereinstimmung.** Ein Intervall ist ein Verhältnis ganzer Zahlen, die größte Primzahl darin heißt sein Limit. Die Quinte 3:2 liegt 2 Cent neben der Zwölfteilung, die Naturseptime 7:4 schon 31, 11:8 49 Cent.
 
-| Verhältnis | rein | 12-stufig | Abweichung |
-|---|---|---|---|
-| 3:2 Quinte | 702 | 700 | 2 Cent |
-| 5:4 große Terz | 386 | 400 | 14 Cent |
-| 7:4 Naturseptime | 969 | 1000 | 31 Cent |
-| 13:8 | 841 | 800 | 41 Cent |
-| 11:8 | 551 | 600 | 49 Cent |
-
-Die westliche Musik hält bei 5, weil der Dreiklang 4:5:6 nicht mehr braucht. 7, 11 und 13 trifft die Zwölfteilung nicht. Schlesingers Harmoniai und Partch nutzen genau sie.
-
-**Im Hall verhindern Primzahlen Übereinstimmung.** Die Verzögerungen eines Feedback Delay Network müssen teilerfremd sein, etwa 1009, 1123, 1201, 1289 Samples. Teilen zwei Längen einen Faktor, wiederholt sich das Echomuster bald und klingelt, und Resonanzen fallen aufeinander.
-
-Dieselbe Rechnung liefert also zwei Regeln mit umgekehrtem Ziel. Wer die Planetenverhältnisse hörbar machen will, muss sich pro Stelle für eine entscheiden.
-
-## Der Weg zum Klang: Oktavreduktion
-
-Die Planeten laufen in Tagen bis Jahren, der Atem in Sekunden. Hörbar wird ein Verhältnis erst, wenn man die Periode so oft halbiert oder verdoppelt, bis sie im gewünschten Bereich liegt. Das Verhältnis bleibt dabei bis auf Oktaven erhalten. `matrix_synodisch_v3.html` nutzt diesen Schritt für den Atem.
-
-**Ein Beispiel.** Die siderischen Umlaufzeiten, gefaltet in eine Oktave von 1500 bis 3000 Samples, die Sonne bei 1500, dann auf die nächste Primzahl gerundet:
+**Im Hall verhindern Primzahlen Übereinstimmung.** Die Verzögerungen eines Feedback Delay Network müssen teilerfremd sein, sonst klingelt das Echo. Die Umlaufzeiten, gefaltet in 1500 bis 3000 Samples und auf Primzahlen gerundet, verschieben keine Länge um mehr als 6 Cent: So gelten beide Regeln zugleich. Notizen: [[Oktavfaltung]], [[Rundung auf Primzahlen]].
 
 | Planet | gefaltet | Primzahl | Abweichung |
 |---|---|---|---|
@@ -117,31 +175,16 @@ Die Planeten laufen in Tagen bis Jahren, der Atem in Sekunden. Hörbar wird ein 
 | ♂ Mars | 2821,2 | 2819 | −1,4 Cent |
 | ☿ Merkur | 2890,1 | 2887 | −1,9 Cent |
 
-Die Rundung auf Primzahlen verschiebt keine Länge um mehr als 6 Cent. So gelten beide Regeln zugleich: das Verhältnis der Planeten und die Teilerfremdheit.
+## Wo es anschließt
 
-Dieselbe Faltung geht in jeden Bereich: Samples, Tonhöhen, Tempi, Minuten einer Aufführung.
+Jede Ebene nimmt den Kern über einen Anschluss in `zaehlen\himmel\anschluesse\`. Was eine Ebene davon spielt, entscheidet ihre Partitur.
 
-## Wo es anschließen kann
-
-Offen. Keine Zeile ist entschieden. Wird eine entschieden, steht die Entscheidung im jeweiligen Spec, und hier bleibt nur der Verweis.
-
-| Teil | mögliche Verwendung |
-|---|---|
-| `wwww-installation` | Längen der 16 Leitungen im FDN (`fdn.md`); der Atemzug von 3,33 s als Takt des Teppichs |
-| `wwww-performance` | Tonhöhen oder Stimmung aus den Verhältnissen; Abschnitte nach synodischen Perioden |
-| `wwww-handy` | Verhältnisse als Parameter eines Patches |
-| `wwww-handy` | Umläufe und Begegnungen als Bewegung im Raum |
-| `wwww-workshop` | die Rechnung selbst als Material zum Ausprobieren |
-
-## Quellen
-
-| Datei | Was darin steht |
-|---|---|
-| `raw\zahlen\berechnungsgrundlagen.html` | alle 64 Zellen der vier Matrizen mit Formel, Herleitung von 25920, Quervergleich, Steckbriefe |
-| `raw\zahlen\matrix_projektiv.html` | Doppelverhältnis, Laguerre-Winkel, Lemniskate, Polstelle bei Saturn |
-| `raw\zahlen\matrix_ueberlagert.html` | Teilerverhältnisse von 25920, Lemniskaten-Radius auf der Diagonale, magische Konstanten K |
-| `raw\zahlen\matrix_geschwindigkeit_v2.html` | Winkelgeschwindigkeiten, vier Wege für den Atem, gewählt „Atemzüge pro Grad“ |
-| `raw\zahlen\matrix_synodisch_v3.html` | Schwebungsperioden, Eigenumlauf, Oktavreduktion des Atems |
-| `raw\zahlen\primzahlen-harmonik-hall.html` | Primzahl-Limit, teilerfremde Verzögerungen |
-| `raw\---20260815 mathematische Ideen.md` | Vorläufer: Doppelverhältnis, harmonische Spiegelung, Lemniskate |
-| `specs\wwww-installation\raw\herz wasserstoff\wasserstoff.md` | Vorläufer: 25920 als Atemzüge, Lebenstage und Weltenjahr |
+| Ebene | Anschluss | Stand am 2026-12-11 |
+|---|---|---|
+| Rack, `wwww-performance` | `rack.mjs` und das Modul `himmel`: Takt, Reset und Data von Rung Divisions | im Rack-Patch, gemessen, gehört nichts |
+| Handy, `wwww-handy` | `three.mjs` mit dem Baustein `Himmel.js`, `rnbo.mjs` für ein RNBO-Device | gegen Nachbauten geprüft, keine Seite |
+| Beamer | `bild.mjs`: Farbton, Helligkeit, Drehung, Schnitt; als Nachrichten für Jitter | getestet in Node |
+| Installation, `wwww-installation` | `hall.mjs`: 16 Leitungen auf Primzahlen, teilerfremd | getestet in Node |
+| Gesang, OpenUtau | `gesang.mjs`: Zeilen für `.hand.tsv`, ein Vers ein Atemzug | getestet in Node; nur ganze Halbtöne |
+| Plotter | `plotter.mjs`: Striche, Richtung, Drehung, Pfade | getestet in Node |
+| Workshop, `wwww-workshop` | die Rechnung selbst und die Notizen im Katalog als Material | offen |
