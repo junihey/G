@@ -1,9 +1,9 @@
 ---
 tags: [spec, wwww-installation, fdn, teppich]
 created: 2026-09-28
-updated: 2026-11-29
+updated: 2026-12-10
 topic: 'Der Rauschteppich des Installationsrechners -- er entsteht aus den Antworten der Modelle auf die Handys, laesst jede einmal als erstes, zweites oder drittes Echo erklingen, verschluckt sie und umhuellt die Installation; die drei Genelec sind der Raum, ein vierter Lautsprecher ist die Zeit'
-verification: 'Zweck, Modelle, das Erklingen als Echo, die Wahl des Echos durch die Hoerweite und die Wiederkehr vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29 festgelegt. Der Raum als vierte Stimme statt ACE-Step am 2026-10-15. Aufteilung der Leitungen, Verschlucken und Zuordnung der Verfahren aus denselben Sitzungen, nicht bestaetigt. Raum und Zeit mit zwei Netzen und einem vierten Lautsprecher, die Fehler im Ruecklauf, die verfaelschte Wiederkehr und die Einspeisung ueber eine Rampe am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen. Dass ein Fehler rueckwaerts mit 1/g waechst, von Claude gerechnet, nicht gemessen. Nichts gebaut, nichts gehoert.'
+verification: 'Zweck, Modelle, das Erklingen als Echo, die Wahl des Echos durch die Hoerweite und die Wiederkehr vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29 festgelegt. Der Raum als vierte Stimme statt ACE-Step am 2026-10-15. Aufteilung der Leitungen, Verschlucken und Zuordnung der Verfahren aus denselben Sitzungen, nicht bestaetigt. Raum und Zeit mit zwei Netzen und einem vierten Lautsprecher, die Fehler im Ruecklauf, die verfaelschte Wiederkehr und die Einspeisung ueber eine Rampe am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen. Dass ein Fehler rueckwaerts mit 1/g waechst, von Claude gerechnet, nicht gemessen. Die Trennung von Klang-Patch und Bild-Patch am 2026-12-10 vom Nutzer festgelegt, von Claude vorgeschlagen. Nichts gebaut, nichts gehoert.'
 ---
 
 # Teppich — das Rauschen, das die Installation umhüllt
@@ -74,6 +74,7 @@ Stand 2026-11-29. **Nichts davon ist gebaut.**
 | **Wiederkehr, wie Netz A sich erinnert** | Netz A hält im Fenster an, in dem die Antwort ganz in ihrer Stimmen-Leitung lag, und kehrt um. Die Antwort erklingt vorwärts, mit dem Teppich darunter, so wie Netz A sie erinnert. Bei `ε` = 0 klingt sie, wie das Modell sie gemacht hat. Je stärker die Fehler, desto mehr ist erfunden. Bis zum 2026-11-29 stand hier: trocken und unverändert. | 2026-09-29, geändert 2026-11-29 |
 | Maschine | das FDN aus `fdn.md`: Hadamard-Weg, 16 Leitungen, zwei Netze | 2026-09-28, geändert 2026-11-29 |
 | **Raum und Zeit** | Die drei Genelec sind der Raum, ein vierter Lautsprecher ist die Zeit. Siehe den Abschnitt unten. | 2026-11-29 |
+| **Klang getrennt vom Bild** | Der Teppich liegt im Klang-Patch, Jitter im Bild-Patch. Die beiden reden nur über OSC auf `127.0.0.1` miteinander (`bild-schleife.md`, „Was für den Bau gilt“). | 2026-12-10 |
 
 ### Raum und Zeit: zwei Netze, vier Lautsprecher
 
@@ -242,6 +243,7 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Fehler nur in Netz A**, nur beim Zurücklaufen, nur in den Teppich-Leitungen, nur in den letzten Sekunden vor dem Ziel.
 - **Netz A geht nie laufend in Netz B**, nur einmal pro Kollaps über die Rampe, und das Umfüllen wird aufgezeichnet.
 - **Der Raum-Anteil rechnet auch den vierten Lautsprecher mit** (`kommunikation.md`). Sonst fängt das Tor Netz A.
+- **Der Klang-Patch kennt das Bild nur über OSC.** Er bekommt den Kamerawert für `d`, die Zahl der Personen und den Bild-Anteil und schickt Schnitt und Kollaps zurück. Ein Absturz im Bild-Patch darf den Teppich nicht anhalten.
 - **Out 4 am iD14 ist der vierte Lautsprecher.** Für die Performance schaltet der Patch der Installation Out 4 auf die Summe (`specs\wwww-performance\setup.md`).
 
 ## Bewusst nicht drin

@@ -1,17 +1,17 @@
 ---
 tags: [spec, wwww-performance, raum, panner]
 created: 2026-11-13
-updated: 2026-11-30
-topic: 'Der Panner des Mix-Patch -- Bahnen erzeugen die Bewegung, DBAP rendert sie auf vier Lautsprecher, ein Raum-Platz pro Spieler mit acht Reglern pro Stimme'
-verification: 'Vom Nutzer am 2026-11-13 festgelegt: Der Panner soll saemtliche Bewegungen aus raw\Raeumlicher Klang - Stereo und Mehrkanal.md ermoeglichen, die Heimat bleibt wie in Max (Yoga OUT 1, Saxophon OUT 2, Peter OUT 3). Am 2026-11-14: vier Lautsprecher mit OUT 4 hinter dem Organ Drive, Raeume frei eintragbar, und alle Vorschlaege von Claude bestaetigt. Dabei verworfen: das Rendern im Mixer Eingaenge, der Raum-Platz behaelt den Ton. Nichts gebaut, nichts gehoert. Am 2026-11-26: das Lightpad am Mix-Patch, allgemein ueber einen zweiten Modulations-Mixer auf die Raum-Plaetze, drei Finger mit je fuenf Werten, die Belegung erst nach Stufe 5: vom Nutzer festgelegt, von Claude vorgeschlagen. Abschnitt Woraus gebaut wird am selben Tag aus den Angaben dieser Spec zusammengestellt.'
+updated: 2026-12-10
+topic: 'Der Panner des Mix-Patch -- Bahnen erzeugen die Bewegung, DBAP rendert sie auf vier Lautsprecher, ein Raum-Platz fuer die vier Stimmen mit vier Reglern pro Stimme'
+verification: 'Vom Nutzer am 2026-11-13 festgelegt: Der Panner soll saemtliche Bewegungen aus raw\Raeumlicher Klang - Stereo und Mehrkanal.md ermoeglichen, die Heimat bleibt wie in Max (Yoga OUT 1, Saxophon OUT 2, Peter OUT 3). Am 2026-11-14: vier Lautsprecher mit OUT 4 hinter dem Organ Drive, Raeume frei eintragbar, und alle Vorschlaege von Claude bestaetigt. Dabei verworfen: das Rendern im Mixer Eingaenge, der Raum-Platz behaelt den Ton. Nichts gebaut, nichts gehoert. Am 2026-11-26: das Lightpad am Mix-Patch, allgemein ueber einen zweiten Modulations-Mixer auf die Raum-Plaetze, drei Finger mit je fuenf Werten, die Belegung erst nach Stufe 5: vom Nutzer festgelegt, von Claude vorgeschlagen. Abschnitt Woraus gebaut wird am selben Tag aus den Angaben dieser Spec zusammengestellt. Am 2026-12-09 nach der Probe vom Nutzer festgelegt: das Lightpad faellt weg, eine Gruppe des EC4 fuer die drei Spieler; dazu sein Wunsch, auch den Geist wandern zu lassen, noch offen. Am 2026-12-09 entschieden: ein Raum-Platz mit vier Stimmen, der Geist wandert nicht. Am 2026-12-10 vom Nutzer gewaehlt: der Raum stereo auf OUT 1 und OUT 3, der Geist zur Haelfte auf beide.'
 ---
 
 # Raum — der Panner des Mix-Patch
 
-Stand 2026-11-30. **Bestätigt. Gebaut sind Stufe 1 und 2:** der Raum-Platz Saxophon, `raeume.json` und die Raumwahl seit 2026-11-14; seit 2026-11-30 die elf Bahnen mit Tempo, Weite und Zittern (`max-bausteine` `371a3c0`), lautlos geprüft, nicht in Echtzeit, nicht gehört. Stand in `zaehlen\wwww-performance\mix\README.md`. Schritt B7 in `handoffs\2026-11-14-wwww-performance-raum.md`.
+Stand 2026-12-10. **Bestätigt. Gebaut sind Stufe 1 und 2:** seit 2026-12-10 ein Raum-Platz mit vier Stimmen (`raum4`, in Echtzeit am MOTU geprüft im Testpatch, nicht gehört), davor der Raum-Platz Saxophon, `raeume.json` und die Raumwahl seit 2026-11-14; seit 2026-11-30 die elf Bahnen mit Tempo, Weite und Zittern (`max-bausteine` `371a3c0`), lautlos geprüft, nicht in Echtzeit, nicht gehört. Stand in `zaehlen\wwww-performance\mix\README.md`. Schritt B7 in `handoffs\2026-11-14-wwww-performance-raum.md`.
 
 > [!abstract] Bewegung erzeugen ist nicht Bewegung rendern
-> Jede Stimme hat eine Bahn, die ihre Position rechnet, und einen Antrieb, der die Bahn bewegt. DBAP macht aus der Position die Pegel für vier Lautsprecher: die drei Genelec und den des Geists hinter dem Organ Drive. Nähe und Breite färben die Stimme dazu. Ein Raum-Platz pro Spieler trägt zwei Stimmen mit je acht Platz-Reglern.
+> Jede Stimme hat eine Bahn, die ihre Position rechnet, und einen Antrieb, der die Bahn bewegt. DBAP macht aus der Position die Pegel für vier Lautsprecher: die drei Genelec und den des Geists hinter dem Organ Drive. Nähe und Breite färben die Stimme dazu. Ein Raum-Platz trägt die vier Stimmen, Saxophon, Yoga, Peter und Rack, mit je vier Platz-Reglern.
 >
 > ```mermaid
 > flowchart TD
@@ -56,7 +56,9 @@ Stand 2026-11-30. **Bestätigt. Gebaut sind Stufe 1 und 2:** der Raum-Platz Saxo
 | Heimat | Die Verteilung, die in Max steht: Yoga auf Genelec 1 (OUT 1), Saxophon und Rack auf Genelec 2 (OUT 2), Peter auf Genelec 3 (OUT 3). Die Heimat ist der Startpunkt jeder Bahn. | 2026-11-13 |
 | Vier Lautsprecher | Der Panner spielt auf OUT 1 bis 4: die drei Genelec und den Lautsprecher des Geists hinter dem Organ Drive, unter Stoff. Eine Stimme, die dorthin wandert, bekommt Röhre und Stoff als Farbe (Kapitel 18.3, Lautsprecher als Farbe). Der Geist selbst bleibt fest auf OUT 4. | 2026-11-14 |
 | Räume frei eintragen | Die Positionen der Lautsprecher stehen nicht im Patch, sondern pro Raum in einer Datei. Jeder Ort, an dem gespielt wird, bekommt seinen eigenen Eintrag, siehe „Die Räume“. | 2026-11-14 |
-| Lightpad | Das Lightpad hängt am Mix-Patch und steuert die Raum-Plätze, als gemeinsamer Controller aller drei Spieler. Drei Finger geben je fünf Werte aus: x, y, Druck, Berührt (0 oder 1) und Anschlag. Die 15 Werte sind die Zeilen eines zweiten Modulations-Mixers, seine Ziele die drei Raum-Plätze. Wirksam ist wie beim ersten Modulations-Mixer der Grundwert vom EC4 plus Tiefe mal Wert. Sein Raster steht in jedem Preset, so legt jedes Preset fest, welcher Wert welchen Regler stellt. | 2026-11-26 |
+| EC4-Gruppe der Spieler | Eine Gruppe des EC4 spielen die drei Spieler gemeinsam. Jeder hat eine Zeile aus vier Encodern: trocken auf die Lautsprecher, Anteil im Geist, Eingang in den Raum-Platz, Weg ins Rack. Die vierte Zeile gehört dem Raum. Sie ersetzt das Lightpad, das vom 2026-11-26 an über einen zweiten Modulations-Mixer die Raum-Plätze steuern sollte. Die Ziele und was dafür fehlt: `zaehlen\wwww-performance\mix\README.md`, P34. | 2026-12-09 |
+| Ein Raum-Platz, vier Stimmen | Saxophon, Yoga, Peter und der Rückweg aus dem Rack wandern in einem Raum-Platz, jede mit eigener Bahn und vier Reglern: Pegel, Bahn, Tempo, Weite. Yoga und Peter gehen je als eine Stimme hinein. Der Geist bleibt fest auf OUT 4. Statt der drei Raum-Plätze aus den Baustufen. Der Bau: `zaehlen\max-bausteine\raum\README.md`, P4, gebaut am 2026-12-10 als `raum4`. | 2026-12-09 |
+| Ein Raum „stereo“ | Für einen Ort mit zwei Lautsprechern: Genelec 1 links auf OUT 1, Genelec 3 rechts auf OUT 3. Fehlt einer Stimme die Heimat, steht sie in der Mitte. Der Geist auf OUT 4 geht zur Hälfte auf beide; das sagt `umlenken` im Eintrag des Raums. Jede Bahn wird dort eine Bewegung zwischen links und rechts. | 2026-12-10 |
 
 ## Bestätigt am 2026-11-14
 
@@ -77,6 +79,8 @@ Kapitel 5 sagt: Bewegung erzeugen ist nicht Bewegung rendern. Daraus folgen fün
 **Spätere Erweiterungen**, im Spec vorgemerkt, nicht in den ersten Stufen: Timbre-Spatialisation nach Normandeau (Bänder auf verschiedene Lautsprecher, 17.3), granulare Spatialisation (6), Feedback- und Delay-Netze zwischen den Lautsprechern (18.2).
 
 ### Raum-Plätze
+
+**Seit 2026-12-09 ersetzt:** ein Platz mit vier Stimmen, siehe „Ein Raum-Platz, vier Stimmen“ oben. Was folgt, ist der Plan vom 2026-11-14.
 
 Ein Platz pro Spieler, je zwei Stimmen. Sie laden alle dasselbe Modul `raum`, das Preset im Feld sagt, welche Stimmen es sind.
 
@@ -158,7 +162,7 @@ Nach jeder Stufe zeigt die Wache die Rechenlast. Drei Raum-Plätze mit sechs `ge
 - **Die Maße des ersten Raums.** Bis sie gemessen sind, rechnet der Panner mit dem Beispiel aus „Die Räume“.
 - **Welche Bahnen auf Regler 2 liegen**, und in welcher Reihenfolge. Vorschlag von Claude, gebaut am 2026-11-30, nicht entschieden: alle elf in Stufen, von ruhig nach wild (steht, Pendel, Kreis, Ellipse, Spirale, Lissajous, Punkte, Zufallsweg, 1/f, Lorenz, LFO). Die Liste im Feld steht noch aus. Dazu die Form: Jede Bahn beginnt an der Heimat und bleibt im Raum, Weite reicht bis zum fernsten Lautsprecher (`max-bausteine\raum\README.md`, „Stufe 2“).
 - **Ob die Bewegungen aus „Die Stimmen im Raum“ als Presets mitkommen**, etwa Peter 2 mit Sprüngen am Anschlag, Yoga 1 langsam über 16 s mit Zittern.
-- **Welcher Wert des Lightpads welchen Regler stellt**, je Preset. Entschieden wird nach Stufe 5, wenn alle Regler des Moduls `raum` gebaut sind. Vorher müssen die Namen der Ziele des Modulations-Mixers aus `modulation.js` nach `modulation.json`, sonst gibt es keinen zweiten mit eigenen Zielen.
+- **Was die vierte Zeile der EC4-Gruppe stellt.** Vorschlag von Claude am 2026-12-09: Bahn, Tempo, Weite und Zittern aller Raum-Stimmen zugleich.
 
 ## Was `setup.md` dafür geändert hat
 

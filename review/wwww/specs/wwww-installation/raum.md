@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, raum, aufbau]
 created: 2026-11-02
 topic: 'Wie wwww ohne eigenen Raum auskommt -- der Raum entsteht durch Verhalten, drei Aufstellungen passen sich der zugewiesenen Flaeche an, Klang und Bild bleiben begrenzt'
-verification: 'Entscheidungen vom Nutzer am 2026-11-02, nach der Kritik des Professors vom Review. Masse der Aufstellungen aus aufbau.json. Preise und Akustik sind Schaetzungen von Claude aus dem Gedaechtnis, nichts gemessen, nichts gebaut. Die Bild-Prototypen werden in den kommenden Tagen getestet.'
+verification: 'Entscheidungen vom Nutzer am 2026-11-02, nach der Kritik des Professors vom Review. Masse der Aufstellungen aus aufbau.json. Preise und Akustik sind Schaetzungen von Claude aus dem Gedaechtnis, nichts gemessen, nichts gebaut. Die Bild-Prototypen werden in den kommenden Tagen getestet. Der Klang aus den Genelec ohne Klangdusche und Koerperschall vom Nutzer am 2026-12-10.'
 ---
 
 # Raum — der Raum entsteht durch Verhalten
@@ -77,6 +77,8 @@ Wie eine Kachel gewebt und mit der [[Pfaff FreeStyle 1522]] genäht wird, steht 
 
 ## Die Abgrenzung des Klangs
 
+**Entschieden am 2026-12-10, vom Nutzer: Der Klang kommt aus den vier Genelec. Von den drei Wegen bleiben nur die Big-Bag-Wände.** Klangdusche und Körperschall sind verworfen, der Test für 15 € entfällt. Die Tabelle bleibt als Begründung stehen.
+
 Der Klang ist grundlegend entgrenzend. Die drei Wege lassen sich verbinden. Die Preise sind Richtwerte aus dem Gedächtnis.
 
 | Weg | Stärke | Nachteil | Was es braucht |
@@ -87,9 +89,7 @@ Der Klang ist grundlegend entgrenzend. Die drei Wege lassen sich verbinden. Die 
 
 **Klangdusche und Körperschall ergänzen sich:** Die Exciter tragen die Tiefen, die Dusche die Höhen.
 
-**Erster Test für etwa 15 €:** ein Exciter, eine PAM8403-Platine und eine Baumscheibe an einem Ausgang des Audient.
-
-Verworfen: Rahmen mit Absorbern. Sie schlucken den Nachhall innen, sperren den Klang nach außen aber kaum.
+Verworfen: Rahmen mit Absorbern. Sie schlucken den Nachhall innen, sperren den Klang nach außen aber kaum. Verworfen am 2026-12-10: Klangdusche und Körperschall, und mit ihnen der erste Test für etwa 15 € (ein Exciter, eine PAM8403-Platine und eine Baumscheibe an einem Ausgang des Audient).
 
 ## Die Abgrenzung des Bilds
 
@@ -118,7 +118,6 @@ Empfehlung von Claude, vom Nutzer in der Change-Liste am 2026-11-02 bestätigt.
 ## Was offen ist
 
 - Füllung der Big Bags, hoch oder quer.
-- Welcher Weg den Klang begrenzt: Testen mit dem 15-€-Aufbau.
 - Welcher Bild-Prototyp trägt.
 - Die Kabelwege in den drei Plänen, sie sind noch gerade Linien.
 - Wo die verbundenen LEDs L1 liegen: Die Big Bags stehen nicht mehr nebeneinander. Heute liegen sie auf der Insel in der Ecke zwischen zwei Bags, in Bahn und Ecke bei einem Bag.

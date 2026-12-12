@@ -47,7 +47,7 @@ Eine spiegelnde Kugel, die schnell durch die ganze Welt fliegt und klingt, wenn 
 | Teil | Festgelegt |
 |---|---|
 | **Bahn** | Eine geschlossene Kurve durch die 12 Punkte. Wo er ist, hängt nur von der Uhrzeit ab, also sehen ihn alle Handys am selben Ort. |
-| **Bewegung** | Sprünge mit kurzem Verweilen. Nur im Flug zwischen zwei Halten weicht er aus, wenn man nah kommt, und nur auf dem eigenen Handy, als kleiner Versatz von der gemeinsamen Kurve. Beim Verweilen lässt er Nähe zu. |
+| **Bewegung** | Sprünge mit kurzem Verweilen. Nur im Flug zwischen zwei Halten weicht er aus, wenn man nah kommt, und nur auf dem eigenen Handy, als kleiner Versatz von der gemeinsamen Kurve. Beim Verweilen lässt er Nähe zu. Jede Runde ist anders: Die Abschnitte dauern ungleich lang, durch manche Punkte fliegt er ohne Halt, und im Flug schlägt er Haken im Zickzack. Alles das hängt nur von der Uhrzeit ab, gilt also auf allen Handys gleich (Nutzer, 2026-12-10). |
 | **Spiegel** | Bei jedem Halt nimmt eine Kamera an seinem Ort ein Rundumbild von etwa 128 px auf. Im Flug bleibt es stehen. **Der Spiegel zeigt keinen Nebel**: Der Schnatz zeigt die fernen Arbeiten klar, die man selbst nur verschleiert sieht. |
 | **Treffer** | Ein Tap zählt bis etwa 44 px neben ihm, jederzeit, auch im Flug. Am PC: Klick auf die Bildmitte oder `T`, in Version 2 trifft `T` ohne Zielen. Die Einzelheiten stehen in `steuerung.md`. |
 | **Bewegung reduzieren** | Er fliegt langsamer und verweilt länger. |
@@ -230,7 +230,7 @@ Vom Nutzer am 2026-11-26: „wie beim bewegen das aliasing kommt, ist es beim st
 
 - **W1 · Für die Installation:** was der Bildschirm V4 vom Schnatz und von den Mikroräumen zeigt, und welche Schnitte zu Schnatz, Ebene und Mikroraum gehören (`schnitte.md`).
 - **W2 · Später vielleicht:** ein farbiger Hof um jede Arbeit, in ihrer Hauptfarbe. Als Hinweis auf Mikroräume ein leiser Ton im Wind beim Vorbeifliegen (Helmholtz-Resonanz) oder frühe Reflexionen nahe der Stelle. Die stehende Lemniskatenfläche als Schacht des Aufstiegs.
-- **W3 · Vorerst nicht ausprobieren:** der Friedhof der Formen im Nebel, der zähe Zwischenraum.
+- **W3 · Vorerst nicht ausprobieren:** der Friedhof der Formen im Nebel, der zähe Zwischenraum. Für eine Form darin ist die Rolle schon entschieden (Nutzer, 2026-12-10): die Parametrische Fläche der Tanz-Lampe in `specs\wwww-handy\raw\formenfriedhof\`: In die Welt kommt die ganze Form mit vier Blättern, Objekt `Cube.001` in `tanz-lampe.blend`. `tanz-lampe.jpg` zeigt nur ihre Hälfte, Objekt `Cube.004`. `tanz-lampe.maxpat` hält die Gleichung als Text. Die Lampe wurde nie gebaut. Ihre Form ist deshalb als einzige nie fest geworden. Sie wird live aus ihrer Gleichung gerechnet, ihre Werte wandern langsam, und der Besucher verschiebt sie durch Nähe, Blickrichtung oder Fluggeschwindigkeit. Die anderen Formen liegen still. Ein Negativ aus der Tiefziehform gibt es nicht.
 - **W4 · Erst ein Lauf zeigt:** ob die tiefsten Stellen der Tiefenkarte sinnvolle Räume sind, ob das Flimmern unter die Blitz-Grenze fällt.
 - **W5 · Die OpenUtau-Samples** gibt es noch nicht. Singen lässt sie der Baustein `gesang` in `zaehlen\max-bausteine\gesang\`, seit dem 30.11.2026 mit einem Regler pro Regel der Umschrift.
 - **W6 · Welche Stimmen** den ganzen Text singen, ist nicht entschieden.

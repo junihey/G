@@ -48,7 +48,7 @@ Stand 2026-11-11. **Gebaut sind der Baustein `platz` und der Patch für die erst
 | `Desktop\fm pd\phasedistortion\rwle3._casio_cz.maxpat` | Morph und Spread der Phase Distortion. |
 | `zaehlen\max-bausteine\a-196\`, darin `a196_test.maxpat` | Die PLL im Rack-Patch und der Chor aus 8 verstimmten PLLs. |
 | `zaehlen\max-bausteine\rung-divisions\` | Das Gate nach Tonhöhe und der langsame Takt. |
-| `zaehlen\max-bausteine\digital-twins\` | Die Twins von EC4 und Lightpad. |
+| `zaehlen\max-bausteine\digital-twins\` | Der Twin des EC4. Den des Lightpads nahm die Performance bis zum 2026-12-09. |
 | `specs\wwww-main\raw\---20260815 mathematische Ideen.md` | Die harmonische Spiegelung und die Lemniskate des Doppelgängers. |
 | `specs\wwww-performance\raw\Räumlicher Klang - Stereo und Mehrkanal.md` | Die Verfahren im Raum, ausgeführt in `raum.md`. |
 
@@ -78,8 +78,8 @@ Stand 2026-11-11. **Gebaut sind der Baustein `platz` und der Patch für die erst
 | Patches | `rung-divisions`, `a-196` (oder im Rack gesteckt), ein bis zwei Controller aus `digital-twins`, `platz-test`. | 2026-11-04 |
 | Formanten | Zwei Regler auf dem Saxophon: Die Bandbreite wird schmaler, und die Vokale rücken zur Mitte. | 2026-11-10 |
 | Grundstruktur | `platz-test` ist die Grundstruktur aller Teile: Analyse von Peter und Yoga für den Geist, Rack-Patch, Panner und Mixer. Jeder Teil ist ein Platz, der sein Modul zur Laufzeit lädt. So bleibt der Performance-Patch maximal modular. Ein Platz ist ein `mcs.poly~` mit einem Kabel hinein und einem heraus, beide immer 8 Signale breit. Ein Modul nutzt davon, was es braucht, der Rest bleibt still. Ein Wechsel lädt das neue Modul in einen zweiten, parallelen Platz und blendet vom alten hinüber, wie in `platz-test`. | 2026-11-10 |
-| Controller | EC4 und Lightpad hängen beide am Mix-Patch. Bis zum 2026-11-26 hing das Lightpad am Rack-Patch. Das Lightpad steuert die Raum-Plätze über einen eigenen Modulations-Mixer, siehe `raum.md`, Zeile „Lightpad“. Der Rack-Patch hat keinen Controller: Er setzt auf Toggles, Bangs und tc.preset, mehr als auf Drehregler, die man im Stück zieht. Ein Preset im Mix-Patch ruft per UDP das passende Preset im Rack-Patch mit ab. Die Nummer des Rack-Presets ist dabei ein eigener Wert im Mix-Preset, nicht dieselbe Nummer. So kann derselbe Zustand des Rack-Patches in mehreren Mix-Presets wiederkehren. Beide Patches bleiben klar getrennt. Das PC12 spielt nicht mit, nach der Regel in `katalog\capabilities\MIDI-Steuerung.md`: Mit Eurorack oder anderen Rack-Geräten spielen EC4 und Lightpad. | 2026-11-26 |
-| Regler eines Platzes | Jeder Platz hat einen Pegel und Platz-Regler 1 bis 16, so viele wie Encoder in einer Gruppe des EC4. Das geladene Modul legt fest, ob ein Platz-Regler einen einzelnen Parameter stellt oder als Makro mehrere mit eigenen Kurven. Auf einen Platz-Regler kommt, was man während des Stücks dreht. Was man nur vorher einstellt, bleibt im Bedienfeld. Seit dem 2026-11-22 tragen die Platz-Regler den Namen ihres Parameters, im Raster 4 × 4 wie am EC4, und das Bedienfeld zeigt nur, was kein Platz-Regler ist. EC4 und Lightpad sprechen nur Plätze an. Makros über mehrere Plätze baut das EC4 mit seinem Twin. | 2026-11-10 |
+| Controller | Das EC4 hängt am Mix-Patch. Eine seiner Gruppen spielen die drei Spieler gemeinsam, siehe `raum.md`, Zeile „EC4-Gruppe der Spieler“. Das Lightpad hing bis zum 2026-11-26 am Rack-Patch, danach am Mix-Patch, und fiel am 2026-12-09 weg. Der Rack-Patch hat keinen Controller: Er setzt auf Toggles, Bangs und tc.preset, mehr als auf Drehregler, die man im Stück zieht. Ein Preset im Mix-Patch ruft per UDP das passende Preset im Rack-Patch mit ab. Die Nummer des Rack-Presets ist dabei ein eigener Wert im Mix-Preset, nicht dieselbe Nummer. So kann derselbe Zustand des Rack-Patches in mehreren Mix-Presets wiederkehren. Beide Patches bleiben klar getrennt. Das PC12 spielt nicht mit, nach der Regel in `katalog\capabilities\MIDI-Steuerung.md`: Mit Eurorack oder anderen Rack-Geräten spielt das EC4. | 2026-12-09 |
+| Regler eines Platzes | Jeder Platz hat einen Pegel und Platz-Regler 1 bis 16, so viele wie Encoder in einer Gruppe des EC4. Das geladene Modul legt fest, ob ein Platz-Regler einen einzelnen Parameter stellt oder als Makro mehrere mit eigenen Kurven. Auf einen Platz-Regler kommt, was man während des Stücks dreht. Was man nur vorher einstellt, bleibt im Bedienfeld. Seit dem 2026-11-22 tragen die Platz-Regler den Namen ihres Parameters, im Raster 4 × 4 wie am EC4, und das Bedienfeld zeigt nur, was kein Platz-Regler ist. Das EC4 spricht nur Plätze an. Makros über mehrere Plätze baut das EC4 mit seinem Twin. | 2026-11-10 |
 | Merkmale | Im Patch nur FluCoMa-Objekte, kein Data Knot. Eine Steuerung heißt nach ihrem Merkmal, also „Centroid“, nicht „Helligkeit“. Die Übersicht steht unter „Die Merkmale“. | 2026-11-10 |
 | Modulation | Den Grundwert eines Platz-Reglers stellt das EC4. Merkmale laufen als Signale, normalisiert auf 0 bis 1, durch einen festen Modulations-Mixer und verschieben den Grundwert: wirksam ist Grundwert plus Tiefe mal Merkmal, begrenzt auf 0 bis 1. Regler und EC4 zeigen nur den Grundwert. | 2026-11-10 |
 | Mixer als Raster | Beide Mixer sind Raster aus `matrixctrl`, jede Zelle ein Drehregler. Der Audio-Mixer zeigt im Bedienfeld seines Moduls Eingänge mal Ausgänge, die Zelle ist der Pegel dieses Wegs. Der Modulations-Mixer zeigt einen Ziel-Platz auf einmal, gewählt oben: Merkmale aller Stimmen mal dessen 16 Platz-Regler, die Zelle ist die Tiefe. Später kommt „Lernen“ wie beim Makro am EC4 dazu. | 2026-11-10 |
@@ -320,7 +320,7 @@ Max spricht pro Instanz nur ein Interface an, und Steuerspannung ins Rack kann n
 | Exciter | Mix-Patch, Hochpass mit `tanh` wie in `artefakte.md` |
 | Vocoder mit Sägezahn-Träger | Rack-Patch, die Anreicherung ist der Träger |
 | Unison | Chor aus 8 PLLs, jede mit eigener Anreicherung |
-| Morphing über Zeit | Offen seit dem 2026-11-26, das Lightpad hängt am Mix-Patch. Möglich wäre ein Klick, der in fester Zeit zum nächsten Preset blendet. |
+| Morphing über Zeit | Offen seit dem 2026-11-26. Möglich wäre ein Klick, der in fester Zeit zum nächsten Preset blendet. |
 | Bitcrusher | siehe Artefakte, unten |
 | Ringmodulation | Mit der Anreicherung in `gen~`. Der Ming Rod ist ein Ringmodulator, im Rack hat Splice seinen Platz. |
 | Resonator mit Feedback | Vorerst draußen. Das Disting hätte ihn, ist seit dem 2026-11-21 aber nicht mehr dabei. |
@@ -441,15 +441,14 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 - **Bei gehaltenem G, A oder H, notiert,** ist die rechte Hand frei, solange der Gurt das Instrument trägt. Das reicht für einen Griff.
 - **Das Mikrofon steht am Rack**, damit zwischen Blasen und Drehen kein Schritt liegt.
 
-**Controller, beide am Mix-Patch,** seit dem 2026-11-26. Unter Windows kann ein MIDI-Port vermutlich nur von einer Max-Instanz geöffnet werden. Hängen beide Controller am selben Patch, stellt sich die Frage nicht.
+**Der Controller am Mix-Patch,** seit dem 2026-11-26, seit dem 2026-12-09 nur noch das EC4. Unter Windows kann ein MIDI-Port vermutlich nur von einer Max-Instanz geöffnet werden. Hängt der Controller an einem Patch, stellt sich die Frage nicht.
 
 | Controller | Patch | Wofür | Warum dieser |
 |---|---|---|---|
-| Faderfox EC4 | Mix-Patch | Pegel und Platz-Regler der Plätze, Makros über mehrere Plätze, Looper. Die Gruppen 9 bis 16 sind frei. | Die Regel für Arbeit mit Rack-Geräten. Makros, Morph und Looper sind am Gerät getestet. |
-| ROLI Lightpad | Mix-Patch | Die Raum-Plätze, über einen eigenen Modulations-Mixer, siehe `raum.md`, Zeile „Lightpad“ | Ein gemeinsamer Controller für alle drei Spieler. Eine Hand reicht, und beim Loslassen bleibt die letzte Stelle stehen. |
+| Faderfox EC4 | Mix-Patch | Pegel und Platz-Regler der Plätze, Makros über mehrere Plätze, Looper. Gruppe 9 spielen die drei Spieler gemeinsam, siehe `raum.md`, Zeile „EC4-Gruppe der Spieler“. Die Gruppen 10 bis 16 sind frei. | Die Regel für Arbeit mit Rack-Geräten. Makros, Morph und Looper sind am Gerät getestet. |
 | keiner | Rack-Patch | Toggles, Bangs und tc.preset mit der Maus. Sein Preset kommt per UDP vom Mix-Patch. | Eine klare Trennung: Kein Controller wechselt zwischen den Instanzen. |
 
-Die Twins laufen als `bpatcher`, `zaehlen\max-bausteine\digital-twins\max` muss im Suchpfad stehen, die Namen stehen im Mix-Patch in `ec4.ziele.csv` und `lightpad.ziele.csv`. Ziele sind immer Plätze, nie die Module darin. Das NMSVE bleibt Ersatz.
+Die Twins laufen als `bpatcher`, `zaehlen\max-bausteine\digital-twins\max` muss im Suchpfad stehen, die Namen stehen im Mix-Patch in `ec4.ziele.csv`. Ziele sind immer Plätze, nie die Module darin. Das NMSVE bleibt Ersatz.
 
 **Das EC4 spricht Plätze an.** Was beim PC12 in festen Reihen lag, liegt jetzt auf Platz-Reglern: der Anteil an der Analyse auf den Analyse-Plätzen, Hall und Bewegung auf ihren eigenen Plätzen, der Pegel an jedem Platz. Wie die 16 Encoder und die Gruppen des EC4 auf die Plätze verteilt werden, ist offen. Gruppe 3 ist schon belegt, mit Morph, Streuen, Makros und Preset-Abruf.
 
