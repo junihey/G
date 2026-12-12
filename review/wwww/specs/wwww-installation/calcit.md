@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, calcit, licht, doppelgaenger]
 created: 2026-12-10
 topic: 'Neun Steine aus doppelbrechendem Islandspat liegen ueber Text und werden von unten beleuchtet -- acht dreht der Besucher von Hand ueber dem Wort "drehen", unter dem neunten, festen Stein dreht eine Maschine das Wort "ich"; nur dort liegt eine Polfolie'
-verification: 'Die Steine hat der Nutzer bestellt, Stand 2026-12-10; einige sind nicht klar. Text ueber Licht, die Woerter "drehen" und "ich", die Aufteilung zwischen Mensch und Maschine vom Nutzer im Gespraech am 2026-12-10, die Mechanik und die Begruendung von Claude vorgeschlagen und vom Nutzer angenommen. Polieren, Optik, Versatz und Preise von Claude aus dem Gedaechtnis, nichts gemessen. Der Tisch von 30 cm Hoehe vom Nutzer am 2026-12-10. Polfolie nur unter dem "ich", von Claude vorgeschlagen und vom Nutzer am 2026-12-12 festgelegt, vorher unter allen Steinen; Text unter der Polfolie von Claude am 2026-12-12, nicht getestet; Grundflaeche 50 x 50 cm und 12 V statt USB am selben Tag von Claude gerechnet. Nichts gebaut, nichts gesehen.'
+verification: 'Die Steine hat der Nutzer bestellt, Stand 2026-12-10; einige sind nicht klar. Text ueber Licht, die Woerter "drehen" und "ich", die Aufteilung zwischen Mensch und Maschine vom Nutzer im Gespraech am 2026-12-10, die Mechanik und die Begruendung von Claude vorgeschlagen und vom Nutzer angenommen. Polieren, Optik, Versatz und Preise von Claude aus dem Gedaechtnis, nichts gemessen. Der Tisch von 30 cm Hoehe vom Nutzer am 2026-12-10. Polfolie nur unter dem "ich", von Claude vorgeschlagen und vom Nutzer am 2026-12-12 festgelegt, vorher unter allen Steinen; Text unter der Polfolie von Claude am 2026-12-12, nicht getestet; Grundflaeche 50 x 50 cm und 12 V statt USB am selben Tag von Claude gerechnet. Steine hoechstens 5 cm, Loecher hoechstens 10 cm vom Nutzer am 2026-12-12; Stege und Drehzahl danach von Claude neu gerechnet. Nichts gebaut, nichts gesehen.'
 updated: 2026-12-12
 ---
 
@@ -97,7 +97,7 @@ Der neunte Stein zeigt deshalb allein die Schritte aus `konzept.md`. Die Stellun
 
 ## 4 · Der Lichtkasten
 
-**Der Tisch ist 30 cm hoch und 50 × 50 cm groß,** festgelegt am 2026-12-10. Er besteht aus einem Sockel aus Sperrholz, 25 cm hoch, und darauf dem Lichtkasten, 5 cm hoch. Man kniet davor. Die 50 cm folgen aus dem Raster: drei Löcher von etwa 12 cm und vier Stege von 3 cm.
+**Der Tisch ist 30 cm hoch und 50 × 50 cm groß,** festgelegt am 2026-12-10. Er besteht aus einem Sockel aus Sperrholz, 25 cm hoch, und darauf dem Lichtkasten, 5 cm hoch. Man kniet davor. Die 50 cm folgen aus dem Raster: drei Löcher von 10 cm und vier Stege von 5 cm.
 
 1. **Kasten:** vier Leisten 20 × 50 mm auf dem Deckel des Sockels, 5 cm tief. Der Deckel ist der Boden des Kastens. Ihn weiß streichen.
 2. **Licht:** LED-Streifen mit 12 V, 60 LEDs pro Meter, Neutralweiß (4000 K). 10 Reihen zu 46 cm, alle 5 cm eine, zusammen 4,6 m. Dazu ein Netzteil 12 V, 3 A. **Nicht 5 V über USB:** Der Streifen braucht gerechnet über 20 W, mehr als ein USB-Ladegerät liefert.
@@ -121,7 +121,7 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der ei
 - **„Das Ich setzt sich in jedem Moment neu.“** Ein langsam drehendes „ich“ steht nie zweimal gleich da.
 - **Eine Lesart von Claude, nicht ins Konzept übernommen:** Bewegt eine Maschine das Ich, ist das ahrimanisch: das Mechanische, das Gewordene. Das passt zum Doppelgänger, der hinterher läuft, und bleibt eine Frage an den Betrachter statt einer Behauptung.
 
-**Der Nachteil:** Ein drehendes Wort kann wie ein Drehteller im Schaufenster aussehen. Die Geschwindigkeit entscheidet das. Bei etwa 0,7 Umdrehungen pro Minute sieht man die Bewegung kaum, nur dass sich etwas geändert hat.
+**Der Nachteil:** Ein drehendes Wort kann wie ein Drehteller im Schaufenster aussehen. Die Geschwindigkeit entscheidet das. Bei etwa 0,8 Umdrehungen pro Minute sieht man die Bewegung kaum, nur dass sich etwas geändert hat.
 
 ## 6 · Die Mechanik
 
@@ -136,7 +136,7 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der ei
 | Text | Folie mit „drehen“, fest | Folie mit „ich“, auf der drehenden Scheibe |
 | Polfolie | keine | linear, auf der Textfolie, dreht sich mit |
 | Glasplatte, 3 mm | schützt den Text, auf ihr gleiten die Scheiben | trägt den Stein |
-| Lochplatte, etwa 5 mm | neun runde Löcher, schwarz gestrichen | dasselbe Loch |
+| Lochplatte, etwa 5 mm | neun runde Löcher, höchstens 10 cm, schwarz gestrichen | dasselbe Loch |
 | Stein | auf einer runden Acrylscheibe, lose im Loch | auf einer Scheibe, fest geklebt |
 
 **Von Hand, die acht Steine:** Jeder Stein klebt mit einem Tropfen UV-Kleber auf einer runden, klaren Acrylscheibe von etwa 8 mm. Die Scheibe liegt lose im Loch der Lochplatte, das sie an ihrem Platz hält. Ein Lager braucht es nicht. Die Scheibe ist dicker als die Lochplatte, ihr Rand ragt heraus, und die Besucher drehen an ihm. So bleibt der Stein ohne Kratzer und Fingerabdrücke, und niemand nimmt ihn mit. Der UV-Kleber füllt dabei die Kratzer der Unterseite. Danach lässt sich der Stein kaum noch von der Scheibe lösen.
@@ -144,24 +144,25 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der ei
 **Mit Motor, das „ich“:** Der neunte Stein sitzt auf derselben Scheibe wie die anderen und sieht aus wie sie, aber sie ist auf die Glasplatte geklebt. Unter der Glasplatte, im Lichtkasten, liegt eine zweite runde Scheibe aus klarem Acryl. Auf ihr liegt die Folie mit „ich“ und darüber die Polfolie. Ein Getriebemotor N20 mit 10 Umdrehungen pro Minute sitzt daneben im Kasten, ein Gummirad an seiner Achse drückt seitlich an den Rand der Scheibe.
 
 - **Die Polfolie dreht sich mit.** Wie hell jedes Bild ist, hängt vom Winkel zwischen Polfolie und Stein ab. Bliebe sie liegen, verschwände nie ein Bild.
-- **Die Geschwindigkeit:** Das Rad hat 1 cm Durchmesser, die Scheibe etwa 12 cm. Die Scheibe dreht sich zwölfmal langsamer als der Motor. An 5 V läuft er etwas langsamer als angegeben, die Scheibe also etwa 0,7-mal pro Minute. Etwa alle 20 s verschwindet eines der beiden Bilder.
+- **Die Geschwindigkeit:** Das Rad hat 1 cm Durchmesser, die Scheibe 10 cm. Die Scheibe dreht sich zehnmal langsamer als der Motor. An 5 V läuft er etwas langsamer als angegeben, die Scheibe also etwa 0,8-mal pro Minute. Etwa alle 18 s verschwindet eines der beiden Bilder.
 - **Der Strom:** Der Motor hängt direkt an einem USB-Ladegerät, ohne Mikrocontroller.
 
 **Teile**, Preise sind Richtwerte aus dem Gedächtnis. Die ganze Liste mit Mengen, auch für Sockel und Lichtkasten, steht in `zaehlen\wwww-ausstellung\EINKAUF.md`, Abschnitt „Calcit-Tisch“.
 
 | Teil | Preis |
 |---|---|
-| Lochsägen-Satz für die Bohrmaschine, bis Ø 127 mm | etwa 15 € |
+| Lochsäge für die Bohrmaschine, bis Ø 100 mm | etwa 15 € |
 | 10 runde Acrylscheiben, online auf Maß zugeschnitten | je 2 bis 3 € |
 | Glasplatte 3 mm, im Baumarkt zugeschnitten | etwa 10 € |
 | N20-Getriebemotor, Gummirad, USB-Kabel | etwa 5 € |
 | UV-Kleber für Glas | etwa 8 € |
-| Polfolie, linear, 1 Stück ab 13 × 13 cm | etwa 10 € |
+| Polfolie, linear, 1 Stück 10 × 10 cm | 10 € |
 
 ## Was offen ist
 
-- **Dicke und Größe der Steine.** Die Dicke bestimmt den Versatz und damit die Schriftgröße. Die Größe bestimmt die Löcher: etwa 2 cm größer als der Stein. Unter 8 cm Stein reichen Scheiben von 10 cm.
-- **Die Geschwindigkeit des „ich“.** Ob 0,7 Umdrehungen pro Minute ruhig genug wirken, zeigt erst der Versuch.
+- **Die Dicke der Steine.** Sie bestimmt den Versatz und damit die Schriftgröße. Die Größe steht fest: Die Steine messen höchstens 5 cm, die Löcher höchstens 10 cm, festgelegt am 2026-12-12.
+- **Wie groß die Löcher genau werden.** Bei 10 cm ist das Loch so groß wie die Scheibe mit dem „ich“, und wer schräg schaut, sieht ihren Rand. Bei 8 cm bleibt er verdeckt, und um den Stein ist noch genug Text zu sehen.
+- **Die Geschwindigkeit des „ich“.** Ob 0,8 Umdrehungen pro Minute ruhig genug wirken, zeigt erst der Versuch.
 - **Ob Glas und Acryl das Verschwinden stören.** Beide liegen zwischen Polfolie und Stein. Spannungen im Material, etwa in gehärtetem Glas (ESG), drehen die Polarisation. Vor dem Kleben einmal die Schichten aufeinanderlegen und prüfen, ob ein Bild ganz verschwindet.
 - **Ob das „ich“ zu dunkel ist.** Die Polfolie schluckt mehr als die Hälfte des Lichts, und das Feld um den neunten Stein ist deshalb dunkler als die anderen acht.
 - **Wo der Tisch steht.** Danach kommt er als Element in `aufbau.json`.
