@@ -149,7 +149,7 @@
 		{
 			"id": "kopf",
 			"type": "text",
-			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 11.12. · **bild-schleife** · katalog: Das Datenblatt von bildfolge.werkzeug und der neue Ort der Uebersicht in der Spec\n2. 11.12. · **max-bausteine/vektorfiguren** · vektorfiguren: Geordnet nach P11 -- layout.py findet keinen Befund mehr\n3. 11.12. · **max-bausteine/tiefe** · tiefe: Geordnet nach P11 -- layout.py findet keinen Befund mehr\n4. 10.12. · **raum der Performance** · wwww-performance: Ein Raum-Platz traegt alle vier Stimmen -- und stereo legt den Geist auf beide Seiten\n5. 10.12. · **Der Raum** · wwww-installation: Der Klang bleibt bei den Genelec, der Calcit-Tisch ist 30 cm hoch und leuchtet mit 12 V\n6. 10.12. · **raum** · wwww-installation: Der Klang bleibt bei den Genelec, der Calcit-Tisch ist 30 cm hoch und leuchtet mit 12 V\n7. 10.12. · **calcit** · wwww-installation: Der Klang bleibt bei den Genelec, der Calcit-Tisch ist 30 cm hoch und leuchtet mit 12 V\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
+			"text": "> [!info] So liest du jede Karte\n> Ganz oben steht ein blauer Kasten **„Im Raum“**. Er nennt die Elemente der Karte, etwa „**R1** Installationsrechner · **M2** Besucher mit ihren Handys“. Die Kürzel stehen auf der Karte vom Raum und in der Legende darunter.\n> Vermutungen stehen unter **„vermutet“**.\n> **„Bezug“** nennt Karten, die zusammengehören: → zeigt zu einer anderen Karte, ← kommt von ihr. Ein „?“ ist eine Vermutung, in den Specs noch nicht beschrieben.\n\n# Legende\n\n- **Karten mit Farbe** sind Prototypen aus `zaehlen`, mit Frage, Stand und Start.\n- **Karten ohne Farbe** zeigen eine Spec, meist ihren Blick: den Kasten mit Kurzfassung und Diagramm.\n- **Rote Kästen** sind Fragen an dich.\n- **Die Motive** stehen in der Gruppe „Konzept“. Jede Karte nennt ihre im blauen Kasten, „klingt an“ ist eine Lesart, nicht festgelegt.\n- **Eine pinke Marke** oben rechts heißt: Die Quelle dieser Karte gehört zu den 7 zuletzt geänderten.\n\n**Zuletzt geändert**\n1. 11.12. · **zahlen** · wwww-main: Die Zahlenraeume sind Projektionen derselben Bewegung -- jede Stelle sieht sie durch einen eigenen Raum\n2. 11.12. · **bild-schleife** · katalog: Das Datenblatt von bildfolge.werkzeug und der neue Ort der Uebersicht in der Spec\n3. 11.12. · **max-bausteine/vektorfiguren** · vektorfiguren: Geordnet nach P11 -- layout.py findet keinen Befund mehr\n4. 11.12. · **max-bausteine/tiefe** · tiefe: Geordnet nach P11 -- layout.py findet keinen Befund mehr\n5. 10.12. · **raum der Performance** · wwww-performance: Ein Raum-Platz traegt alle vier Stimmen -- und stereo legt den Geist auf beide Seiten\n6. 10.12. · **Der Raum** · wwww-installation: Der Klang bleibt bei den Genelec, der Calcit-Tisch ist 30 cm hoch und leuchtet mit 12 V\n7. 10.12. · **raum** · wwww-installation: Der Klang bleibt bei den Genelec, der Calcit-Tisch ist 30 cm hoch und leuchtet mit 12 V\n\n**Aufbau:** [Kuration](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-kuration.html) · [Technik](file:///C:/Users/nolte/Desktop/C/specs/wwww-installation/aufbau-technik.html) · [Generator](file:///C:/Users/nolte/Desktop/zaehlen/aufbau-generator/index.html)",
 			"x": -3755,
 			"y": -155,
 			"width": 1560,
@@ -577,6 +577,16 @@
 			"height": 1250
 		},
 		{
+			"id": "marke-zahlen",
+			"type": "text",
+			"text": "**geändert 11.12.**",
+			"x": 7505,
+			"y": -185,
+			"width": 280,
+			"height": 60,
+			"color": "#ff2d95"
+		},
+		{
 			"id": "marke-bild-schleife",
 			"type": "text",
 			"text": "**geändert 11.12.**",
@@ -632,16 +642,6 @@
 			"text": "**geändert 10.12.**",
 			"x": 305,
 			"y": 3565,
-			"width": 280,
-			"height": 60,
-			"color": "#ff2d95"
-		},
-		{
-			"id": "marke-calcit",
-			"type": "text",
-			"text": "**geändert 10.12.**",
-			"x": 305,
-			"y": 6399,
 			"width": 280,
 			"height": 60,
 			"color": "#ff2d95"
