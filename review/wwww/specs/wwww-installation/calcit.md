@@ -2,13 +2,13 @@
 tags: [spec, wwww-installation, calcit, licht, doppelgaenger]
 created: 2026-12-10
 topic: 'Neun Steine aus doppelbrechendem Islandspat liegen ueber Text und werden von unten beleuchtet -- acht dreht der Besucher von Hand ueber dem Wort "drehen", unter dem neunten, festen Stein dreht eine Maschine das Wort "ich"; nur dort liegt eine Polfolie'
-verification: 'Die Steine hat der Nutzer bestellt, Stand 2026-12-10; einige sind nicht klar. Text ueber Licht, die Woerter "drehen" und "ich", die Aufteilung zwischen Mensch und Maschine vom Nutzer im Gespraech am 2026-12-10, die Mechanik und die Begruendung von Claude vorgeschlagen und vom Nutzer angenommen. Polieren, Optik, Versatz und Preise von Claude aus dem Gedaechtnis, nichts gemessen. Der Tisch von 30 cm Hoehe vom Nutzer am 2026-12-10. Polfolie nur unter dem "ich", von Claude vorgeschlagen und vom Nutzer am 2026-12-12 festgelegt, vorher unter allen Steinen; Text unter der Polfolie von Claude am 2026-12-12, nicht getestet; Grundflaeche 50 x 50 cm und 12 V statt USB am selben Tag von Claude gerechnet. Steine hoechstens 5 cm, Loecher hoechstens 10 cm vom Nutzer am 2026-12-12; Stege und Drehzahl danach von Claude neu gerechnet. Nichts gebaut, nichts gesehen.'
-updated: 2026-12-12
+verification: 'Die Steine hat der Nutzer bestellt, Stand 2026-12-10; einige sind nicht klar. Text ueber Licht, die Woerter "drehen" und "ich", die Aufteilung zwischen Mensch und Maschine vom Nutzer im Gespraech am 2026-12-10, die Mechanik und die Begruendung von Claude vorgeschlagen und vom Nutzer angenommen. Polieren, Optik, Versatz und Preise von Claude aus dem Gedaechtnis, nichts gemessen. Der Tisch von 30 cm Hoehe vom Nutzer am 2026-12-10. Polfolie nur unter dem "ich", von Claude vorgeschlagen und vom Nutzer am 2026-12-12 festgelegt, vorher unter allen Steinen; Text unter der Polfolie von Claude am 2026-12-12, nicht getestet; Grundflaeche 50 x 50 cm und 12 V statt USB am selben Tag von Claude gerechnet. Steine hoechstens 5 cm, Loecher hoechstens 10 cm vom Nutzer am 2026-12-12; Stege und Drehzahl danach von Claude neu gerechnet. Zwischenlage, Motor unter der Opalplatte, Gleitband und die Hoehe der Seitenteile (223 statt 250 mm) von Claude am 2026-12-14 beim Zeichnen der Konstruktionsskizze vorgeschlagen und gerechnet, vom Nutzer am selben Tag angenommen. Nichts gebaut, nichts gesehen.'
+updated: 2026-12-14
 ---
 
 # Calcit — der Text, der sich doppelt
 
-Stand 2026-12-12. **Nichts davon ist gebaut.** Die neun Steine sind bestellt.
+Stand 2026-12-14. **Nichts davon ist gebaut.** Die neun Steine sind bestellt.
 
 > [!abstract] Der Mensch dreht die Steine, die Maschine dreht das Ich
 > Neun Steine aus Islandspat liegen über Text auf einem Lichtkasten. Jeder zeigt den Text doppelt, und das zweite Bild ist der Doppelgänger. Acht Steine drehen die Besucher von Hand, unter ihnen steht „drehen“. Der neunte liegt fest, und unter ihm dreht eine Maschine das Wort „ich“. Nur dort liegt eine Polfolie, und nur dort verschwindet abwechselnd eines der beiden Bilder.
@@ -29,7 +29,7 @@ Stand 2026-12-12. **Nichts davon ist gebaut.** Die neun Steine sind bestellt.
 
 **Was hier nicht steht:** wo der Tisch im Raum steht. Das wird erst in `aufbau.json` eingetragen, wenn es entschieden ist. Was der Doppelgänger in der Arbeit ist, steht in `specs\wwww-main\konzept.md`.
 
-**Verwandt:** `specs\wwww-main\konzept.md` (der Perspektivwechsel, die zwei Doppelgänger), `aufbau.json` (die Blätter „barfuß“ `O9` und „einlesen“ `O14`), `schnitte.md` (der Dropout).
+**Verwandt:** `specs\wwww-main\konzept.md` (der Perspektivwechsel, die zwei Doppelgänger), `aufbau.json` (die Blätter „barfuß“ `O9` und „einlesen“ `O14`), `schnitte.md` (der Dropout), die [Konstruktionsskizze](https://claude.ai/artifact/XUi3djTjYbsJsuM3r7gD45) vom 2026-12-14 (Draufsicht, Schnitt, Antrieb, Stückliste).
 
 ---
 
@@ -46,6 +46,7 @@ Stand 2026-12-12. **Nichts davon ist gebaut.** Die neun Steine sind bestellt.
 - **`konzept.md` kennt den Calcit nicht.** In der Tabelle „Durch jedes Medium“ zeigt die Zeile „Der Raum, physisch“ den Doppelgänger nur im Wackelbild `O18`.
 - **Der erste Vorschlag von Claude ließ den neunten Stein sich drehen**, über einem still liegenden „ich“. Damit hätte auch dort ein Stein die Sicht gedreht, und Mensch und Maschine hätten dasselbe getan.
 - **Die erste Fassung dieser Spec legte Polfolie unter alle neun Steine und den Text darüber.** So zeigten „drehen“ und „ich“ dasselbe Verschwinden. Und eine Druckerfolie aus PET ist selbst doppelbrechend: Zwischen Polfolie und Stein kann sie das Verschwinden stören.
+- **Die Fassung vom 2026-12-12 ließ offen, wo die drehende Scheibe liegt.** „Unter der Glasplatte, im Lichtkasten“ hieß: Das Glas läge auf ihr. Und sie rechnete Sockel 25 cm und Lichtkasten 5 cm zu 30 cm, ohne den Deckel und die Lagen darüber. Beides kam erst beim Zeichnen der Skizze heraus.
 
 ## 1 · Wo die Trübung sitzt
 
@@ -97,11 +98,13 @@ Der neunte Stein zeigt deshalb allein die Schritte aus `konzept.md`. Die Stellun
 
 ## 4 · Der Lichtkasten
 
-**Der Tisch ist 30 cm hoch und 50 × 50 cm groß,** festgelegt am 2026-12-10. Er besteht aus einem Sockel aus Sperrholz, 25 cm hoch, und darauf dem Lichtkasten, 5 cm hoch. Man kniet davor. Die 50 cm folgen aus dem Raster: drei Löcher von 10 cm und vier Stege von 5 cm.
+**Der Tisch ist 30 cm hoch und 50 × 50 cm groß,** festgelegt am 2026-12-10. Er besteht aus einem Sockel aus Sperrholz, darauf dem Lichtkasten und den Lagen darüber. Man kniet davor.
+
+**Die Höhe, gerechnet am 2026-12-14:** Über dem Deckel liegen 65 mm: Leisten 50, Acrylglas opal 3, Zwischenlage 4, Glas 3, Lochplatte 5. Damit die Lochplatte bei 300 mm endet, endet der Deckel bei 235 mm. Der Sockel ist also 23,5 cm hoch: Seitenteile 223 mm und Deckel 12 mm. Die Scheiben ragen 3 mm über die Lochplatte, die Steine liegen darauf. Die 50 cm folgen aus dem Raster: drei Löcher von 10 cm und vier Stege von 5 cm.
 
 1. **Kasten:** vier Leisten 20 × 50 mm auf dem Deckel des Sockels, 5 cm tief. Der Deckel ist der Boden des Kastens. Ihn weiß streichen.
 2. **Licht:** LED-Streifen mit 12 V, 60 LEDs pro Meter, Neutralweiß (4000 K). 10 Reihen zu 46 cm, alle 5 cm eine, zusammen 4,6 m. Dazu ein Netzteil 12 V, 3 A. **Nicht 5 V über USB:** Der Streifen braucht gerechnet über 20 W, mehr als ein USB-Ladegerät liefert.
-3. **Streuung:** obendrauf 3 mm Acrylglas opal (milchweiß), 50 × 50 cm. Der Abstand zwischen LEDs und Platte ist mindestens so groß wie der Abstand der Reihen, hier 5 cm. Sonst sieht man einzelne Lichtpunkte.
+3. **Streuung:** obendrauf 3 mm Acrylglas opal (milchweiß), 50 × 50 cm, mit einem Loch Ø 14 mm für die Welle des Motors, siehe 6. Der Abstand zwischen LEDs und Platte ist mindestens so groß wie der Abstand der Reihen, hier 5 cm. Sonst sieht man einzelne Lichtpunkte.
 
 Etwa 50 €: Streifen 15 €, Netzteil 10 €, Acrylplatte 20 €, Leisten 5 €. Dazu der Sockel. Kein Halogen, denn Calcit verträgt keine plötzliche Wärme.
 
@@ -131,17 +134,21 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der ei
 
 | Schicht | Unter den acht Steinen | Unter dem neunten |
 |---|---|---|
-| Sockel | Sperrholz, 25 cm hoch, 50 × 50 cm | dasselbe |
-| Lichtkasten | LED-Streifen, Acrylglas opal | dasselbe, dazu der Motor |
-| Text | Folie mit „drehen“, fest | Folie mit „ich“, auf der drehenden Scheibe |
+| Sockel | Sperrholz, 23,5 cm hoch, 50 × 50 cm | dasselbe |
+| Lichtkasten | LED-Streifen, Acrylglas opal | dasselbe, dazu der Motor unter der Opalplatte |
+| Text | Folie mit „drehen“, fest auf der Opalplatte | Folie mit „ich“, auf der drehenden Scheibe |
 | Polfolie | keine | linear, auf der Textfolie, dreht sich mit |
+| Zwischenlage, 4 mm klares Acryl | durchgehend | Ausschnitt Ø 104 mm; darin liegt die drehende Scheibe, 3 mm mit Folien |
 | Glasplatte, 3 mm | schützt den Text, auf ihr gleiten die Scheiben | trägt den Stein |
 | Lochplatte, etwa 5 mm | neun runde Löcher, höchstens 10 cm, schwarz gestrichen | dasselbe Loch |
 | Stein | auf einer runden Acrylscheibe, lose im Loch | auf einer Scheibe, fest geklebt |
 
 **Von Hand, die acht Steine:** Jeder Stein klebt mit einem Tropfen UV-Kleber auf einer runden, klaren Acrylscheibe von etwa 8 mm. Die Scheibe liegt lose im Loch der Lochplatte, das sie an ihrem Platz hält. Ein Lager braucht es nicht. Die Scheibe ist dicker als die Lochplatte, ihr Rand ragt heraus, und die Besucher drehen an ihm. So bleibt der Stein ohne Kratzer und Fingerabdrücke, und niemand nimmt ihn mit. Der UV-Kleber füllt dabei die Kratzer der Unterseite. Danach lässt sich der Stein kaum noch von der Scheibe lösen.
 
-**Mit Motor, das „ich“:** Der neunte Stein sitzt auf derselben Scheibe wie die anderen und sieht aus wie sie, aber sie ist auf die Glasplatte geklebt. Unter der Glasplatte, im Lichtkasten, liegt eine zweite runde Scheibe aus klarem Acryl. Auf ihr liegt die Folie mit „ich“ und darüber die Polfolie. Ein Getriebemotor N20 mit 10 Umdrehungen pro Minute sitzt daneben im Kasten, ein Gummirad an seiner Achse drückt seitlich an den Rand der Scheibe.
+**Mit Motor, das „ich“:** Der neunte Stein sitzt auf derselben Scheibe wie die anderen und sieht aus wie sie, aber sie ist auf die Glasplatte geklebt. Unter der Glasplatte liegt eine zweite runde Scheibe aus klarem Acryl, 3 mm dick und Ø 100. Auf ihr liegt die Folie mit „ich“ und darüber die Polfolie. Ein Getriebemotor N20 mit 10 Umdrehungen pro Minute steht senkrecht daneben im Kasten, unter der Opalplatte. Seine Welle geht durch das Loch Ø 14 in der Opalplatte, und ein Gummirad an ihr drückt seitlich an den Rand der Scheibe.
+
+- **Die Zwischenlage trägt das Glas.** Die drehende Scheibe liegt in ihrem Ausschnitt, auf der Opalplatte. Mit den Folien ist sie etwa 3,4 mm hoch, die Zwischenlage 4 mm. So bleibt Luft zum Glas, und das Glas liegt flach. Der Ausschnitt hält die Scheibe zugleich in der Mitte.
+- **Gegenüber dem Rad reibt die Scheibe an der Kante des Ausschnitts.** Dort klebt ein Streifen PTFE-Gleitband. Der Halter des Motors wird mit Langlöchern angeschraubt, damit sich der Andruck einstellen lässt.
 
 - **Die Polfolie dreht sich mit.** Wie hell jedes Bild ist, hängt vom Winkel zwischen Polfolie und Stein ab. Bliebe sie liegen, verschwände nie ein Bild.
 - **Die Geschwindigkeit:** Das Rad hat 1 cm Durchmesser, die Scheibe 10 cm. Die Scheibe dreht sich zehnmal langsamer als der Motor. An 5 V läuft er etwas langsamer als angegeben, die Scheibe also etwa 0,8-mal pro Minute. Etwa alle 18 s verschwindet eines der beiden Bilder.
@@ -154,6 +161,8 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der ei
 | Lochsäge für die Bohrmaschine, bis Ø 100 mm | etwa 15 € |
 | 10 runde Acrylscheiben, online auf Maß zugeschnitten | je 2 bis 3 € |
 | Glasplatte 3 mm, im Baumarkt zugeschnitten | etwa 10 € |
+| Acryl klar 4 mm, 50 × 50 cm, Ausschnitt Ø 104 mm, die Zwischenlage | etwa 25 € |
+| PTFE-Gleitband, 10 cm | etwa 5 € |
 | N20-Getriebemotor, Gummirad, USB-Kabel | etwa 5 € |
 | UV-Kleber für Glas | etwa 8 € |
 | Polfolie, linear, 1 Stück 10 × 10 cm | 10 € |
@@ -165,5 +174,6 @@ Ein fertiges A3-Leuchtpad für etwa 25 € ist zu klein für 50 × 50 cm. Der ei
 - **Die Geschwindigkeit des „ich“.** Ob 0,8 Umdrehungen pro Minute ruhig genug wirken, zeigt erst der Versuch.
 - **Ob Glas und Acryl das Verschwinden stören.** Beide liegen zwischen Polfolie und Stein. Spannungen im Material, etwa in gehärtetem Glas (ESG), drehen die Polarisation. Vor dem Kleben einmal die Schichten aufeinanderlegen und prüfen, ob ein Bild ganz verschwindet.
 - **Ob das „ich“ zu dunkel ist.** Die Polfolie schluckt mehr als die Hälfte des Lichts, und das Feld um den neunten Stein ist deshalb dunkler als die anderen acht.
+- **Ob der Motor einen Schatten wirft.** Er steht unter der Opalplatte zwischen den LED-Reihen. Das zeigt erst der Probelauf mit eingeschaltetem Licht.
 - **Wo der Tisch steht.** Danach kommt er als Element in `aufbau.json`.
 - **Der Dropout, ein Vorschlag von Claude.** Hängen LEDs und Motor an einem ESP32, kann beim Dropout das Licht unter den Steinen ausgehen und das „ich“ stehen bleiben. Mit dem Licht verschwinden beide Bilder, wie im Bild die beiden Schatten (`schnitte.md`).
