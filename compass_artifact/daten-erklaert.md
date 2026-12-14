@@ -472,7 +472,7 @@ Fast jede Tabelle hat dazu `created_by` (zeigt auf `users.id`) und `created_at`.
 | `added_in` | `integer`, FK → `vocabulary_versions.id` | ja | seit welcher Fassung | `1` |
 | `removed_in` | `integer`, FK → `vocabulary_versions.id` | nein | in welcher Fassung er wegfiel | leer |
 
-**Regeln:** Jeder Tag gehört zu genau einem Geist. Ein `CHECK` lässt nur `a-z`, `0-9` und `-` zu, so werden `Sax`, `sax` und `#sax` nie drei Tags. Ein zusammengesetzter Tag wie `#staccatosax` kommt so nicht herein. Er wird zu `staccato` und `sax`.
+**Regeln:** Jeder Tag gehört zu genau einem Geist. Ein `CHECK` lässt nur `a-z`, `0-9` und `-` zu, so werden `Sax`, `sax` und `#sax` nie drei Tags. Ein zusammengesetzter Tag wie `#staccatosax` kommt so nicht herein. Er wird zu `staccato` und `sax`. ~~==Passiert das automatisch? Was ist mit Zellen, in denen mehrere Wörter mit Leerzeile getrennt gleichzeitig darin stehen?==~~
 
 **Beispielzeilen:**
 
@@ -496,24 +496,24 @@ Fast jede Tabelle hat dazu `created_by` (zeigt auf `users.id`) und `created_at`.
 | `resolved_in`                                      | `integer`, FK → `vocabulary_versions.id` | nein    | in welcher Fassung entschieden wurde                          | `3`                      |
 | `resolved_as`                                      | `text[]`                                 | nein    | was daraus wurde. Ein Vorschlag kann zu mehreren Tags werden. | `{staccato, sax}`        |
 
-**Warum es sie gibt:** Auf der Seite `einordnen\` sollst du nicht anhalten müssen, nur weil ein Tag fehlt. Du tippst ihn, er landet hier, und du arbeitest weiter. Später ordnest du ihn in Obsidian zu. Der nächste Import legt aus dem Vorschlag die Einordnungen in `meta_geist` an und setzt `resolved_in`.
+**Warum es sie gibt:** Auf der Seite `einordnen\` sollst du nicht anhalten müssen, nur weil ein Tag fehlt. Du tippst ihn, er landet hier, und du arbeitest weiter. Später ordnest du ihn in Obsidian zu. Der nächste Import legt aus dem Vorschlag die Einordnungen in `meta_geist` an und setzt `resolved_in`. ~~==Ist /einordnen die Inbox?==~~
 
 ### 6.3 · Klang
 
 #### `tracks` — ein Stück Klang als Ganzes
 
-| Spalte | Typ | Pflicht | Bedeutung | Beispiel | aus dem CSV |
-|---|---|---|---|---|---|
-| `id` | `uuid`, PK | ja | | `‹T1›` | `track_id` |
-| `title` | `text` | ja | der Titel des Stücks | „How Long Can I Burn?“ | `title` |
-| `release` | `text` | nein | das Album oder die Veröffentlichung | „Our Fantasy Complex“ | neu |
-| `origin` | `text`, nur `own` oder `foreign` | ja | eigen oder fremd | `foreign` | neu, im Gespräch `herkunft` |
-| `link` | `text` | nein | die Adresse, etwa bei Bandcamp | `https://….bandcamp.com/track/…` | neu |
-| `label` | `text` | nein | das Label | — | `label_name` |
-| `source` | `text` | nein | woher der Track kommt | `bandcamp`, `max`, `openutau` | `source_name` |
-| `released_on` | `date` | nein | das Erscheinungsdatum | — | `release_date` |
-| `duration_ms` | `integer` | nein | die Dauer in Millisekunden | `251000` | `duration` |
-| `created_by`, `created_at` | | | | `2025-12-27 18:24:18` | `create_time` |
+| Spalte                     | Typ                              | Pflicht | Bedeutung                           | Beispiel                         | aus dem CSV                 |
+| -------------------------- | -------------------------------- | ------- | ----------------------------------- | -------------------------------- | --------------------------- |
+| `id`                       | `uuid`, PK                       | ja      |                                     | `‹T1›`                           | `track_id`                  |
+| `title`                    | `text`                           | ja      | der Titel des Stücks                | „How Long Can I Burn?“           | `title`                     |
+| `release`                  | `text`                           | nein    | das Album oder die Veröffentlichung | „Our Fantasy Complex“            | neu                         |
+| `origin`                   | `text`, nur `own` oder `foreign` | ja      | eigen oder fremd                    | `foreign`                        | neu, im Gespräch `herkunft` |
+| `link`                     | `text`                           | nein    | die Adresse, etwa bei Bandcamp      | `https://….bandcamp.com/track/…` | neu                         |
+| `label`                    | `text`                           | nein    | das Label                           | —                                | `label_name`                |
+| `source`                   | `text`                           | nein    | woher der Track kommt               | `bandcamp`, `max`, `openutau`    | `source_name`               |
+| `released_on`              | `date`                           | nein    | das Erscheinungsdatum               | —                                | `release_date`              |
+| `duration_ms`              | `integer`                        | nein    | die Dauer in Millisekunden          | `251000`                         | `duration`                  |
+| `created_by`, `created_at` |                                  |         |                                     | `2025-12-27 18:24:18`            | `create_time`               |
 
 **Verbindungen:** `files`, `segments` und `contributions` zeigen hierher. Wer den Track gemacht hat, steht nicht hier, sondern in `contributions`.
 
@@ -557,7 +557,7 @@ Fast jede Tabelle hat dazu `created_by` (zeigt auf `users.id`) und `created_at`.
 
 **Warum `end_ms` leer sein darf:** Die Einträge aus dem Formular haben keine Zeitmarken. Jeder wird ein Abschnitt von 0 bis zum Ende, also mit leerem `end_ms`. Setzt du später auf `einordnen\` genaue Marken, entstehen neue Abschnitte daneben.
 
-#### `analysis` — die Messwerte einer Datei
+#### `analysis` — die Messwerte einer Datei ~~==sollte das lieber die Messwerte eines Segments sein?==~~
 
 | Spalte | Typ | Pflicht | Bedeutung | Beispiel |
 |---|---|---|---|---|
