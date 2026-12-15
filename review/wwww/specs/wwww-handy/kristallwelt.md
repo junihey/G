@@ -2,7 +2,7 @@
 tags: [spec, wwww-handy, kristallwelt, threejs-wegkurven-funken]
 created: 2026-12-15
 topic: 'Das Formenkonzept der Skizze Wegkurven-Funken nach Ziegler: alle Kristallformen als Orte einer Karte, sechs Stufen der Metamorphose mit je eigenen Reglern, ein Kristallweg als Schleife durch alle sieben Systeme, und was sich am heutigen Bau dafuer aendert'
-verification: 'Gelesen: Ziegler, Geometrische Kristallmorphologie auf projektiver Grundlage (1999), ganz, mit den Figuren als Bild; Ziegler, Morphologie von Kristallformen und symmetrischen Polyedern (1998), nur Abschnitte 5.1 bis 5.7 und die Figuren 5.26 bis 5.36. Die Naehte zwischen den kubischen Gruppen stehen in 1998, Abschnitt 5.6. Die Fahrt zwischen den Kristallsystemen ueber die Metrik des Achsenkreuzes, die Gegenstroemung der Funken und der Kristallweg sind Vorschlaege von Claude, nicht aus dem Buch. Einzelne Regler und Schleife vom Nutzer am 2026-12-15 gewuenscht. Nichts gebaut.'
+verification: 'Gelesen: Ziegler, Geometrische Kristallmorphologie auf projektiver Grundlage (1999), ganz, mit den Figuren als Bild; Ziegler, Morphologie von Kristallformen und symmetrischen Polyedern (1998), nur Abschnitte 5.1 bis 5.7 und die Figuren 5.26 bis 5.36. Die Naehte zwischen den kubischen Gruppen stehen in 1998, Abschnitt 5.6. Die Fahrt zwischen den Kristallsystemen ueber die Metrik des Achsenkreuzes, die Gegenstroemung der Funken und der Kristallweg sind Vorschlaege von Claude, nicht aus dem Buch. Einzelne Regler und Schleife vom Nutzer am 2026-12-15 gewuenscht. Vier Entscheidungen vom Nutzer am 2026-12-15 getroffen, siehe Abschnitt Entschieden. Nichts gebaut.'
 ---
 
 # Kristallwelt — das Formenkonzept von Wegkurven-Funken
@@ -122,7 +122,10 @@ Der Schalter hat drei Stellungen wie beim Siegel-Zyklus:
 | 0,78 | hexagonal | Lage zur Sechseck-Dipyramide, Wechsel in die hexagonale Gruppe. Kulmination: die dihexagonale Dipyramide. Zurück über dieselbe Naht. |
 | 0,92 | trigonal → kubisch | Winkel gehen auf 90°, Lage zurück nach I: Würfel |
 
-Läuft zugleich der Siegel-Zyklus, beginnt der Kristallweg an dessen Umkehrpunkt. Wie die beiden Takte sich teilen, ist offen.
+**Kristallweg und Siegel-Zyklus laufen unabhängig**, jeder mit eigener Dauer. Ein Schalter „Kopplung“ verbindet sie:
+
+- **aus:** Ändert sich die Form, während Fetzen auf ihren Flächen liegen, verteilt die Umhüllung sie sofort neu.
+- **an:** Der Kristallweg wechselt die Station nur bei μ über 1, während die Fetzen draußen fahren. Bei μ unter 1 steht die Form still, und die Umhüllung reißt nie.
 
 ---
 
@@ -152,6 +155,8 @@ Die Polarität, die die Skizze schon hat, macht aus jeder Schar von Netzebenen e
 | aus dem Umkreis | dieselbe Kurve, rückwärts: Er beginnt am Fernpunkt und endet an seinem Anker auf dem Körper. |
 | beides | je zur Hälfte, Strömung und Gegenströmung begegnen sich in der Haut des Kristalls |
 
+Beim Bahnwechsel der Fetzen zählen nur Funken aus dem Körper als Begegnung.
+
 Die festen Punkte dürfen zusätzlich auf die 3- und 2-zähligen Achsen des jeweiligen Kristalls gelegt werden, nicht nur auf die drei Koordinatenachsen.
 
 ---
@@ -174,9 +179,15 @@ Die festen Punkte dürfen zusätzlich auf die 3- und 2-zähligen Achsen des jewe
 
 ---
 
+## Entschieden am 2026-12-15
+
+| Nr. | Frage | Entscheidung |
+|---|---|---|
+| 1 | Womit fängt der Bau an? | mit dem Baustein `three-bausteine\kristallwelt\`: Halbraumschnitt, die fünf kubischen Gruppen und ihre Nähte. Danach Achsenkreuz, Kombination und Verzerrung, Fetzen, Kristallweg, Fernebene und Gitter, Funken. |
+| 2 | Zählen Funken aus dem Umkreis beim Bahnwechsel der Fetzen? | nein. Nur Funken aus dem Körper zählen als Begegnung, der Bahnwechsel bleibt, wie er abgenommen ist. |
+| 3 | Kristallweg und Siegel-Zyklus | unabhängig, jeder mit eigener Dauer. Ein Schalter „Kopplung“ verbindet sie, siehe „Der Kristallweg“. |
+| 4 | Klang | nicht in diesem Bau. Die Skizze bleibt stumm. |
+
 ## Offen
 
-- **Reihenfolge des Baus.** Vorschlag: zuerst der Baustein mit Halbraumschnitt und den fünf kubischen Gruppen samt Nähten, dann das Achsenkreuz, dann der Kristallweg, zuletzt Fernebene, Gitter und Funken.
-- **Begegnungen.** Zählen Funken aus dem Umkreis beim Bahnwechsel der Fetzen mit, oder nur die aus dem Körper?
-- **Kristallweg und Siegel.** Laufen beide im selben Takt oder unabhängig?
-- **Klang.** Ob der Klassenwechsel an einer Naht hörbar wird, ist nicht besprochen.
+- **Klang.** Nahtwechsel, Grenzgang und Einrasten auf eine rationale Lage wären Anlässe für Klang. Das ist ein eigenes Thema für eine eigene Sitzung.
