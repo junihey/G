@@ -44,6 +44,16 @@ Festgelegt im Gespräch am 2026-09-27, Zeile für Zeile bestätigt. **Nichts dav
 
 **Verwandt:** `specs\wwww-installation\schnitte.md` (welchen harten Schnitt jede Geste auslöst, Wegmarken fürs Fliegen, Ratsche für den Gyro; ein Versuch), `specs\wwww-main\morphing.md` (Gruppenkurven und Glättung für die Mischung; Vorschläge).
 
+## Woraus gebaut wird
+
+| Quelle | Was übernommen wird |
+| --- | --- |
+| `raw\20260927 threejs controls und gesten.md` | Die Übersicht der Controls von three.js und der Gesten, die keine Control abdeckt: Raycaster für den Finger auf einem Werk, Pointer Events für Maus, Touch und Stift. |
+| `raw\20260907 three.js controls an rnbo koppeln.md` | Wie ein Wert aus der Szene einen Eingang von RNBO erreicht: Parameter, Inport, Ereignis auf den Takt. |
+| `zaehlen\threejs-wegkurven-funken` | Der Boost bei Peters Arbeit und die Zählung der Handlungen, seit 2026-12-16. |
+
+**Was die Vorlagen falsch machten:** Die fertigen Controls von three.js steuern eine Kamera oder verschieben Objekte wie in einem Editor. `DragControls` und `TransformControls` passen deshalb nicht für die Werke, siehe „Bewusst nicht drin“. Weiteres ist nicht belegt.
+
 ---
 
 ## Die Welt
@@ -239,6 +249,20 @@ Etwa 3 Sekunden, danach federt alles zurück wie bei der Streuung:
 
 Danach 5 Sekunden Pause, sonst wird der Boost zum Dauerfeuer. Bei `prefers-reduced-motion` bleiben nur Glühen und Klang.
 
+**Bei Peters Arbeit, entschieden am 2026-12-16.** Gehalten wird die ganze Arbeit, alle Bilder laden zugleich. Beim Laden bremsen sie, ihre Kegel öffnen sich, die Strahlen wachsen zur Spitze. Beim Loslassen sprühen Funken aus allen Ecken, und jedes Bild fliegt auf einer Hyperbel: der Bahn einer kreisenden projektiven Gruppe, die zweimal durchs Unendliche geht und sich schließt. Beim Durchgang stülpt sich das Bild um, sein Kegel mit. Erst ab 85 % Ladung trägt der Flug durchs Unendliche; darunter pendelt das Bild bis davor und zurück. Die Pause dauert 2 + 3 · Q Sekunden, nach voller Ladung also 5. Bei `prefers-reduced-motion` öffnet und schließt sich nur der Kegel. Im Prototyp `zaehlen\threejs-wegkurven-funken` gebaut, dort unter „Boost“ mit allen Zahlen.
+
+### Was als Handlung zählt
+
+Entschieden am 2026-12-16, für das Kaleidoskop in Peters Arbeit (`welt.md`). Gezählt wird jede einzelne, abgeschlossene Handlung; was andauert, zählt nicht.
+
+| Geste | Zählt |
+|---|---|
+| tippen, Doppeltap | ja |
+| halten und loslassen auf einem Werk (Boost) | ja, einmal beim Loslassen |
+| wischen, schütteln | ja |
+| halten im leeren Raum (Flug), Gyroskop | nein |
+| eine Aktion der Installation | ja, als Ereignis `wwww-handlung` |
+
 ## Schnatz und Mikroräume
 
 Festgelegt im Gespräch am 2026-11-10. **Nichts davon ist gebaut.** Wie beide aussehen und klingen, steht in `welt.md`. Hier steht, wie man sie bedient.
@@ -433,7 +457,7 @@ Wer M1 spielt, sieht seine Welt doppelt. Wer zuschaut, sieht sie sich verwandeln
 ## Was offen ist
 
 - **Die drei Parameter** für Ziehen und Drehen.
-- **Was der Boost trifft:** nur die digitale Erweiterung, oder das ganze Werk samt Scan. Wird getestet.
+- **Was der Boost trifft:** nur die digitale Erweiterung, oder das ganze Werk samt Scan. Wird getestet. Bei Peters Arbeit entschieden am 2026-12-16: die ganze Arbeit, siehe „Der Boost“.
 - **Die Zuordnung zum Motiv-Rahmen** aus `specs\wwww-main\raw\20260808 context infos.md`: 12 Punkte als die „äußerlich stillen Kraftzentren", die Gesten als die 7 Bewegungen. Das trägt nur, wenn der latente Raum 12 Punkte hat. Die Punkte tragen die Tierkreiszeichen, die Bewegungen die Planeten (`specs\wwww-main\konzept.md`, „Das Heft als Ursprung“). Offen ist, welche Geste zu welchem Planeten gehört.
 - **Den latenten Raum direkt lesen statt Presets mischen.** Läuft der Decoder des Modells im Browser, macht er aus der Position des Spielers einen eigenen Parametersatz. Zwischen den Feldern entstünden dann neue Klänge statt Mischungen.
 - **Wie der Besucher den Guide fragt:** über ein Textfeld oder per Spracheingabe.
