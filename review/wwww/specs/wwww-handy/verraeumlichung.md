@@ -72,7 +72,7 @@ Zeigen Hunyuan3D 2.1 und TRELLIS bei den Röhren dasselbe Problem, entfallen die
 
 | Variante | Größe | Link | Stand |
 | --- | --- | --- | --- |
-| **Marble** (World Labs), Dienst im Netz | 0 GB | https://marble.worldlabs.ai | **gewählt als Erstes**; die Zeichnung wird hochgeladen, Ergebnis als Splat-Datei nach `web\welt\` |
+| **Marble** (World Labs), Dienst im Netz | 0 GB | https://marble.worldlabs.ai | ~~gewählt als Erstes~~ entfällt am 2026-12-16, damit auch Spark: Würfel und Splats entstehen jetzt je Ebene im Viewer selbst (`zaehlen\wwww-threejs-schichten`, P4) |
 | Wan 2.2 + HunyuanWorld-Mirror | 5,06 GB | https://huggingface.co/tencent/HunyuanWorld-Mirror/resolve/main/model.safetensors | offen; Wan 2.2 liegt schon in ComfyUI |
 | HunyuanWorld 1.0 + FLUX.1 dev | 1,56 GB + 23,80 GB | https://huggingface.co/tencent/HunyuanWorld-1 · https://huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/flux1-dev.safetensors | offen; FLUX.1 dev passt in voller Größe nicht auf 16 GB, Lizenz bestätigen |
 | HunyuanWorld-Voyager | 86,11 GB | https://huggingface.co/tencent/HunyuanWorld-Voyager | ausgeschlossen, zu groß |
