@@ -2,7 +2,7 @@
 tags: [spec, wwww-installation, wwww-handy, schnitte, versuch]
 created: 2026-10-23
 topic: 'Harte Schnitte in Handy-Audio, Installations-Audio und Bild-Schleife -- woran der Besucher hoert und sieht, welche seiner Aktionen welchen Algorithmus ausloest'
-verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt; Zuruecksetzen statt Vergessen vom Nutzer gewaehlt.'
+verification: 'Im Gespraech am 2026-10-23 entwickelt. Alles hier ist ein Versuch und kann verworfen werden. "Gewaehlt" heisst: vom Nutzer als Versuch ausgewaehlt. Nichts gebaut, nichts gehoert. Zahlen zur Wahrnehmung aus Roads, Microsound (2002), mit Seitenangabe. Am 2026-11-30 die Pausen im Bild in Millisekunden, die Variante Zuruecksetzen, der Schnitt als Messung (vom Nutzer) und der Bild-Anteil als Kamera-Aktion ergaenzt; Zuruecksetzen statt Vergessen vom Nutzer gewaehlt. Am 2026-12-17 die Leiter ins Bild uebersetzt, zwei Fassungen fuer Handy und Beamer, vom Nutzer gewaehlt; die Grenze des Auges nach dem Blochschen Gesetz, nicht aus Roads.'
 ---
 
 # Schnitte, auch Dropouts — woran man die Algorithmen hört
@@ -75,15 +75,19 @@ Eine Aktion schneidet in allen drei Kanälen zugleich, mit derselben Stufe.
 
 In der Installation wird eingefügt statt ausgespart. Der Teppich ist rauschartig, darin verschwindet eine 4-ms-Lücke (S. 23).
 
-Im Bild wirkt der Schnitt auf das ganze Bild (Nutzer, 2026-10-23), solange wenig im Raum geschieht. Wie es sich bei mehr Aktionen in Streifen teilt, steht weiter unten. Ein Beamerbild dauert bei 60 Hz 16,7 ms. Kürzer kann das Bild nichts zeigen. Klick, Pop und Bruch werden deshalb alle zu einem Bild Pause, das Bild unterscheidet nur drei Stufen.
+Im Bild wirkt der Schnitt auf das ganze Bild (Nutzer, 2026-10-23), solange wenig im Raum geschieht. Wie es sich bei mehr Aktionen in Streifen teilt, steht weiter unten. Ein Beamerbild dauert bei 60 Hz 16,7 ms. Kürzer kann das Bild nichts zeigen. Bis 2026-12-17 wurden Klick, Pop und Bruch deshalb alle zu einem Bild Pause, und das Bild unterschied nur drei Stufen.
+
+**Übersetzt statt abgeschnitten, gewählt am 2026-12-17.** Das Auge hat dieselbe Grenze wie das Ohr, nur höher. Unter etwa 2 ms hört man keine Länge, sondern eine Klangfarbe; unter etwa 100 ms sieht man keine Länge, sondern eine Stärke. Ein Schwarz von 50 ms wirkt wie ein schwächeres langes, nicht wie ein kürzeres (Blochsches Gesetz). Darüber unterscheidet das Auge Längen grob in Dreierschritten. Daraus folgen zwei Fassungen. **Handy** und Peters Arbeit: fünf Längen, die das Auge sicher auseinanderhält, immer ganz schwarz; dort handelt nur einer. **Beamer**: Was kürzer als 100 ms ist, wird schwächer statt kürzer, wie der Klick im Ohr; so bleibt es bei „kurz“ unter „Hinausgeworfen?“, wo zehn Besucher zugleich handeln. Gebaut im Baustein `zaehlen\three-bausteine\dropout\` als `LEITER_BILD`.
 
 **Die Pause steht seit 2026-11-30 in Millisekunden, nicht in Bildern.** Die Bildrate ist nicht gemessen. Läuft Jitter neben Magenta RT2 nur mit 40 Bildern pro Sekunde, dauerten „200 Bilder“ 5 s statt 3,33 s. Die Spalte „bei 60 Hz“ ist nur die Umrechnung.
 
-| Stufe | Länge im Klang | Pause im Bild | bei 60 Hz |
-|---|---|---|---|
-| Klick, Pop, Bruch | 1, 4, 20 ms | ein Beamerbild, das kürzeste, was das Bild kann | 1 Bild |
-| Splitter | 80 ms | 80 ms | 5 Bilder |
-| Atemzug | 3,33 s | 3,33 s | 200 Bilder |
+| Stufe | Länge im Klang | Pause auf dem Handy | Pause auf dem Beamer | bei 60 Hz, Handy / Beamer |
+|---|---|---|---|---|
+| Klick hell, Klick, Klick dumpf | 0,25, 1, 2 ms | ein Bild, ganz schwarz | ein Bild, 35, 50, 65 % dunkler | 1 / 1 Bild |
+| Pop | 4 ms | 100 ms | ein Bild, 85 % dunkler | 6 / 1 Bilder |
+| Bruch | 20 ms | 300 ms | ein Bild, ganz schwarz | 18 / 1 Bilder |
+| Splitter | 80 ms | 1 s | 80 ms | 60 / 5 Bilder |
+| Atemzug | 3,33 s | 3,33 s | 3,33 s | 200 / 200 Bilder |
 
 Nach Schwarz braucht die Schleife einen **Keim**, aus dem sie wieder wächst: Licht im Raum, Menschen im Bild, oder ein Rest, den der Rechner beimischt. Ohne Keim sieht die Kamera einen schwarzen Beamer und bleibt schwarz. wwww hat keinen dunklen Raum (`raum.md`), dort ist das Raumlicht immer ein Keim.
 
@@ -113,7 +117,7 @@ Im Kolloquium am 2026-12-01 fiel der Einwand: Bei Schnitten und schwarzen Bilder
 
 | Was | Wie |
 |---|---|
-| **kurz** | Lange schwarz wird es nur beim Atemzug, 3,33 s, und nur wenn der Raum laut wird. Die anderen Dropouts dauern ein Bild bis 80 ms. Der Teppich verstummt nie, im FDN wird ein Impuls eingefügt. |
+| **kurz** | Lange schwarz wird es nur beim Atemzug, 3,33 s, und nur wenn der Raum laut wird. Die anderen Dropouts dauern ein Bild bis 80 ms. Der Teppich verstummt nie, im FDN wird ein Impuls eingefügt. Das gilt für den Beamer; auf dem eigenen Handy dauern sie seit 2026-12-17 bis 1 s („Wie jeder Kanal schneidet“). |
 | **angekündigt** | Auf den Blättern „barfuß“ steht: „Wird es schwarz, atme einmal. 3,33 s.“ (`aufbau.json`, `O9`). Aus dem Schwarz wird ein gemeinsamer Atemzug. |
 | **ein Anker bleibt** | Schwarz wird nur das Bild der Schleife. M1 und V4 bleiben hell, der Blick hat immer einen Ort. |
 | **die Rückkehr ist persönlich** | Nach dem Schwarz wächst das Bild aus dem, was vor der Kamera steht. Das erste neue Bild ist der eigene Umriss: Man ist der Keim, aus dem es neu wird. |
@@ -157,6 +161,7 @@ Ob die Übertragung von Pulsaren auf Lücken in einem laufenden Klang trägt, is
 |---|---|---|
 | **Füllung** statt Lücke | die Lücke wird mit dem Klang ihres Auslösers gefüllt: ein Fang mit Raummikrofon, eine Handy-Aktion mit Handyklang | der Schnitt zeigt seine Ursache. Hörbar erst ab etwa 14 ms (S. 24), also nicht bei Klick und Pop |
 | Blindtest der Leiter | die fünf Stufen auf dem Teppich vorspielen, sortieren lassen | was verwechselt wird, darf nicht zwei Aktionen tragen |
+| Blindtest der Leiter im Bild | die Stufen auf Handy und Beamer zeigen, sortieren lassen; auf dem Beamer vor allem die drei Klicks und den Pop, die nur in der Stärke verschieden sind | ob die Übersetzung trägt; die 100 ms als Grenze sind übernommen, nicht gemessen |
 
 ## Offen
 
