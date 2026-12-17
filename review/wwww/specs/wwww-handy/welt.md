@@ -30,6 +30,18 @@ Stand 2026-11-10. **Nichts davon ist gebaut.**
 
 **Verwandt:** `handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md` (alle Möglichkeiten, aus denen hier gewählt ist), `specs\wwww-main\originale.md` (warum die Scans unberührt bleiben), `verraeumlichung.md` (Splats), `specs\wwww-main\konzept.md` (das Kaleidoskop).
 
+## Woraus gebaut wird
+
+| Quelle | Was übernommen wird |
+| --- | --- |
+| `handoffs\2026-11-05-wwww-ideen-moeglichkeiten.md` | Die Möglichkeiten, aus denen am 2026-11-10 Frage für Frage gewählt wurde: Raum, Schnatz, Nebel, Kaleidoskop, Mikroräume, Ebenen. |
+| George Adams, *Lemniskatische Regelflächen* | Fadenmodelle zwischen zwei gedrehten Brettern, die Lemniskatenfläche: die Form der Ebenen. |
+| Rudolf Steiner, GA 323, 9. und 17. Vortrag | Die vier Formen der Cassinischen Kurve und die Lemniskate im Raum. |
+| Olive Whicher, *Projektive Geometrie* | Hyperboloid und Sattel aus zwei Scharen gerader Linien. |
+| `zaehlen\threejs-wegkurven-funken` | Das zweite Kaleidoskop in Peters Arbeit, seit 2026-12-16. |
+
+**Was die Vorlagen falsch machten:** Nichts davon ist belegt. Die Quellen sind Bücher und eine Ideensammlung, keine gebauten Vorlagen. Was gelesen und nicht übernommen wurde, steht unter „Quellen“ mit seinem Grund: Steiners zwei Paraboloide, die wirbelartigen Wegkurven von Ostheimer und Ziegler.
+
 ---
 
 ## Der Raum
@@ -95,6 +107,12 @@ Es reichen die zwei oder drei nächsten Arbeiten. Radius, Dichte und Weichheit d
 - Die Faltung wächst langsam, Blitze entstehen also nicht. Bei „Bewegung reduzieren“ fällt sie schwächer aus.
 
 Damit hat die Stufe „Kaleidoskop“ aus `konzept.md` einen ersten Ort.
+
+**Ein zweites in Peters Arbeit, entschieden am 2026-12-16.** Peters Arbeit hat zusätzlich ein eigenes Kaleidoskop, im Raum statt im Bild, und die Faltung der fernen Arbeiten bricht es von außen noch einmal. Alles, was zu ihr gehört, erscheint n-mal um eine Achse gedreht, jede zweite Kopie gespiegelt; der Himmel bleibt einfach.
+
+- Die Achse ist umschaltbar: senkrecht durch den Körper, die Kopien stehen wie ein Karussell, oder die Blickrichtung, sie ordnen sich um die Bildmitte.
+- n folgt der Reihe der Installation: 2 in der Ruhe, eines mehr pro Handlung der letzten 10 s, höchstens 12. Was als Handlung zählt, steht in `steuerung.md`; dazu kommen die Aktionen der Installation über das Ereignis `wwww-handlung`.
+- Im Prototyp `zaehlen\threejs-wegkurven-funken` gebaut am 2026-12-16, dort unter „Kaleidoskop“ beschrieben.
 
 ## Die Mikroräume
 
