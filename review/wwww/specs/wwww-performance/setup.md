@@ -93,7 +93,7 @@ Stand 2026-11-11. **Gebaut sind der Baustein `platz` und der Patch für die erst
 | Interface für Proben | Das UltraLite ist das Interface für die Performance und alle Proben. Es kommt dafür vorübergehend aus dem Thon-Rack. Das iD14 bleibt am Mac mini der Installation. | 2026-11-13 |
 | Pods | Pod 34X hört: Disting mk4, Cosmotronic Messor, Joranalogue Contour 1, Select 2, Compare 2. Pod 48X formt: ES-8, DPW SW3 Splice, Persephone, Nonlinearcircuits The Big Room mit der Spirale Accutronics AMC2BF3, Fold 6, Polaris, HPO. Ohne Verteiler, jede Spannung hat ein Ziel. Chem LPG, Passive LPG und BHWR nutzt der Nutzer getrennt vom Rack. Die Spirale ist am Big Room getestet. | 2026-11-13 |
 | Fahne | Doppelt: Die Spirale im Big Room ist der Körper, ein Digitalhall in Max ihr Abbild im Raum. Der Digitalhall ist ein Platz „Fahne“ im Mix-Patch mit zwei Eingängen, dem trockenen Saxophon von IN 1 und der Spirale von IN 7. Ein Platz-Regler blendet zwischen beiden. Der Rack-Patch hat keinen Hall mehr. | 2026-11-13 |
-| Rack-Patch | Er steuert das Rack mit Spannungen und Takten über den ES-8 und macht keinen Klang. Plätze: PLL und Hüllkurve auf dem Saxophon von ES-8 IN 1, Takte und Gates, Laguerre, Himmel, Rack, Modulations-Mixer; die Merkmale und die Stille kommen per UDP aus dem Mix-Patch. Merkmale, Anreicherung, Formanten, Vocoder, Ringmodulation und Artefakte sind am 2026-12-19 in den Mix-Patch gezogen, nach „Ein- und Ausgänge“. Siehe „Der Rack-Patch“. | 2026-11-13, neu gefasst 2026-12-19 |
+| Rack-Patch | Er steuert das Rack mit Spannungen und Takten über den ES-8 und macht keinen Klang. Plätze: PLL und Hüllkurve auf dem Saxophon von ES-8 IN 1, Takte und Gates, Laguerre, Himmel, Rack, Modulations-Mixer; die Merkmale und die Ruhe kommen per UDP aus dem Mix-Patch. Merkmale, Anreicherung, Formanten, Vocoder, Ringmodulation und Artefakte sind am 2026-12-19 in den Mix-Patch gezogen, nach „Ein- und Ausgänge“. Siehe „Der Rack-Patch“. | 2026-11-13, neu gefasst 2026-12-19 |
 | Peter | Immer auf IN 3 und IN 4, Bass und Drums. Bis zur Probe am 2026-11-21 als frei geführt, weil Peter dort fehlte. | 2026-11-21 |
 | Maß und Spielansicht | Jeder Patch ist einheitlich gebaut: Schrift 12, Drehregler 40, Zeile und Knopf 22, Rasterzelle 24, 8 px Abstand, nichts überlappt, jedes Bedienfeld passt in sein Fenster. `zaehlen\max-bausteine\werkzeug\layout.py` prüft das. Der Mix-Patch öffnet in einer Spielansicht nur mit dem, was man spielt; die Bauansicht behält die Verkabelung. Ein Platz zeigt sein Bedienfeld fest oder auf Knopfdruck. | 2026-11-22 |
 | Rack nach der ersten Probe | Ersetzt die Zeile „Pods“ und den Weg im Rack aus „Phase Distortion ins Rack“. Disting und Persephone fallen weg. Neu sind Tunefish Veils und Joranalogue Add 2 im Pod 48X und, außerhalb der Pods, Herzlich Passive LPG und Chem LPG. Fold 6 zieht in den Pod 34X. MAIN OUT L und R gehen ins Rack, weil sie mit 4,6 V mehr Spannung geben als OUT 1–8 mit 3,5 V: Saxophon und Phase Distortion gehen von dort direkt in den Messor. OUT 5 bis 8 gehen durch Veils, das ihre Spannung hebt; seine Knöpfe sind dort Griffe. Saxophon und Phase Distortion können unabhängig, abhängig, im Wechsel oder verflochten klingen, siehe „Saxophon und Phase Distortion“. Anlass aus der Probe: Der Weg ins Rack war zu leise, und die Phase Distortion war über GAIN CV des Messor immer an das Saxophon gebunden. Details unter „Die Module“. | 2026-11-21 |
@@ -148,9 +148,9 @@ Das Gerät hat 8 analoge Eingänge: 2 mit Vorverstärker, 6 Line. Damit sind all
 | OUT 7 | Pulse aus den Onsets einer Stimme, wählbar, voreingestellt Peter 2 an IN 4, über Veils 3 an Chem LPG 1 CV. Im Mix-Patch der Platz Onsets, `huellkurve` beim Auslösen. Bis zum 2026-12-19 auf OUT 5. |
 | OUT 8 | die Anreicherung, über Veils 4 an einen freien Eingang von Add 2, mit in den Big Room. Seit dem 2026-12-19. |
 
-**Die Stille geht seit dem 2026-12-19 nicht mehr über das UltraLite,** sondern als langsamer Wert per UDP an den Rack-Patch und von ES-8 OUT 1 an Big Room CV FB. Bis dahin OUT 6 über Veils 4. Die Abhängigkeit wirkt seit dem 2026-12-10 in Max auf MAIN R, OUT 7 an Messor GAIN gibt es nicht mehr.
+**Die Ruhe geht seit dem 2026-12-19 nicht mehr über das UltraLite,** (der Platz `platz15`, bis dahin „Stille“; der Name gehört der Zeile „Stille“ unter „Festgelegt“) sondern als langsamer Wert per UDP an den Rack-Patch und von ES-8 OUT 1 an Big Room CV FB. Bis dahin OUT 6 über Veils 4. Die Abhängigkeit wirkt seit dem 2026-12-10 in Max auf MAIN R, OUT 7 an Messor GAIN gibt es nicht mehr.
 
-**Seit dem 2026-11-22 kommt jeder Rack-Ausgang aus dem Mixer Rack im Mix-Patch:** Zeilen Abhängigkeit, Onsets, Stille, Phase Distortion, Geist, Yoga 1, Yoga 2, Peter 2; Spalten OUT 5 bis 8, MAIN L und R. Nach dem 2026-12-19 bleibt MAIN L dort leer und die Stille geht heraus (`mix P46`). Die Belegung oben ist sein Weg beim Laden; jede Stimme lässt sich umlegen.
+**Seit dem 2026-11-22 kommt jeder Rack-Ausgang aus dem Mixer Rack im Mix-Patch:** Zeilen Abhängigkeit, Onsets, Ruhe, Phase Distortion, Geist, Yoga 1, Yoga 2, Peter 2; Spalten OUT 5 bis 8, MAIN L und R. Nach dem 2026-12-19 bleibt MAIN L dort leer und die Ruhe geht heraus (`mix P46`). Die Belegung oben ist sein Weg beim Laden; jede Stimme lässt sich umlegen.
 | PHONES | Abhören |
 
 **Die Ausgänge sind DC-gekoppelt** (Katalog, mit den Spannungen: MAIN 4,6 V, OUT 1–8 3,5 V). **MAIN folgt dem Lautstärkeknopf vorne,** er steht deshalb auf voll und bleibt dort. Vor OUT 1–4 steht deshalb in Max immer `dcblock` und ein Limiter, zum Schutz von Genelec und Röhren.
@@ -295,14 +295,14 @@ Max spricht pro Instanz nur ein Interface an. Deshalb läuft eine zweite Max-Ins
 | Hüllkurve | folgt dem Saxophon für das Gate nach Lautstärke | nichts |
 | Takte und Gates | `rung-divisions` am Rechteck der PLL: Gate nach Tonhöhe auf OUT 4, langsamer Takt mit `chance 0,1` auf OUT 3. Die Hüllkurve zweimal, auf OUT 2 und OUT 7. | nichts, das Rack schaltet damit |
 | Laguerre, Himmel | Steuermodule, die das Rack bewegen | nichts |
-| Rack | Seine Platz-Regler sind OUT 5 (Fold 6), OUT 6 (Polaris), OUT 8 (Big Room, trocken–nass) und OUT 1 (Big Room CV FB, die Stille). So wird jede Steuerspannung ins Rack ein Ziel im Modulations-Mixer. | das Rack bewegt sich mit dem Spiel |
-| Modulations-Mixer | Wie im Mix-Patch. Quellen: die Merkmale und die Stille per UDP aus dem Mix-Patch, Frequenz der PLL, Hüllkurve. Ziele: alle Plätze hier. | |
+| Rack | Seine Platz-Regler sind OUT 5 (Fold 6), OUT 6 (Polaris), OUT 8 (Big Room, trocken–nass) und OUT 1 (Big Room CV FB, die Ruhe). So wird jede Steuerspannung ins Rack ein Ziel im Modulations-Mixer. | das Rack bewegt sich mit dem Spiel |
+| Modulations-Mixer | Wie im Mix-Patch. Quellen: die Merkmale und die Ruhe per UDP aus dem Mix-Patch, Frequenz der PLL, Hüllkurve. Ziele: alle Plätze hier. | |
 
 **Beispiele für Modulation ins Rack:** Der Centroid öffnet Polaris, hell gespielt wird die Fahne hell. Die Flatness faltet an Fold 6, der Atem im Ton faltet die Fahne. Die Lautheit, negativ, öffnet die Spirale: Je leiser, desto nasser.
 
 **Was er nicht macht:** Er macht keinen Klang und spielt nicht auf die Lautsprecher. Er analysiert nicht: Merkmale, Analyse, Geist, Doppelgänger, Anreicherung, Formanten, Vocoder, Ringmodulation und Artefakte laufen im Mix-Patch. Er hat keinen Hall.
 
-**Zwischen den Instanzen** gehen per UDP Zustand und Trigger, langsame Werte und Anzeige, nach den Regeln in `zaehlen\wwww-performance\README.md`, „Wie hier gebaut wird“. Seit dem 2026-11-26 die Nummer des Presets, seit dem 2026-12-04 Pegel und Wege für das Signalnetz, mit `vertrag.json` `v004` die Merkmale und die Stille.
+**Zwischen den Instanzen** gehen per UDP Zustand und Trigger, langsame Werte und Anzeige, nach den Regeln in `zaehlen\wwww-performance\README.md`, „Wie hier gebaut wird“. Seit dem 2026-11-26 die Nummer des Presets, seit dem 2026-12-04 Pegel und Wege für das Signalnetz, mit `vertrag.json` `v004` die Merkmale und die Ruhe.
 
 ### Die Anreicherung
 
@@ -360,7 +360,7 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 | DPW Design SW3 Splice | 6 | Pod 104X | Saxophon (A) und Doppelgänger (B) auf zwei Seiten, für die vier Spielweisen |
 | Tunefish Modular Veils | 10 | Pod 104X | vier VCAs mit Verstärkung für UltraLite OUT 5 bis 8, die Buchsen mit 3,5 V: Saxophon, Geist, Onsets, Anreicherung. Die Knöpfe sind Griffe: wie hart ein Onset anschlägt, wie nah die Spirale ans Selbstschwingen kommt. |
 | Joranalogue Add 2 | 2 | Pod 48X | summiert Splice OUT 1 und OUT 2 |
-| Nonlinearcircuits The Big Room | 10 | Rack 84 HP | treibt die Spirale Accutronics AMC2BF3, Mischung trocken–nass per CV, Rückkopplung per CV aus der Stille |
+| Nonlinearcircuits The Big Room | 10 | Rack 84 HP | treibt die Spirale Accutronics AMC2BF3, Mischung trocken–nass per CV, Rückkopplung per CV aus der Ruhe |
 | Intellijel Polaris | 10 | Pod 64X | filtert die Fahne resonant |
 | ALM HPO | 2 | steckt schon | Rückweg auf Line-Pegel zum UltraLite. Die Ausgänge des Rack und des ES-8 sind zu heiß für die Line-Eingänge. |
 
@@ -376,7 +376,7 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 - **Eingang:** UltraLite MAIN L (Saxophon roh, CueMix) an ES-8 IN 1. UltraLite MAIN R (Phase Distortion des Doppelgängers) an Splice B1. Seit dem 2026-12-10 sitzt der Messor am Ende, vor dem HPO.
 - **Hauptweg:** UltraLite OUT 5 über Veils 1 an Passive LPG 1, dann Splice A1 (bis zum 2026-12-19 ES-8 OUT 1). Splice OUT 1 und OUT 2 an Add 2, dann Big Room IN WET/DRY, Fold 6, Polaris, HPO L, UltraLite IN 7.
 - **Der Geist in der Spirale:** UltraLite OUT 6 über Veils 2 an Chem LPG 1, dann Big Room IN WET. Seine CV kommt von OUT 7 über Veils 3: Pulse aus den Onsets einer Stimme, voreingestellt die Drums von Peter.
-- **Die Stille:** ES-8 OUT 1 an Big Room CV FB, als langsamer Wert per UDP aus dem Mix-Patch. In den Pausen wächst die Rückkopplung der Spirale.
+- **Die Ruhe:** ES-8 OUT 1 an Big Room CV FB, als langsamer Wert per UDP aus dem Mix-Patch. In den Pausen wächst die Rückkopplung der Spirale.
 - **Die Anreicherung:** UltraLite OUT 8 über Veils 4 an einen freien Eingang von Add 2, mit in den Big Room.
 
 **Die Spirale** AMC2BF3 hat 150 Ω am Eingang und 1500 Ω am Ausgang. Die Bauanleitung des Big Room verlangt 4FB3A1B mit 1475 Ω und 2250 Ω. Der Nutzer hat sie am Big Room getestet, sie passt.
@@ -387,7 +387,7 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 |---|---|
 | IN 1 | Saxophon roh, von UltraLite MAIN L (CueMix) |
 | IN 2–4 | frei |
-| OUT 1 | Stille an Big Room CV FB, seit dem 2026-12-19; vorher der Hauptweg |
+| OUT 1 | Ruhe an Big Room CV FB, seit dem 2026-12-19; vorher der Hauptweg |
 | OUT 2 | Hüllkurve an Contour 1, Smooth |
 | OUT 3 | langsamer Takt an Select 2 |
 | OUT 4 | Gate nach Tonhöhe an Compare 2 |
@@ -405,7 +405,7 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 | HPO | Bringt die Fahne zurück. | Pegel: wie laut die Fahne im Raum steht |
 | Passive LPG | Geschlossen, kein neues Saxophon geht in die Spirale. | — |
 | Chem LPG | Glimmt nach dem letzten Onset aus. | — |
-| Veils | Kanal 4 treibt die Rückkopplung, die Stille ist da. | Knopf 4: wie nah die Spirale ans Selbstschwingen kommt |
+| Veils | Seit dem 2026-12-19 heben die vier Kanäle UltraLite OUT 5 bis 8: Saxophon, Geist, Onsets, Anreicherung. Die Rückkopplung treibt die Ruhe über ES-8 OUT 1. | Knopf 1 bis 4: wie laut jeder Weg ins Rack geht; wie nah die Spirale ans Selbstschwingen kommt, stellt der Platz „Rack“ im Rack-Patch |
 | Splice | Ruht. | 1TO2, A AUTO B und das Logik-Kabel, als Voreinstellung |
 | Messor | Geschlossen, Saxophon und Phase Distortion sind still. | Attack, Ratio, Warm, als Voreinstellung |
 | Contour 1, Select 2, Compare 2 | Das Gate ruht. | Rise, Fall, Bend, Takt, als Voreinstellung |
