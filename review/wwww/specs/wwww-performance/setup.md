@@ -4,7 +4,7 @@ created: 2026-11-04
 updated: 2026-11-26
 nutzt: []
 topic: 'Das Setup der Performance mit Peter und Yoga -- drei Stimmen gehen in einen Max-Patch, aus ihrer Analyse entsteht ein Geist auf dem vierten Lautsprecher, das Saxophon laeuft durch einen eigenen Patch und das Eurorack'
-verification: 'Abschnitt Festgelegt vom Nutzer im Gespraech am 2026-11-04. Alles unter Vorgeschlagen am selben Tag von Claude, nicht bestaetigt. Nachgesehen: Handbuecher UltraLite mk3, iD14 MKII, ES-8, ES-5, Disting mk4; Katalog; Code von pmoscbank, fm oscbank, a196 und rung_divisions; fluid.sinefeature~ und abl.device.reverb~ liegen in der Max-Installation. Organ Drive: Thomann-Seite, Regler aus einer Handbuch-Kopie auf manualmachine.com, nicht vom Hersteller. Treiberlage des UltraLite und JackRouter: Forenberichte, nicht geprueft. Die dB-Zahlen zum Takt am 2026-11-04 mit einem Python-Skript gerechnet, Ergebnis in logs\wwww-performance-messung.log. Zwei Max-Instanzen ueber eine Kopie des Programmordners von Max: Angabe des Nutzers am 2026-11-04. PC12 als Pult und Lightpad als Karte der Presets: am 2026-11-05 von Claude vorgeschlagen, vom Nutzer zum Eintragen freigegeben, Bedienung des PC12 aus seinem Handbuch V04. Formanten als zwei Regler, schmaler und zur Mitte: vom Nutzer am 2026-11-10 bestaetigt, die Mittelwerte aus formant vocal parameters.maxpat gerechnet. platz-test als Grundstruktur aller Teile, jeder Platz ein mcs.poly~ mit mehrkanaligem Kabel: vom Nutzer am 2026-11-10 festgelegt. Dass die Kanalzahl nach einem Modultausch erst mit einem DSP-Neustart wechselt: am 2026-11-10 in Max gemessen, mit zwei Testmodulen und mc.channelcount~ am Treiber NonRealTime. Feste Breite 8 und Uebergang ueber einen zweiten Platz: vom Nutzer am 2026-11-10 festgelegt. Tausch bei gleicher Breite ohne Neustart: am selben Tag gemessen, mit snapshot~ auf Kanal 1 und 4. EC4 und Lightpad statt PC12, dazu Platz-Regler, die das Modul belegt: vom Nutzer am 2026-11-10 festgelegt, das PC12 als Pult vom 2026-11-05 ist damit abgeloest. Gebaut und in Max geoeffnet ist nur probe.maxpat, gehoert ist davon nur ein Mikrofon an IN 1. Sonst nichts gebaut, nichts geprobt. Phase Distortion als eigene Quelle des Geists, gebaut aus tonyobr und casio_cz: vom Nutzer am 2026-11-12 festgelegt. Notengeber als eigener Platz, der Doppelgaenger als erster, mit Verschlaengeln und Lautheit: vom Nutzer am 2026-11-12 festgelegt. Naehe statt fester Lautheit, jedes Merkmal ueber den Modulations-Mixer, Flatness negativ als Voreinstellung, die Acht im Feld: vom Nutzer am 2026-11-12 festgelegt. Phase Distortion ueber Mixer und UltraLite OUT 6 ins Rack: vom Nutzer am 2026-11-13 festgelegt. Saegezahn als Phase Distortion, die die Phase von a196 biegt: vom Nutzer am 2026-11-13 festgelegt. UltraLite fuer alle Proben, Bestueckung der Pods mit Messor, Contour 1, Splice und Big Room, doppelte Fahne und der Inhalt des Rack-Patch: vom Nutzer am 2026-11-13 festgelegt. Die Impedanzen der Spirale AMC2BF3 von Haendlern, nicht vom Hersteller. Zwei Mixer, Eingaenge nach Buchsen und Quellen fuer alles im Patch: vom Nutzer am 2026-11-13 festgelegt. Rack nach der ersten Probe, mit Veils, Add 2, beiden LPGs, MAIN OUT ins Rack und vier Spielweisen von Saxophon und Phase Distortion: vom Nutzer am 2026-11-21 festgelegt, von Claude vorgeschlagen. Spannungen des UltraLite aus der Technote von MOTU, an diesem Geraet nicht gemessen. Splice 1TO2 und AUTO aus dem Handbuch MAN-SW3, Veils aus dem Handbuch des Mutable Veils. EC4 und Lightpad beide am Mix-Patch, das Lightpad allgemein ueber einen zweiten Modulations-Mixer auf die Raum-Plaetze, der Rack-Patch ohne Controller mit Toggles, Bangs und tc.preset, sein Preset per UDP vom Mix-Patch: vom Nutzer am 2026-11-26 festgelegt, von Claude vorgeschlagen; das Lightpad als Karte der Presets vom 2026-11-05 ist damit abgeloest. Abschnitt Woraus gebaut wird am 2026-11-26 aus den Angaben dieser Spec zusammengestellt. Out 4 des iD14 als vierter Lautsprecher der Installation, mit Umschalter auf die Summe: am 2026-11-29 vom Nutzer festgelegt. Ein- und Ausgaenge nach der Instanz, die ein Signal rechnet, langsame Werte per UDP und das Saxophon ueber CueMix auf MAIN L: am 2026-12-19 vom Nutzer festgelegt, von Claude vorgeschlagen; dass der MOTU kein ADAT hat, nach dem Katalog, nicht am Geraet geprueft.'
+verification: 'Abschnitt Festgelegt vom Nutzer im Gespraech am 2026-11-04. Alles unter Vorgeschlagen am selben Tag von Claude, nicht bestaetigt. Nachgesehen: Handbuecher UltraLite mk3, iD14 MKII, ES-8, ES-5, Disting mk4; Katalog; Code von pmoscbank, fm oscbank, a196 und rung_divisions; fluid.sinefeature~ und abl.device.reverb~ liegen in der Max-Installation. Organ Drive: Thomann-Seite, Regler aus einer Handbuch-Kopie auf manualmachine.com, nicht vom Hersteller. Treiberlage des UltraLite und JackRouter: Forenberichte, nicht geprueft. Die dB-Zahlen zum Takt am 2026-11-04 mit einem Python-Skript gerechnet, Ergebnis in logs\wwww-performance-messung.log. Zwei Max-Instanzen ueber eine Kopie des Programmordners von Max: Angabe des Nutzers am 2026-11-04. PC12 als Pult und Lightpad als Karte der Presets: am 2026-11-05 von Claude vorgeschlagen, vom Nutzer zum Eintragen freigegeben, Bedienung des PC12 aus seinem Handbuch V04. Formanten als zwei Regler, schmaler und zur Mitte: vom Nutzer am 2026-11-10 bestaetigt, die Mittelwerte aus formant vocal parameters.maxpat gerechnet. platz-test als Grundstruktur aller Teile, jeder Platz ein mcs.poly~ mit mehrkanaligem Kabel: vom Nutzer am 2026-11-10 festgelegt. Dass die Kanalzahl nach einem Modultausch erst mit einem DSP-Neustart wechselt: am 2026-11-10 in Max gemessen, mit zwei Testmodulen und mc.channelcount~ am Treiber NonRealTime. Feste Breite 8 und Uebergang ueber einen zweiten Platz: vom Nutzer am 2026-11-10 festgelegt. Tausch bei gleicher Breite ohne Neustart: am selben Tag gemessen, mit snapshot~ auf Kanal 1 und 4. EC4 und Lightpad statt PC12, dazu Platz-Regler, die das Modul belegt: vom Nutzer am 2026-11-10 festgelegt, das PC12 als Pult vom 2026-11-05 ist damit abgeloest. Gebaut und in Max geoeffnet ist nur probe.maxpat, gehoert ist davon nur ein Mikrofon an IN 1. Sonst nichts gebaut, nichts geprobt. Phase Distortion als eigene Quelle des Geists, gebaut aus tonyobr und casio_cz: vom Nutzer am 2026-11-12 festgelegt. Notengeber als eigener Platz, der Doppelgaenger als erster, mit Verschlaengeln und Lautheit: vom Nutzer am 2026-11-12 festgelegt. Naehe statt fester Lautheit, jedes Merkmal ueber den Modulations-Mixer, Flatness negativ als Voreinstellung, die Acht im Feld: vom Nutzer am 2026-11-12 festgelegt. Phase Distortion ueber Mixer und UltraLite OUT 6 ins Rack: vom Nutzer am 2026-11-13 festgelegt. Saegezahn als Phase Distortion, die die Phase von a196 biegt: vom Nutzer am 2026-11-13 festgelegt. UltraLite fuer alle Proben, Bestueckung der Pods mit Messor, Contour 1, Splice und Big Room, doppelte Fahne und der Inhalt des Rack-Patch: vom Nutzer am 2026-11-13 festgelegt. Die Impedanzen der Spirale AMC2BF3 von Haendlern, nicht vom Hersteller. Zwei Mixer, Eingaenge nach Buchsen und Quellen fuer alles im Patch: vom Nutzer am 2026-11-13 festgelegt. Rack nach der ersten Probe, mit Veils, Add 2, beiden LPGs, MAIN OUT ins Rack und vier Spielweisen von Saxophon und Phase Distortion: vom Nutzer am 2026-11-21 festgelegt, von Claude vorgeschlagen. Spannungen des UltraLite aus der Technote von MOTU, an diesem Geraet nicht gemessen. Splice 1TO2 und AUTO aus dem Handbuch MAN-SW3, Veils aus dem Handbuch des Mutable Veils. EC4 und Lightpad beide am Mix-Patch, das Lightpad allgemein ueber einen zweiten Modulations-Mixer auf die Raum-Plaetze, der Rack-Patch ohne Controller mit Toggles, Bangs und tc.preset, sein Preset per UDP vom Mix-Patch: vom Nutzer am 2026-11-26 festgelegt, von Claude vorgeschlagen; das Lightpad als Karte der Presets vom 2026-11-05 ist damit abgeloest. Abschnitt Woraus gebaut wird am 2026-11-26 aus den Angaben dieser Spec zusammengestellt. Out 4 des iD14 als vierter Lautsprecher der Installation, mit Umschalter auf die Summe: am 2026-11-29 vom Nutzer festgelegt. Ein- und Ausgaenge nach der Instanz, die ein Signal rechnet, langsame Werte per UDP und das Saxophon ueber CueMix auf MAIN L: am 2026-12-19 vom Nutzer festgelegt, von Claude vorgeschlagen; dass der MOTU kein ADAT hat, nach dem Katalog, nicht am Geraet geprueft. Anreicherung, Chor, Formanten, Vocoder, Ringmodulation und Artefakte im Mix-Patch, die Belegung von OUT 5 bis 8 und ES-8 OUT 1 und Anzeige als vierte Art ueber UDP: am 2026-12-19 vom Nutzer bestaetigt, von Claude vorgeschlagen.'
 ---
 
 # Setup — drei Stimmen und ein Geist
@@ -89,11 +89,11 @@ Stand 2026-11-11. **Gebaut sind der Baustein `platz` und der Patch für die erst
 | Quellen des Geists | Neben den Spielern speist eine eigene Quelle die Analyse: sieben Stimmen Phase Distortion in einem eigenen Platz, mit dem Notengeber aus `Desktop\fm pd\phasedistortion\rwle3_tonyobr.maxpat` und Morph und Spread aus `rwle3._casio_cz.maxpat`. Der Notengeber geht zufällig durch E♭ lydisch-dominant oder E phrygisch-dominant. So klingt der Geist auch, wenn niemand spielt. Jede Quelle bekommt einen festen Block von Plätzen in der Bank, Startplatz und Zahl der Spitzen stehen im Preset ihrer Analyse. | 2026-11-12 |
 | Notengeber | Ein eigener Platz gibt die Töne für die Phase Distortion vor, getrennt vom Klang. Der erste ist der Doppelgänger: Er spiegelt die Tonhöhe einer Stimme harmonisch an einer Achse, die auf einer Lemniskate im Atem läuft. Ein Regler „Nähe“ entscheidet, ob sich der Geist anschmiegt oder flieht, und jedes Merkmal kann ihn über den Modulations-Mixer führen, voreingestellt die Flatness: Der Atem im Ton trennt. Jede Stimme kann ihn führen. Der Zufallsweg aus `tonyobr` bleibt als zweiter wählbar. | 2026-11-12 |
 | Phase Distortion ins Rack | Sie bleibt im Mix-Patch beim Doppelgänger. Der Mixer bekommt sie als fünften Eingang und zwei Spalten „Rack 1“ und „Rack 2“ für UltraLite OUT 5 und OUT 6. So kann jede Stimme ins Rack. Im Rack geht sie über Messor R an Splice B. Im Rack darf sie still sein, wenn das Saxophon schweigt. | 2026-11-13 |
-| Anreicherung | Kein eigener Sägezahn. `a196` rastet auf das Saxophon ein, und ein zweiter Platz Phase Distortion im Rack-Patch biegt direkt die Phase der PLL, statt einen eigenen Oszillator zu drehen. So beginnt jede Welle mit der des Saxophons, auch bei Vibrato und Glissando, und es klingt wie ein Instrument mit mehr Obertönen. Morph wählt die Farbe: Sinus, Sägezahn, Rechteck, Puls, Resonanz. Das Unison kommt aus dem Chor von 8 PLLs, jede mit eigener Phase. Alle Ideen zum Anreichern wirken auf diesen Platz. Die Phase Distortion mit dem Doppelgänger bleibt davon getrennt im Mix-Patch. | 2026-11-13 |
+| Anreicherung | Kein eigener Sägezahn. `a196` rastet auf das Saxophon ein, und ein zweiter Platz Phase Distortion biegt direkt die Phase der PLL, statt einen eigenen Oszillator zu drehen. So beginnt jede Welle mit der des Saxophons, auch bei Vibrato und Glissando, und es klingt wie ein Instrument mit mehr Obertönen. Morph wählt die Farbe: Sinus, Sägezahn, Rechteck, Puls, Resonanz. Das Unison kommt aus dem Chor von 8 PLLs, jede mit eigener Phase. Alle Ideen zum Anreichern wirken auf diesen Platz. Die Phase Distortion mit dem Doppelgänger bleibt davon getrennt. **Seit dem 2026-12-19 im Mix-Patch statt im Rack-Patch,** nach „Ein- und Ausgänge“: an der PLL `platz23`, über UltraLite OUT 8 und Veils 4 ins Rack; der Chor ebenso. | 2026-11-13, umgezogen 2026-12-19 |
 | Interface für Proben | Das UltraLite ist das Interface für die Performance und alle Proben. Es kommt dafür vorübergehend aus dem Thon-Rack. Das iD14 bleibt am Mac mini der Installation. | 2026-11-13 |
 | Pods | Pod 34X hört: Disting mk4, Cosmotronic Messor, Joranalogue Contour 1, Select 2, Compare 2. Pod 48X formt: ES-8, DPW SW3 Splice, Persephone, Nonlinearcircuits The Big Room mit der Spirale Accutronics AMC2BF3, Fold 6, Polaris, HPO. Ohne Verteiler, jede Spannung hat ein Ziel. Chem LPG, Passive LPG und BHWR nutzt der Nutzer getrennt vom Rack. Die Spirale ist am Big Room getestet. | 2026-11-13 |
 | Fahne | Doppelt: Die Spirale im Big Room ist der Körper, ein Digitalhall in Max ihr Abbild im Raum. Der Digitalhall ist ein Platz „Fahne“ im Mix-Patch mit zwei Eingängen, dem trockenen Saxophon von IN 1 und der Spirale von IN 7. Ein Platz-Regler blendet zwischen beiden. Der Rack-Patch hat keinen Hall mehr. | 2026-11-13 |
-| Rack-Patch | Er macht aus dem Saxophon, was durchs Rack geht, und steuert das Rack. Plätze: Merkmale, PLL, Anreicherung, Formanten, Vocoder, Ringmodulation, Artefakte, Mischer, Takte und Gates, Rack, Modulations-Mixer. Er spielt nicht auf die Lautsprecher. Siehe „Der Rack-Patch“. | 2026-11-13 |
+| Rack-Patch | Er steuert das Rack mit Spannungen und Takten über den ES-8 und macht keinen Klang. Plätze: PLL und Hüllkurve auf dem Saxophon von ES-8 IN 1, Takte und Gates, Laguerre, Himmel, Rack, Modulations-Mixer; die Merkmale und die Stille kommen per UDP aus dem Mix-Patch. Merkmale, Anreicherung, Formanten, Vocoder, Ringmodulation und Artefakte sind am 2026-12-19 in den Mix-Patch gezogen, nach „Ein- und Ausgänge“. Siehe „Der Rack-Patch“. | 2026-11-13, neu gefasst 2026-12-19 |
 | Peter | Immer auf IN 3 und IN 4, Bass und Drums. Bis zur Probe am 2026-11-21 als frei geführt, weil Peter dort fehlte. | 2026-11-21 |
 | Maß und Spielansicht | Jeder Patch ist einheitlich gebaut: Schrift 12, Drehregler 40, Zeile und Knopf 22, Rasterzelle 24, 8 px Abstand, nichts überlappt, jedes Bedienfeld passt in sein Fenster. `zaehlen\max-bausteine\werkzeug\layout.py` prüft das. Der Mix-Patch öffnet in einer Spielansicht nur mit dem, was man spielt; die Bauansicht behält die Verkabelung. Ein Platz zeigt sein Bedienfeld fest oder auf Knopfdruck. | 2026-11-22 |
 | Rack nach der ersten Probe | Ersetzt die Zeile „Pods“ und den Weg im Rack aus „Phase Distortion ins Rack“. Disting und Persephone fallen weg. Neu sind Tunefish Veils und Joranalogue Add 2 im Pod 48X und, außerhalb der Pods, Herzlich Passive LPG und Chem LPG. Fold 6 zieht in den Pod 34X. MAIN OUT L und R gehen ins Rack, weil sie mit 4,6 V mehr Spannung geben als OUT 1–8 mit 3,5 V: Saxophon und Phase Distortion gehen von dort direkt in den Messor. OUT 5 bis 8 gehen durch Veils, das ihre Spannung hebt; seine Knöpfe sind dort Griffe. Saxophon und Phase Distortion können unabhängig, abhängig, im Wechsel oder verflochten klingen, siehe „Saxophon und Phase Distortion“. Anlass aus der Probe: Der Weg ins Rack war zu leise, und die Phase Distortion war über GAIN CV des Messor immer an das Saxophon gebunden. Details unter „Die Module“. | 2026-11-21 |
@@ -141,14 +141,16 @@ Das Gerät hat 8 analoge Eingänge: 2 mit Vorverstärker, 6 Line. Damit sind all
 |---|---|
 | OUT 1–3 | Genelec 1–3, dieselben Kabel wie am iD14 |
 | OUT 4 | Geist, direkt an seinen Lautsprecher |
-| MAIN OUT L | Saxophon direkt aus CueMix FX, ohne Rechner, an Messor L. Dazu kann eine Spalte des Mixers jede Stimme legen. Seit dem 2026-11-21, vorher OUT 5. |
-| MAIN OUT R | Phase Distortion an Messor R, aus einer Spalte des Mixers. Seit dem 2026-11-21, vorher OUT 6. |
-| OUT 5 | Pulse aus den Onsets einer Stimme, wählbar, voreingestellt Peter 2 an IN 4, über Veils 3 an Chem LPG 1 CV. Im Mix-Patch der Platz Onsets, `huellkurve` beim Auslösen. |
-| OUT 6 | Stille aller Stimmen als Spannung, über Veils 4 an Big Room CV FB. Im Mix-Patch der Platz Stille, `huellkurve` folgt allen Stimmen, umgekehrt. |
-| OUT 7 | Abhängigkeit als Spannung, über Veils 1 an Messor GAIN. Im Mix-Patch der Platz Abhängigkeit, `huellkurve` folgt dem Saxophon. |
-| OUT 8 | der Geist, über Veils 2 und Chem LPG 1 an Big Room IN WET |
+| MAIN OUT L | Saxophon roh aus CueMix FX, ohne Rechner, an ES-8 IN 1: der Eingang für Hüllkurve und PLL im Rack-Patch. Max legt hier nichts auf. Seit dem 2026-12-19 wieder so; vom 2026-12-11 an kam es aus Max. |
+| MAIN OUT R | Phase Distortion des Doppelgängers an Splice B1, aus dem Mixer Rack. Seit dem 2026-11-21, vorher OUT 6; die Abhängigkeit multipliziert sie in Max. |
+| OUT 5 | Saxophon aus Max, dazu jede Bearbeitung über den Mixer Rack, über Veils 1 an Passive LPG 1 IN. Seit dem 2026-12-19; bis dahin kam das Saxophon über ES-8 OUT 1 aus dem Rack-Patch. |
+| OUT 6 | der Geist, über Veils 2 an Chem LPG 1 IN, dann Big Room IN WET. Bis zum 2026-12-19 auf OUT 8. |
+| OUT 7 | Pulse aus den Onsets einer Stimme, wählbar, voreingestellt Peter 2 an IN 4, über Veils 3 an Chem LPG 1 CV. Im Mix-Patch der Platz Onsets, `huellkurve` beim Auslösen. Bis zum 2026-12-19 auf OUT 5. |
+| OUT 8 | die Anreicherung, über Veils 4 an einen freien Eingang von Add 2, mit in den Big Room. Seit dem 2026-12-19. |
 
-**Seit dem 2026-11-22 kommt jeder Rack-Ausgang aus dem Mixer Rack im Mix-Patch:** Zeilen Abhängigkeit, Onsets, Stille, Phase Distortion, Geist, Yoga 1, Yoga 2, Peter 2; Spalten OUT 5 bis 8, MAIN L und R. Die Belegung oben ist sein Weg beim Laden; jede Stimme lässt sich umlegen.
+**Die Stille geht seit dem 2026-12-19 nicht mehr über das UltraLite,** sondern als langsamer Wert per UDP an den Rack-Patch und von ES-8 OUT 1 an Big Room CV FB. Bis dahin OUT 6 über Veils 4. Die Abhängigkeit wirkt seit dem 2026-12-10 in Max auf MAIN R, OUT 7 an Messor GAIN gibt es nicht mehr.
+
+**Seit dem 2026-11-22 kommt jeder Rack-Ausgang aus dem Mixer Rack im Mix-Patch:** Zeilen Abhängigkeit, Onsets, Stille, Phase Distortion, Geist, Yoga 1, Yoga 2, Peter 2; Spalten OUT 5 bis 8, MAIN L und R. Nach dem 2026-12-19 bleibt MAIN L dort leer und die Stille geht heraus (`mix P46`). Die Belegung oben ist sein Weg beim Laden; jede Stimme lässt sich umlegen.
 | PHONES | Abhören |
 
 **Die Ausgänge sind DC-gekoppelt** (Katalog, mit den Spannungen: MAIN 4,6 V, OUT 1–8 3,5 V). **MAIN folgt dem Lautstärkeknopf vorne,** er steht deshalb auf voll und bleibt dort. Vor OUT 1–4 steht deshalb in Max immer `dcblock` und ein Limiter, zum Schutz von Genelec und Röhren.
@@ -248,10 +250,9 @@ Was die Merkmale in der Stille tun, steht unter „Festgelegt“ in der Zeile �
 ```mermaid
 flowchart TD
   S["Saxophon, MIC 1"] -->|direkt| A["Mix-Patch<br/>Analyse, Fahne"]
-  S -->|"CueMix, MAIN L"| M["Messor L<br/>Pegel, runden"]
-  H["Mix-Patch: Abhängigkeit<br/>OUT 7, Veils 1"] -->|GAIN CV| M
-  M -->|ES-8 IN 1| X["Rack-Patch: PLL,<br/>Anreicherung, Vocoder,<br/>Artefakte"]
-  X -->|ES-8 OUT 1| F["Rack: Passive LPG, Splice, Add 2,<br/>Big Room, Fold 6, Polaris"]
+  S -->|"CueMix, MAIN L, ES-8 IN 1"| X["Rack-Patch: PLL, Hüllkurve<br/>Gates und Takte"]
+  A -->|"OUT 5, Veils 1"| F["Rack: Passive LPG, Splice, Add 2,<br/>Big Room, Fold 6, Polaris, Messor"]
+  X -->|"ES-8 OUT 2, 3, 4, 7"| F
   F -->|"HPO, IN 7"| A
 ```
 
@@ -261,14 +262,14 @@ Der Rack-Patch hängt am ES-8. **Die Fahne entsteht im Rack, hinter dem Gate.** 
 |---|---|---|---|
 | Transienten runden | Rack, vor Max | Messor L: kurzer Attack, Ratio jenseits von „limit“. Über GAIN CV öffnet ihn die Spannung des Reglers „Abhängigkeit“ aus dem Mix-Patch. | Attack, Ratio, Knopf von Veils 1 |
 | Pegel heben | Rack, vor Max | Der Messor hebt Line-Pegel von MAIN L um bis zu +17 dB. | Gain |
-| Anreicherung | Rack-Patch | `a196` rastet ein, die Phase Distortion biegt seine Phase. Morph wählt Sinus, Sägezahn, Rechteck, Puls oder Resonanz. | Preset |
-| Unison | Rack-Patch | Der Chor aus `a196_test.maxpat`: 8 PLLs, um −3 bis +3 Hz verstimmt, jede biegt ihre eigene Phase. | Preset, Toggle |
+| Anreicherung | Mix-Patch, seit dem 2026-12-19 | `a196` rastet ein, die Phase Distortion biegt seine Phase. Morph wählt Sinus, Sägezahn, Rechteck, Puls oder Resonanz. | Preset |
+| Unison | Mix-Patch, seit dem 2026-12-19 | Der Chor aus `a196_test.maxpat`: 8 PLLs, um −3 bis +3 Hz verstimmt, jede biegt ihre eigene Phase. | Preset, Toggle |
 | Gate nach Tonhöhe | Rack-Patch | Das Rechteck der PLL ist der Takt von `rung_divisions`, Audiorate geht. Der 1-Bit-Ausgang geht über ES-8 OUT 4 an Compare 2. | Preset |
 | Gate nach Lautstärke | Rack | Nach Art des SSG, siehe unten. | Rack, im Stillen |
 | Saxophon und Doppelgänger | Rack | Vier Spielweisen, siehe unten. | Schalter 1TO2 und A AUTO B an Splice, Platz Abhängigkeit |
 | Sättigung und Falten | Rack | Warm am Messor, Symmetry an Fold 6 für gerade Obertöne, danach Polaris. | Rack, in der Fahne |
 | Phase Distortion | Mix-Patch | Der Doppelgänger, über UltraLite MAIN R an Messor R und Splice B. | Platz-Regler |
-| Vocoder | Rack-Patch | Das Saxophon formt die Anreicherung. | Preset |
+| Vocoder | Mix-Patch, seit dem 2026-12-19 | Das Saxophon formt die Anreicherung. | Preset |
 | Fahne | Rack und Mix-Patch | Die Spirale im Big Room, dazu der Platz „Fahne“ im Mix-Patch, siehe dort. ES-8 OUT 8 dreht den Big Room beim Spielen Richtung trocken. | Feedback am Big Room, Platz „Fahne“ im Mix-Patch |
 
 **Saxophon und Phase Distortion, festgelegt am 2026-11-21.** Der Messor hat einen Eingang GAIN CV für L und R zusammen. Der Platz Abhängigkeit im Mix-Patch gibt ihm die Spannung, über OUT 7 und Veils 1. Er lädt `huellkurve`, die dem Saxophon folgt, mit zwei Reglern: Versatz hält den Messor offen, das ist der unabhängige Teil; Höhe folgt der Lautstärke, das ist der abhängige. Festgelegt am 2026-11-21 statt eines einzelnen Reglers, wie Offset und CV an Veils. Splice hat zwei Seiten. Der Schalter 1TO2 oben kopiert A1 und B1 auf Seite 2, unten bleibt Seite 2 leer und still (Handbuch MAN-SW3). Add 2 summiert beide Seiten.
@@ -286,27 +287,22 @@ Bei „Abhängig“ öffnet die Hüllkurve auch Messor L. Das Saxophon geht dann
 
 ### Der Rack-Patch
 
-Max spricht pro Instanz nur ein Interface an, und Steuerspannung ins Rack kann nur das ES-8. Deshalb läuft eine zweite Max-Instanz am ES-8. **Sie macht aus dem Saxophon, was durchs Rack geht, und steuert das Rack.** Sie hört nur ES-8 IN 1, das Saxophon nach dem Messor. Jeder Teil ist ein Platz.
+Max spricht pro Instanz nur ein Interface an. Deshalb läuft eine zweite Max-Instanz am ES-8. **Sie steuert das Rack mit Spannungen und Takten und macht keinen Klang,** seit dem 2026-12-19 nach „Ein- und Ausgänge“. Sie hört nur ES-8 IN 1, das Saxophon roh aus CueMix FX auf MAIN L. Jeder Teil ist ein Platz.
 
 | Platz | Aufgabe | Was man hört |
 |---|---|---|
-| merkmale | Dasselbe Modul wie im Mix-Patch, auf dem Saxophon: Lautheit, Tonhöhe, Konfidenz, Centroid, Flatness, Onsets. | nichts, Quelle für die Modulation |
-| PLL | `a196` rastet ein. Seine Phase geht an die Anreicherung, sein Rechteck an die Takte. | nichts, Steuersignale |
-| Anreicherung | Phase Distortion, die die Phase der PLL biegt, mit Morph und Unison. | das Saxophon mit mehr Obertönen |
-| Formanten | Filterbank mit zwei Reglern, „schmaler“ und „zur Mitte“, siehe unten. | das Saxophon wie aus einem Modell |
-| Vocoder | Das Saxophon formt die Anreicherung, sie bekommt seinen Rhythmus und seine Formanten. | ein schneidender Klang, der spricht |
-| Ringmodulation | Saxophon mal Anreicherung, in `gen~` | Summen- und Differenztöne |
-| Artefakte | Subsample-Regler, Takt an der PLL, Bits schalten, Wrap statt Clip | siehe „Die Artefakte in der Performance“ |
-| Mischer | Wie viel von jedem Platz auf ES-8 OUT 1 geht | die Mischung ins Rack |
-| Takte und Gates | `rung-divisions` am Rechteck der PLL: Gate nach Tonhöhe auf OUT 4, langsamer Takt mit `chance 0,1` auf OUT 3. Die Hüllkurve aus IN 1 zweimal, auf OUT 2 und OUT 7. | nichts, das Rack schaltet damit |
-| Rack | Seine Platz-Regler sind OUT 5 (Fold 6), OUT 6 (Polaris) und OUT 8 (Big Room, trocken–nass). So wird jede Steuerspannung ins Rack ein Ziel im Modulations-Mixer. | das Rack bewegt sich mit dem Spiel |
-| Modulations-Mixer | Wie im Mix-Patch. Quellen: Merkmale, Frequenz der PLL, Hüllkurve. Ziele: alle Plätze hier. | |
+| PLL | `a196` rastet ein. Sein Rechteck taktet die Gates. Die Anreicherung hat ihre eigene PLL im Mix-Patch. | nichts, Steuersignale |
+| Hüllkurve | folgt dem Saxophon für das Gate nach Lautstärke | nichts |
+| Takte und Gates | `rung-divisions` am Rechteck der PLL: Gate nach Tonhöhe auf OUT 4, langsamer Takt mit `chance 0,1` auf OUT 3. Die Hüllkurve zweimal, auf OUT 2 und OUT 7. | nichts, das Rack schaltet damit |
+| Laguerre, Himmel | Steuermodule, die das Rack bewegen | nichts |
+| Rack | Seine Platz-Regler sind OUT 5 (Fold 6), OUT 6 (Polaris), OUT 8 (Big Room, trocken–nass) und OUT 1 (Big Room CV FB, die Stille). So wird jede Steuerspannung ins Rack ein Ziel im Modulations-Mixer. | das Rack bewegt sich mit dem Spiel |
+| Modulations-Mixer | Wie im Mix-Patch. Quellen: die Merkmale und die Stille per UDP aus dem Mix-Patch, Frequenz der PLL, Hüllkurve. Ziele: alle Plätze hier. | |
 
 **Beispiele für Modulation ins Rack:** Der Centroid öffnet Polaris, hell gespielt wird die Fahne hell. Die Flatness faltet an Fold 6, der Atem im Ton faltet die Fahne. Die Lautheit, negativ, öffnet die Spirale: Je leiser, desto nasser.
 
-**Was er nicht macht:** Er spielt nicht auf die Lautsprecher, alles geht durchs Rack und kommt auf IN 7 im Mix-Patch an. Er hat keinen Hall. Er rechnet nicht am Geist, Analyse, Geist und Doppelgänger bleiben im Mix-Patch.
+**Was er nicht macht:** Er macht keinen Klang und spielt nicht auf die Lautsprecher. Er analysiert nicht: Merkmale, Analyse, Geist, Doppelgänger, Anreicherung, Formanten, Vocoder, Ringmodulation und Artefakte laufen im Mix-Patch. Er hat keinen Hall.
 
-**Zwischen den Instanzen** geht seit dem 2026-11-26 nur die Nummer des Presets, per `udpsend` vom Mix-Patch zum Rack-Patch. Bis dahin sollten das z des Lightpads und die Tasten der Looper hinüber.
+**Zwischen den Instanzen** gehen per UDP Zustand und Trigger, langsame Werte und Anzeige, nach den Regeln in `zaehlen\wwww-performance\README.md`, „Wie hier gebaut wird“. Seit dem 2026-11-26 die Nummer des Presets, seit dem 2026-12-04 Pegel und Wege für das Signalnetz, mit `vertrag.json` `v004` die Merkmale und die Stille.
 
 ### Die Anreicherung
 
@@ -319,7 +315,7 @@ Max spricht pro Instanz nur ein Interface an, und Steuerspannung ins Rack kann n
 | Wavefolding, moduliert | Rack: Fold 6, von Hand oder per Hüllkurve |
 | Resonanter Filter | Rack: Polaris |
 | Exciter | Mix-Patch, Hochpass mit `tanh` wie in `artefakte.md` |
-| Vocoder mit Sägezahn-Träger | Rack-Patch, die Anreicherung ist der Träger |
+| Vocoder mit Sägezahn-Träger | Mix-Patch, die Anreicherung ist der Träger |
 | Unison | Chor aus 8 PLLs, jede mit eigener Anreicherung |
 | Morphing über Zeit | Offen seit dem 2026-11-26. Möglich wäre ein Klick, der in fester Zeit zum nächsten Preset blendet. |
 | Bitcrusher | siehe Artefakte, unten |
@@ -362,7 +358,7 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 |---|---:|---|---|
 | Expert Sleepers ES-8 | 8 | steckt schon | Rack-Patch ans Rack |
 | DPW Design SW3 Splice | 6 | Pod 104X | Saxophon (A) und Doppelgänger (B) auf zwei Seiten, für die vier Spielweisen |
-| Tunefish Modular Veils | 10 | Pod 104X | vier VCAs mit Verstärkung für die Steuerspannungen und den Geist aus OUT 5 bis 8. Die Knöpfe sind Griffe: wie hart ein Onset anschlägt, wie nah die Spirale ans Selbstschwingen kommt. |
+| Tunefish Modular Veils | 10 | Pod 104X | vier VCAs mit Verstärkung für UltraLite OUT 5 bis 8, die Buchsen mit 3,5 V: Saxophon, Geist, Onsets, Anreicherung. Die Knöpfe sind Griffe: wie hart ein Onset anschlägt, wie nah die Spirale ans Selbstschwingen kommt. |
 | Joranalogue Add 2 | 2 | Pod 48X | summiert Splice OUT 1 und OUT 2 |
 | Nonlinearcircuits The Big Room | 10 | Rack 84 HP | treibt die Spirale Accutronics AMC2BF3, Mischung trocken–nass per CV, Rückkopplung per CV aus der Stille |
 | Intellijel Polaris | 10 | Pod 64X | filtert die Fahne resonant |
@@ -377,10 +373,11 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 
 **Die Wege:**
 
-- **Eingang:** UltraLite MAIN L (Saxophon, CueMix) an Messor L, Messor L an ES-8 IN 1. UltraLite MAIN R (Phase Distortion) an Messor R, Messor R an Splice B1. UltraLite OUT 7 über Veils 1 an Messor GAIN.
-- **Hauptweg:** ES-8 OUT 1 an Passive LPG 1, dann Splice A1. Splice OUT 1 und OUT 2 an Add 2, dann Big Room IN WET/DRY, Fold 6, Polaris, HPO L, UltraLite IN 7.
-- **Der Geist in der Spirale:** UltraLite OUT 8 über Veils 2 an Chem LPG 1, dann Big Room IN WET. Seine CV kommt von OUT 5 über Veils 3: Pulse aus den Onsets einer Stimme, voreingestellt die Drums von Peter.
-- **Die Stille:** UltraLite OUT 6 über Veils 4 an Big Room CV FB. In den Pausen wächst die Rückkopplung der Spirale.
+- **Eingang:** UltraLite MAIN L (Saxophon roh, CueMix) an ES-8 IN 1. UltraLite MAIN R (Phase Distortion des Doppelgängers) an Splice B1. Seit dem 2026-12-10 sitzt der Messor am Ende, vor dem HPO.
+- **Hauptweg:** UltraLite OUT 5 über Veils 1 an Passive LPG 1, dann Splice A1 (bis zum 2026-12-19 ES-8 OUT 1). Splice OUT 1 und OUT 2 an Add 2, dann Big Room IN WET/DRY, Fold 6, Polaris, HPO L, UltraLite IN 7.
+- **Der Geist in der Spirale:** UltraLite OUT 6 über Veils 2 an Chem LPG 1, dann Big Room IN WET. Seine CV kommt von OUT 7 über Veils 3: Pulse aus den Onsets einer Stimme, voreingestellt die Drums von Peter.
+- **Die Stille:** ES-8 OUT 1 an Big Room CV FB, als langsamer Wert per UDP aus dem Mix-Patch. In den Pausen wächst die Rückkopplung der Spirale.
+- **Die Anreicherung:** UltraLite OUT 8 über Veils 4 an einen freien Eingang von Add 2, mit in den Big Room.
 
 **Die Spirale** AMC2BF3 hat 150 Ω am Eingang und 1500 Ω am Ausgang. Die Bauanleitung des Big Room verlangt 4FB3A1B mit 1475 Ω und 2250 Ω. Der Nutzer hat sie am Big Room getestet, sie passt.
 
@@ -388,9 +385,9 @@ Beide Pods werden frei bestückt, zusammen 82 HP, nur aus dem Bestand. Festgeleg
 
 | Buchse | Signal |
 |---|---|
-| IN 1 | Saxophon vom Messor L |
+| IN 1 | Saxophon roh, von UltraLite MAIN L (CueMix) |
 | IN 2–4 | frei |
-| OUT 1 | Hauptweg aus dem Mischer des Rack-Patch, an Splice A |
+| OUT 1 | Stille an Big Room CV FB, seit dem 2026-12-19; vorher der Hauptweg |
 | OUT 2 | Hüllkurve an Contour 1, Smooth |
 | OUT 3 | langsamer Takt an Select 2 |
 | OUT 4 | Gate nach Tonhöhe an Compare 2 |
@@ -479,13 +476,15 @@ Der Rückweg ist derselbe. Die Installation rechnet dabei auf dem Mac mini weite
 
 ### Die Artefakte in der Performance
 
+**Seit dem 2026-12-19 im Mix-Patch statt im Rack-Patch,** nach „Ein- und Ausgänge“: Sie formen Klang. Ins Rack gehen sie über UltraLite OUT 5.
+
 | Methode | Wo | Wie |
 |---|---|---|
-| Subsample-Regler, `artefakte-digital.md` | Rack-Patch | `a196` gibt einen naiven Sägezahn aus, also mit Aliasing. Der Mix mit `go.ramp.aa` ist der Regler zwischen rau und sauber. |
-| Takt an der PLL, neu | Rack-Patch | Der Takt des Haltens ist ein Vielfaches der gefundenen Tonhöhe. Siehe unten. |
-| Bits schalten | Rack-Patch | Formel aus `artefakte-digital.md`. |
-| Numerischer Überlauf | Rack-Patch | Wrap statt Clip, in der Fahne. |
-| Formanten zu schmal und zur Mitte, aus der Notiz zu `artefakte.md` | Rack-Patch | oben unter „Die Anreicherung“ |
+| Subsample-Regler, `artefakte-digital.md` | Mix-Patch | `a196` gibt einen naiven Sägezahn aus, also mit Aliasing. Der Mix mit `go.ramp.aa` ist der Regler zwischen rau und sauber. |
+| Takt an der PLL, neu | Mix-Patch | Der Takt des Haltens ist ein Vielfaches der gefundenen Tonhöhe. Siehe unten. |
+| Bits schalten | Mix-Patch | Formel aus `artefakte-digital.md`. |
+| Numerischer Überlauf | Mix-Patch | Wrap statt Clip, in der Fahne. |
+| Formanten zu schmal und zur Mitte, aus der Notiz zu `artefakte.md` | Mix-Patch | oben unter „Die Anreicherung“ |
 | Saxophon durch das Modell, `modelle.md` | Installationsrechner | BRAVE, nur wenn das Saxophon live hineingeht. Möglich über OUT 8 in iD14 In 2, zurück über Out 4. Vorerst draußen, bis der Rest steht. |
 
 **Takt an der PLL.** In `artefakte-digital.md` steht: Teilt der Ton die Rate glatt, fällt jede Faltung auf eine Harmonische. Das wird hier ein Regler: Der Takt folgt dem Saxophon, und das Verhältnis entscheidet. Gerechnet mit einem Sägezahn auf 233 Hz, Anteil der Energie neben den Harmonischen:
@@ -500,7 +499,7 @@ Rechnerisch bleibt das Saxophon also harmonisch und wird rau, oder es verliert d
 
 ### Latenz
 
-Zwei Max-Runden liegen auf dem Weg des Saxophons durch das Rack. Allein die Puffer kosten bei einem I/O-Vektor von 64 rund 5,3 ms, bei 128 rund 10,7 ms. Wandler und Treiber kommen dazu, das wird mit einem Klick gemessen. Der trockene Weg über `adc~ 1` kennt nur eine Runde. Das Abrunden im Rack läuft über CueMix und hat keine Rechnerlatenz.
+**Seit dem 2026-12-19 liegt eine Max-Runde auf dem Weg des Saxophons durch das Rack,** die des Mix-Patch: IN 1, Max, OUT 5. Die Puffer kosten bei einem I/O-Vektor von 64 rund 5,3 ms, bei 128 rund 10,7 ms. Wandler und Treiber kommen dazu, das wird mit einem Klick gemessen. Die Hüllkurve und die Gates im Rack-Patch hören das Saxophon über CueMix ohne Rechner, ihre Runde ist nur die des Rack-Patch; sie kommen also ungefähr gleichzeitig mit dem Saxophon am Passive LPG an. Bis dahin lagen zwei Runden auf dem Weg.
 
 ### Aufstellung
 
