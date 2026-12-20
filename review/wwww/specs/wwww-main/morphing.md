@@ -26,7 +26,7 @@ Stand 2026-11-04. **Alles hier ist ein Vorschlag, nichts ist gebaut oder gehört
 
 **Was hier steht:** was aus der Anleitung noch fehlt, wo jeder Parameter gebacken oder gerechnet wird und welche Widersprüche dabei aufgefallen sind.
 
-**Was hier nicht steht:** wie Morphing funktioniert. Das erklärt die Anleitung `specs\wwww-handy\raw\makro-morphing-maxmsp (2).md`. Die Datei ohne `(2)` ist derselbe Text ohne deine Markierungen.
+**Was hier nicht steht:** wie Morphing funktioniert. Das erklärt die Anleitung `specs\wwww-handy\raw\makro-morphing-maxmsp (2).md`. Sie ist die einzige Fassung, die Kopie ohne deine Markierungen ist seit dem 2026-12-20 gelöscht.
 
 **Verwandt:** `specs\wwww-handy\steuerung.md` (die Mischung auf dem Handy), `specs\wwww-installation\teppich.md` (das Versinken), `specs\wwww-installation\fdn.md` (der Regler `d`), `specs\wwww-installation\kommunikation.md` (was wo läuft), `learning\max-msp\fdn-7-bau-in-gen.md` (Glätten im FDN).
 
