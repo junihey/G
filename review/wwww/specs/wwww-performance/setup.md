@@ -42,8 +42,8 @@ Stand 2026-11-11. **Gebaut sind der Baustein `platz` und der Patch für die erst
 | Quelle | Was übernommen wird |
 | --- | --- |
 | `zaehlen\wwww-performance\platz-test\` | Die Grundstruktur aller Teile: Ein Platz ist ein `mcs.poly~`, lädt sein Modul zur Laufzeit und blendet bei einem Wechsel über einen zweiten Platz. |
-| `Desktop\fft\resynth\pmoscbank.maxpat` | Die Bank des Geists: 250 Oszillatoren mit Träger und Modulator, die PM-Tiefe als einziger Regler. |
-| `Desktop\fft\resynth\formant vocal parameters.maxpat` | 25 Modelle mit je 5 Formanten, die Grundlage der Regler „schmaler“ und „zur Mitte“. |
+| `Desktop\E in C importieren\fft\resynth\pmoscbank.maxpat` | Die Bank des Geists: 250 Oszillatoren mit Träger und Modulator, die PM-Tiefe als einziger Regler. |
+| `Desktop\E in C importieren\fft\resynth\formant vocal parameters.maxpat` | 25 Modelle mit je 5 Formanten, die Grundlage der Regler „schmaler“ und „zur Mitte“. |
 | `Desktop\fm pd\phasedistortion\rwle3_tonyobr.maxpat` | Der Notengeber der Phase Distortion, heute der Zufallsweg. |
 | `Desktop\fm pd\phasedistortion\rwle3._casio_cz.maxpat` | Morph und Spread der Phase Distortion. |
 | `zaehlen\max-bausteine\a-196\`, darin `a196_test.maxpat` | Die PLL im Rack-Patch und der Chor aus 8 verstimmten PLLs. |
@@ -68,7 +68,7 @@ Stand 2026-11-11. **Gebaut sind der Baustein `platz` und der Patch für die erst
 |---|---|---|
 | Besetzung | Peter: Bass, Drums. Yoga: Flöten, Sampler, FM-Synth, Lyra. Dazu das Saxophon. | 2026-11-04 |
 | Mix-Patch | Ein gemeinsamer Max-Patch, in den alle Signale gehen. Er ist Mixer und Panner. | 2026-11-04 |
-| Vierte Stimme | Aus der Analyse der drei Stimmen, nüchterne Resynthese über die FM- oder PM-Bank in `Desktop\fft\resynth`. | 2026-11-04 |
+| Vierte Stimme | Aus der Analyse der drei Stimmen, nüchterne Resynthese über die FM- oder PM-Bank in `Desktop\E in C importieren\fft\resynth`. | 2026-11-04 |
 | Vierter Lautsprecher | Direkt an OUT 4, seit dem 2026-11-21 ohne den Organ Drive davor. Der Lautsprecher ist der Geist, mit zwei Stoffen: Hahnentritt-Jacquard und Kubus-Schal, beide schwarz-weiß. | 2026-11-04 |
 | Interface | Peter und Yoga liefern je zwei Line-Signale ins UltraLite mk3, von dort gehen sie in den Mix-Patch. Was sie davor benutzen, ist ihre Sache. Es bleibt beim UltraLite. | 2026-11-23 |
 | Rechner | Mix-Patch und Rack-Patch laufen auf dem PC (20 Kerne, 32 GB, Windows 11). Die Installation bleibt auf dem Mac mini. | 2026-11-04 |
