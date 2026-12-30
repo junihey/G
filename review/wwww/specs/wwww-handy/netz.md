@@ -1,13 +1,14 @@
 ---
 tags: [spec, wwww-handy, netz]
 created: 2026-11-27
+updated: 2026-12-30
 topic: 'Wie die OpenUtau-Samples auf dem Handy durch Schnatz, Loris, RAVE und FFT laufen -- die Mitte eines Felds bearbeitet, der Rand faerbt, die Grenze verbindet, mit einer Obergrenze fuer die Rechenlast'
-verification: 'Vom Nutzer am 2026-11-27 im Gespraech festgelegt: der Schnatz spielt die Samples unbearbeitet, jedes Feld hat Loris, RAVE oder beide, FFT-Effekte am Rand, FFT-Verbinder zwischen zwei Feldern. Die drei Regeln, die Zerlegung in Feldern mit beiden und der Verbinder nach Flugrichtung kommen von Claude; der Nutzer nahm sie mit "genau so" an. Nichts davon ist gebaut oder auf einem Handy gemessen.'
+verification: 'Vom Nutzer am 2026-11-27 im Gespraech festgelegt: der Schnatz spielt die Samples unbearbeitet, jedes Feld hat Loris, RAVE oder beide, FFT-Effekte am Rand, FFT-Verbinder zwischen zwei Feldern. Die drei Regeln, die Zerlegung in Feldern mit beiden und der Verbinder nach Flugrichtung kommen von Claude; der Nutzer nahm sie mit "genau so" an. Keine digitalen Artefakte auf dem Handy: am 2026-12-30 vom Nutzer festgelegt, von Claude vorgeschlagen. Nichts davon ist gebaut oder auf einem Handy gemessen.'
 ---
 
 # Netz — wie die Samples durch die Felder laufen
 
-Stand 2026-11-27. **Nichts davon ist gebaut.**
+Stand 2026-12-30. **Nichts davon ist gebaut.**
 
 > [!abstract] Die Mitte bearbeitet, der Rand färbt, die Grenze verbindet
 > Die OpenUtau-Samples sind die Grundlage. Der Schnatz spielt sie unbearbeitet, jedes Feld schickt sie durch Loris, durch RAVE oder durch beide. Am freien Rand eines Felds färbt ein FFT-Effekt, wo sich zwei Felder überlappen, verbindet sie ein FFT-Verbinder. Auf dem Handy läuft nie mehr als ein RAVE und eine FFT zugleich.
@@ -104,6 +105,8 @@ Dieselbe Grenze klingt hin und zurück anders. Weitere Verbinder für einzelne G
 | **Phasen streuen** | macht den Klang zu Rauschen, das sich wieder zurückdrehen lässt |
 
 **Latent Generation ist kein Effekt, sondern die Karte.** Jeder Frame der Samples liegt nach Helligkeit und Energie auf einer xy-Fläche, `fluid.mlpregressor~` füllt die Lücken. Sie wird am PC berechnet. Der Schnatz liest daraus seine Körner (`welt.md`).
+
+**Digitale Artefakte wie Aliasing oder weniger Bits gibt es auf dem Handy nicht**, festgelegt am 2026-12-30. Das Handy ist das Nahe in der Hand, Aliasing heißt Entfernung und gehört dem Raum (`specs\wwww-installation\artefakte-digital.md`, „Welches Artefakt wo sitzt“).
 
 ## Was höchstens gleichzeitig läuft
 

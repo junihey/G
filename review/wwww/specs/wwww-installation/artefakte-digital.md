@@ -2,13 +2,13 @@
 tags: [spec, wwww-installation, wwww-handy, artefakte, aliasing]
 created: 2026-11-04
 topic: 'Wie wwww die Artefakte digitaler Klangverarbeitung zum Gestaltungsmittel macht -- Aliasing zuerst, jede Methode mit einem Regler zwischen sauber und kaputt, und wie sie in Max/MSP, RNBO und Python umgesetzt wird'
-verification: 'Ziel und Schwerpunkt Aliasing vom Nutzer im Gespraech am 2026-11-04. Artefakte, acht Methoden und Startwerte aus der vom Nutzer eingefuegten Recherche vom 2026-11-02 (raw\20261102 artefakte-digital recherche.md), diese Werte nicht bestaetigt. Biscuit-Angaben aus dem Handbuch von Oto Machines (Copyright 2009, PDF unter otomachines.com, gelesen am 2026-11-04). Buch-Angaben aus 18 Fotos in specs\wwww-installation\raw\subsample, Generating Sound & Organizing Time von Graham Wakefield und Gregory Taylor; Patchnamen im Paket Documents\Max 9\Packages\GeneratingSoundAndOrganizingTime nachgesehen, Patches nicht geoeffnet. Max-Objekte sah~, degrade~, downsamp~ in den Refpages von Max 9 nachgesehen, samphold~ gibt es dort nicht. Alle dB-Zahlen am 2026-11-04 mit raw\artefakte-digital-messung.py gerechnet (48 kHz oder 44,1 kHz, FFT 32768 Punkte, Hann-Fenster), Ergebnis in logs\artefakte-digital-messung.log. Regler, Rueckwaerts-Leiter und Zuordnung zu wwww am selben Tag vorgeschlagen, nicht bestaetigt. Nichts gebaut, nichts gehoert.'
-updated: 2026-11-04
+verification: 'Ziel und Schwerpunkt Aliasing vom Nutzer im Gespraech am 2026-11-04. Artefakte, acht Methoden und Startwerte aus der vom Nutzer eingefuegten Recherche vom 2026-11-02 (raw\20261102 artefakte-digital recherche.md), diese Werte nicht bestaetigt. Biscuit-Angaben aus dem Handbuch von Oto Machines (Copyright 2009, PDF unter otomachines.com, gelesen am 2026-11-04). Buch-Angaben aus 18 Fotos in specs\wwww-installation\raw\subsample, Generating Sound & Organizing Time von Graham Wakefield und Gregory Taylor; Patchnamen im Paket Documents\Max 9\Packages\GeneratingSoundAndOrganizingTime nachgesehen, Patches nicht geoeffnet. Max-Objekte sah~, degrade~, downsamp~ in den Refpages von Max 9 nachgesehen, samphold~ gibt es dort nicht. Alle dB-Zahlen am 2026-11-04 mit raw\artefakte-digital-messung.py gerechnet (48 kHz oder 44,1 kHz, FFT 32768 Punkte, Hann-Fenster), Ergebnis in logs\artefakte-digital-messung.log. Regler, Rueckwaerts-Leiter und Zuordnung zu wwww am selben Tag vorgeschlagen, nicht bestaetigt. Orte und Bedeutung der Artefakte in Teppich, Netz A und auf dem Handy am 2026-12-30 vom Nutzer festgelegt, von Claude vorgeschlagen. Nichts gebaut, nichts gehoert.'
+updated: 2026-12-30
 ---
 
 # Artefakte des Digitalen — Aliasing als Gestaltungsmittel
 
-Stand 2026-11-04. **Nichts davon ist gebaut oder gehört.** Die Zahlen sind gerechnet.
+Stand 2026-12-30. **Nichts davon ist gebaut oder gehört.** Die Zahlen sind gerechnet.
 
 > [!abstract] Jede Methode macht aus einer Grenze des Rasters einen Regler
 > Digitaler Klang hat zwei Raster: die Samplerate für die Zeit und die Bits für die Amplitude. Was über die halbe Samplerate reicht, faltet zurück, und dieses Aliasing ist hier das Hauptmaterial. Unten stehen zehn Artefakte und elf Methoden, jede mit einem Regler, dessen eines Ende sauber klingt. Festgelegt sind das Ziel, der Schwerpunkt und die Umgebungen, alles andere ist ein Vorschlag.
@@ -43,6 +43,17 @@ Stand 2026-11-04. **Nichts davon ist gebaut oder gehört.** Die Zahlen sind gere
 | Ziel | Die Artefakte digitaler Klangverarbeitung werden hervorgehoben und zum Gestaltungsmittel. | 2026-11-04 |
 | Schwerpunkt | Aliasing, also die Faltung von Frequenzen an der halben Samplerate. | 2026-11-04 |
 | Umgebungen | Max/MSP, RNBO und Python. | 2026-11-02 |
+| Orte in der Installation | Netz B, Netz A und Handy haben je eine Rolle, siehe unten. | 2026-12-30 |
+
+### Welches Artefakt wo sitzt
+
+| Ort | Artefakt | Was es bedeutet | Wer steuert |
+|---|---|---|---|
+| Teppich, Netz B | Aliasing am Abgriff der Stimmen-Leitung | Entfernung | die Hörweite über das Echo `k` (`teppich.md`, „Aliasing am Abgriff“) |
+| Teppich, Netz A | weniger Bits, einer der Fehler im Rücklauf | falsche Erinnerung | die Fehlerstärke `ε` (`fdn.md`, „Die Fehler in Netz A“) |
+| Handy | keins | Die Hand ist nah, der Raum ist fern. | – |
+
+In der Performance sind die Artefakte Spielweise und an diese Bedeutungen nicht gebunden (`specs\wwww-performance\setup.md`, „Die Artefakte in der Performance“).
 
 ---
 
@@ -293,8 +304,8 @@ Ganze Blocklängen geben also nur eine Untertonreihe der Samplerate. Das Buch be
 
 ## Was offen ist
 
-- **Welche Methoden live laufen und welche nur offline.** Auf dem Installationsrechner, auf den Handys oder in der Vorproduktion.
-- **Ob Aliasing Effekt oder eigene Klangquelle ist.** Bewegtes Aliasing auf einem festen Sinus wäre eine Klangquelle. `teppich.md` sagt: Der Teppich hat keinen eigenen Rauschgenerator. Danach dürfte dort nur der Effekt laufen.
+- **Welche Methoden in der Vorproduktion laufen.** Für Teppich und Handy ist es seit dem 2026-12-30 entschieden, siehe „Welches Artefakt wo sitzt“.
+- **Ob Aliasing Effekt oder eigene Klangquelle ist.** Bewegtes Aliasing auf einem festen Sinus wäre eine Klangquelle. `teppich.md` sagt: Der Teppich hat keinen eigenen Rauschgenerator. Dort läuft es deshalb seit dem 2026-12-30 nur als Effekt. Offen ist es für die anderen Orte.
 - **In welcher Reihenfolge die Artefakte verkettet werden.** Biscuit nimmt Takt, dann Bits, dann Filter. Ob auch die andere Reihenfolge trägt, ist nicht gehört.
 - **Wie weit der Takt sinken darf**, bevor das Material zusammenbricht.
 - **Welche Rolle die Bits neben dem Aliasing spielen.** Bit 8 um und der Tausch der Bits erzeugen rechnerisch viel Unharmonisches, ein Hörtest fehlt.
