@@ -100,6 +100,18 @@ Die Felder folgen im Ring dem Tierkreis. Feuer und Luft wechseln sich mit Erde u
 
 Verworfen: Die Arbeiten färben mit einer Klangsignatur auch die leeren Felder. Dann klänge ein Feld nach etwas, das nicht in ihm liegt.
 
+### Felder mit Arbeit
+
+**Festgelegt vom Nutzer am 2026-12-30:** In leeren Feldern steht der Klang ruhig, in Feldern mit Arbeit bewegt er sich mit dem Bild. Dass die Bewegung der Arbeiten den Klang beeinflusst, ist sein Gedanke, die drei Werte schlug Claude vor. **Jede Arbeit meldet Weite, Tempo und Wendung,** auch jede neue. Am Klang muss für sie nichts umgebaut werden.
+
+| Wert | Bei Peter | Bei Johannes | Im Klang |
+|---|---|---|---|
+| **Weite** | Abstand der Bilder vom Körper | Abstand der Ebenen voneinander | Loris: Die Teiltöne rücken auseinander. RAVE: z1 verschiebt sich. |
+| **Tempo** | wie schnell die Bilder fliegen | wie schnell sich die Ebenen bewegen | Die Silben folgen schneller oder langsamer aufeinander. |
+| **Wendung** | Ein Bild stülpt sich beim Boost um. | Der Leuchttisch wechselt zum Schwarzlicht. | Eine Silbe klingt rückwärts. |
+
+Steht eine Arbeit still, klingt ihr Feld so ruhig wie ein leeres. Pro Bild gehen nur diese drei Zahlen von JS an den Klang. Wie stark jeder Wert wirkt, entscheidet das Gehör.
+
 ### Wie sich der Ring füllt
 
 | Arbeiten | Was geschieht |
