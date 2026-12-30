@@ -124,7 +124,7 @@ Verworfen: zwei Arbeiten in einem Feld, denn nur diese beiden müssten teilen. E
 
 ### Die Mitte
 
-**Der Ring verwandelt, der Schnatz lässt die Silben ganz, die Mitte trennt sie.** Gedanke des Nutzers vom 2026-12-30: eine zeitliche Auflösung, in der sich Vokale und Konsonanten trennen. Vokale werden Melodien, Konsonanten Rhythmen. Die Ausarbeitung ist ein Vorschlag von Claude, entschieden ist nichts.
+**Der Ring verwandelt, der Schnatz lässt die Silben ganz, die Mitte trennt sie.** Festgelegt vom Nutzer am 2026-12-30. Die zeitliche Auflösung ist sein Gedanke: Vokale und Konsonanten trennen sich, Vokale werden Melodien, Konsonanten Rhythmen. Wie das im Einzelnen geht, steht in der Tabelle und ist ein Vorschlag von Claude.
 
 | Punkt | Wie |
 |---|---|
