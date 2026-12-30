@@ -137,7 +137,7 @@ Verworfen: zwei Arbeiten in einem Feld, denn nur diese beiden müssten teilen. E
 | **Speicher** | etwa 1 MB pro Arbeit: 8 Vokale zu 0,5 s und 12 Konsonanten zu 0,1 s, 48 kHz, 32 Bit. Der ganze Vers kommt dazu. |
 | **Was ruht** | Loris, RAVE und FFT. RAVE startet schon am Rand der Mitte wieder, mit Hysterese. |
 
-Der Schnatz könnte dieselben Gedichte mit der eigenen Stimme des Nutzers sprechen (sein Gedanke vom 2026-12-30, offen). Bisher spielt er die Aufnahmen aus OpenUtau und dem Multiverb.
+**Der Schnatz spricht die Gedichte mit der eigenen Stimme des Nutzers, gesprochen statt gesungen** (Nutzer, 2026-12-30). Zuerst kommt ein Gedicht als Probe. Bis dahin spielt er die Aufnahmen aus OpenUtau und dem Multiverb. Wohin die Multiverb-Aufnahmen danach gehören, ist offen.
 
 ## Drei Regeln
 
