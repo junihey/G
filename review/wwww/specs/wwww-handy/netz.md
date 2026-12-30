@@ -114,7 +114,7 @@ Schnatz-Körner, zwei Felder, ein RAVE, eine FFT und das Allpass-Netz. Diese Obe
 
 ## Weitere Netze, nur als Vorschlag
 
-Von Claude vorgeschlagen, vermerkt am 2026-12-30 auf Wunsch des Nutzers. **Nichts davon ist entschieden,** es gelten die Orte, Felder und Regeln oben.
+Von Claude am 2026-11-27 vorgeschlagen, vermerkt am 2026-12-30 auf Wunsch des Nutzers. E geht auf seinen Gedanken vom 2026-11-27 zurück: „loris und rave miteinander interagieren zu lassen wäre auch spannend für ein noch komplexeres netzwerk“. Danach wählte er wegen der Rechenlast neben three.js die Fassung oben. **Nichts davon ist entschieden,** es gelten die Orte, Felder und Regeln oben.
 
 | Netz | Wie es läuft | Verhältnis zu dem, was gilt |
 |---|---|---|
