@@ -112,6 +112,19 @@ Dieselbe Grenze klingt hin und zurück anders. Weitere Verbinder für einzelne G
 
 Schnatz-Körner, zwei Felder, ein RAVE, eine FFT und das Allpass-Netz. Diese Obergrenze wird auf einem echten Handy neben three.js gemessen, bevor ein Klang gestimmt wird.
 
+## Weitere Netze, nur als Vorschlag
+
+Von Claude vorgeschlagen, vermerkt am 2026-12-30 auf Wunsch des Nutzers. **Nichts davon ist entschieden,** es gelten die Orte, Felder und Regeln oben.
+
+| Netz | Wie es läuft | Verhältnis zu dem, was gilt |
+|---|---|---|
+| **A · Stern** | Schnatz, Loris und RAVE bekommen dieselben Samples und laufen getrennt, die Position mischt sie. | Der Grundriss gilt schon. Bei A fehlt der Verbinder: Loris und RAVE begegnen sich nie. |
+| **B · Kette** | Jedes Sample läuft erst durch Loris, dann durch RAVE, dann durch das Allpass-Netz. | Loris formt vor, RAVE gibt die Klangfarbe. Die Silben sind am Ende kaum zu erkennen. |
+| **D · Tiefe nach Stockwerk** | An der Arbeit klingt das Sample pur. Stockwerk 1 bringt Loris dazu, 2 RAVE, 3 den Verbinder, der Spalt die Rückkopplung. | Dann entscheidet die Höhe, was rechnet, statt des Felds. |
+| **E · Rückkopplung** | Loris und RAVE beeinflussen sich gegenseitig: Die Oszillatorbank von Loris geht in den Eingang von RAVE. Was RAVE anders macht, der XOR-Rest, geht mit einer Verstärkung unter 1 zurück zu Loris. Dazu steuern Tonhöhe, Lautstärke und Rauschanteil der Teiltöne z1 bis z4 von RAVE. | Am teuersten und am schwersten zu stimmen. Jeder Umlauf bringt etwa 2048 Samples Verzögerung mit. Die Steuerung von z1 bis z4 geht auch allein, ohne den Rückweg. |
+
+C, die Zerlegung in Sinus-Teil und Rausch-Teil, gilt schon in Feldern mit beiden („Die Felder“).
+
 ## Offen
 
 - **Die Reihenfolge der zwölf Arbeiten im Raum.** Sie entscheidet, welche Felder Nachbarn sind, und muss vor den Verbindern feststehen. Regel 1 verlangt, dass sich RAVE- und Loris-Felder abwechseln.
