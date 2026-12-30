@@ -83,7 +83,7 @@ Stand 2026-12-30. **Nichts davon ist gebaut.**
 
 **Der Klang einer Arbeit kommt aus einem Gedicht** (Nutzer, 2026-12-30). Der Nutzer wählt es für jede Arbeit aus dem Heft Kommentarspalte „Himmel“, vertont mit OpenUtau und den Werkzeugen danach. Die Zuordnung steht später in der Datenbank, die es in dieser Form noch nicht gibt.
 
-**Alles Weitere in diesem Abschnitt ist ein Vorschlag von Claude,** aus den Gesprächen vom 2026-11-27 und 2026-12-30.
+**Alles Weitere in diesem Abschnitt ist ein Vorschlag von Claude, außer dem Tausch beim Aufstieg und wo der Nutzer genannt ist,** aus den Gesprächen vom 2026-11-27 und 2026-12-30.
 
 Die Felder folgen im Ring dem Tierkreis. Feuer und Luft wechseln sich mit Erde und Wasser ab, Regel 1 ist damit erfüllt.
 
@@ -105,25 +105,38 @@ Die Felder folgen im Ring dem Tierkreis. Feuer und Luft wechseln sich mit Erde u
 |---|---|
 | 2 | Sie stehen gegenüber, die zehn leeren Felder mischen beide. |
 | 3 bis 12 | Eine neue Arbeit kommt in die größte Lücke, keine andere zieht um. |
-| ab 13 | Der Ring rückt alle 2.160 Atemzüge, also alle zwei Stunden, um ein Feld weiter. Eine Arbeit geht in den Friedhof (`welt.md`, W3), eine kommt zurück. Das Handy hält nie mehr als zwölf, dafür ist nicht jede Arbeit immer zu sehen. |
+| ab 13 | Alle 2.160 Atemzüge, also alle zwei Stunden, wechselt genau ein Feld: Die Arbeit, die am längsten im Ring steht, geht in den Friedhof (`welt.md`, W3). Die am längsten wartende nimmt ihr Feld ein. |
+
+**Die Füllregel ist noch nicht entschieden** (Nutzer, 2026-12-30: erst ausarbeiten). Was sie ab der 13. Arbeit bedeutet:
+
+- Keine Arbeit zieht innerhalb des Rings um. Der Wechsel wandert von Feld zu Feld und ist nach einem Tag einmal herum.
+- Jede Arbeit steht 24 Stunden im Ring. Bei 13 Arbeiten wartet sie danach 2 Stunden, bei 24 Arbeiten 24 Stunden.
+- Eine neue Arbeit kommt beim nächsten Wechsel dran, also spätestens nach zwei Stunden.
+- Im Friedhof bleibt eine Arbeit besuchbar: Scan und Schild sind da, nur ihr Klang ist der Rest. So fehlt nie eine ganz.
+- Wer gerade im Feld steht, behält die Arbeit, bis er es verlässt.
+- Dass Peter und Johannes gegenüberstehen, gilt dann nicht mehr dauerhaft.
+
+Verworfen: zwei Arbeiten in einem Feld, denn nur diese beiden müssten teilen. Ein zweiter Ring, denn er gibt die Zwölf auf.
 
 ### Der Tausch beim Aufstieg
 
-**Beim Durchgang durch eine Ebene tauschen alle Felder zugleich ihre Art:** Loris wird RAVE, RAVE wird Loris. Der Wechsel zwischen Nachbarn bleibt, und auf der Ebene ist es still (`aufstieg.md`). Gegenüberliegende Felder haben dieselbe Art. Über jeder Arbeit hört man so nacheinander beide. Offen ist, was im Spalt geschieht, denn dort gibt es keine Stille.
+**Festgelegt vom Nutzer am 2026-12-30, vorgeschlagen von Claude.** Beim Durchgang durch eine Ebene tauschen alle Felder zugleich ihre Art: Loris wird RAVE, RAVE wird Loris. Der Wechsel zwischen Nachbarn bleibt, und auf der Ebene ist es still (`aufstieg.md`). Gegenüberliegende Felder haben dieselbe Art. Über jeder Arbeit hört man so nacheinander beide. Offen ist, was im Spalt geschieht, denn dort gibt es keine Stille.
 
 ### Die Mitte
 
-**Der Ring verwandelt, die Mitte lässt alle, wie sie sind.** Reicht keine Kugel bis in die Mitte, hält dort jede Arbeit leise einen gesungenen Ton aus ihrer Richtung. Er ersetzt an dieser Stelle das Zwischenraum-Preset. Mit zwei Arbeiten ist es ein Zweiklang, mit zwölf ein Chor. Der Blick hebt die Arbeit hervor, zu der man schaut, Lauschen lässt nur sie übrig.
+**Der Ring verwandelt, der Schnatz lässt die Silben ganz, die Mitte trennt sie.** Gedanke des Nutzers vom 2026-12-30: eine zeitliche Auflösung, in der sich Vokale und Konsonanten trennen. Vokale werden Melodien, Konsonanten Rhythmen. Die Ausarbeitung ist ein Vorschlag von Claude, entschieden ist nichts.
 
 | Punkt | Wie |
 |---|---|
-| **Schleife** | Pro Arbeit eine fertige Mono-Schleife von einem Atemzug, 160.000 Samples bei 48 kHz. Der weiche Übergang ist am PC eingerechnet. |
-| **Atmen** | Jede Stimme schwillt einmal pro Atemzug an und ab, um 1/n Atemzug gegen die nächste versetzt. |
-| **Rechnen** | Pro Stimme ein Abspieler, eine Lautstärke und ein Stereo-Panorama, höchstens zwölf. Kein HRTF, keine Granularsynthese. Lautstärke geteilt durch √n. |
-| **Speicher** | 0,64 MB pro Stimme im Puffer (32 Bit), 7,7 MB bei zwölf. |
-| **Was ruht** | Loris, RAVE und FFT. RAVE startet schon am Rand der Mitte wieder, mit Hysterese, damit das nächste Feld nicht verspätet einsetzt. |
+| **Am Rand der Mitte** | Der Vers jeder Arbeit klingt noch ganz. Nach innen blendet er über in seine zwei Teile. |
+| **Vokale** | Sie werden lang gehalten und folgen der Tonfolge des Verses, aus der Richtung der Arbeit. |
+| **Konsonanten** | Sie behalten ihre Reihenfolge und verteilen sich auf einen Atemzug: t, k, p als Schläge, s, sch, f als Rauschen. Jeder Vers hat eine andere Zahl, so entstehen Rhythmen gegeneinander. |
+| **Blick** | Alle Arbeiten singen ihre Vokale. Rhythmen hört man nur von den höchstens drei, zu denen man schaut. |
+| **Vorbereitet am PC** | Die Laute eines Verses einzeln geschnitten, Vokale als nahtlose Schleifen, dazu eine Notenliste. Das Handy spielt nur ab. |
+| **Speicher** | etwa 1 MB pro Arbeit: 8 Vokale zu 0,5 s und 12 Konsonanten zu 0,1 s, 48 kHz, 32 Bit. Der ganze Vers kommt dazu. |
+| **Was ruht** | Loris, RAVE und FFT. RAVE startet schon am Rand der Mitte wieder, mit Hysterese. |
 
-Die Mitte ist damit vermutlich der billigste Ort der Welt. Gemessen ist es nicht.
+Der Schnatz könnte dieselben Gedichte mit der eigenen Stimme des Nutzers sprechen (sein Gedanke vom 2026-12-30, offen). Bisher spielt er die Aufnahmen aus OpenUtau und dem Multiverb.
 
 ## Drei Regeln
 
@@ -179,7 +192,8 @@ C, die Zerlegung in Sinus-Teil und Rausch-Teil, gilt schon in Feldern mit beiden
 - **Die Reihenfolge der zwölf Felder im Ring.** Vorschlag: der Tierkreis („Der Ring der Felder“). Regel 1 verlangt, dass sich RAVE- und Loris-Felder abwechseln.
 - **Welches Gedicht zu welcher Arbeit gehört.** Der Nutzer wählt es („Der Ring der Felder“).
 - **Wie die Datenbank das Gedicht zu einem Werk hält.** `specs\wwww-netz\daten.md` kennt Werke, aber keine Zuordnung von Werk und gesungenem Stück.
-- Welche Tonhöhen die Stimmen der Mitte halten. Das entscheidet eine Hörprobe.
+- Ob die getrennten Vokale und Konsonanten in der Mitte tragen. Das entscheidet eine Hörprobe mit einem Vers.
+- **Welches Gedicht in einem Feld mit Arbeit klingt,** das des Zeichens oder das der Arbeit. Vom Nutzer am 2026-12-30 zurückgestellt.
 - **AND und XOR zuerst als Hörprobe in Max,** mit einem Test-Sample aus OpenUtau und dem RAVE-Dummy. Sie zeigt, was zwischen Loris und RAVE wirklich übrig bleibt.
 - **Loris hat in der Reihenfolge keinen eigenen Schritt.** Vorher ist zu klären, welches Material analysiert wird.
 - **Ein leerer RNBO-Export auf einem echten Handy als allererste Messung,** vor dem ersten Klang. In `zaehlen\wwww-ausstellung\REIHENFOLGE.md` kommt die Messung erst mit Handy 5.
