@@ -120,7 +120,7 @@ Steht eine Arbeit still, klingt ihr Feld so ruhig wie ein leeres. Pro Bild gehen
 | 3 bis 12 | Eine neue Arbeit kommt in die größte Lücke, keine andere zieht um. |
 | ab 13 | Alle 2.160 Atemzüge, also alle zwei Stunden, wechselt genau ein Feld: Die Arbeit, die am längsten im Ring steht, geht in den Friedhof (`welt.md`, W3). Die am längsten wartende nimmt ihr Feld ein. |
 
-**Die Füllregel ist noch nicht entschieden** (Nutzer, 2026-12-30: erst ausarbeiten). Was sie ab der 13. Arbeit bedeutet:
+**Festgelegt vom Nutzer am 2026-12-30, vorgeschlagen von Claude.** Gebaut wird der Wechsel erst, wenn es mehr als zwölf Arbeiten gibt. Was er bedeutet:
 
 - Keine Arbeit zieht innerhalb des Rings um. Der Wechsel wandert von Feld zu Feld und ist nach einem Tag einmal herum.
 - Jede Arbeit steht 24 Stunden im Ring. Bei 13 Arbeiten wartet sie danach 2 Stunden, bei 24 Arbeiten 24 Stunden.
@@ -129,7 +129,7 @@ Steht eine Arbeit still, klingt ihr Feld so ruhig wie ein leeres. Pro Bild gehen
 - Wer gerade im Feld steht, behält die Arbeit, bis er es verlässt.
 - Dass Peter und Johannes gegenüberstehen, gilt dann nicht mehr dauerhaft.
 
-Verworfen: zwei Arbeiten in einem Feld, denn nur diese beiden müssten teilen. Ein zweiter Ring, denn er gibt die Zwölf auf.
+Verworfen: Peter und Johannes bleiben fest und nur die übrigen zehn Felder wechseln, denn dann sind nicht alle gleichberechtigt. Bei zwölf ist Schluss, denn dann ist der Ring nicht mehr offen. Zwei Arbeiten in einem Feld, denn nur diese beiden müssten teilen. Ein zweiter Ring, denn er gibt die Zwölf auf.
 
 ### Der Tausch beim Aufstieg
 
