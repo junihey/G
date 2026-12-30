@@ -39,7 +39,7 @@ Stand 2026-12-30. **Nichts davon ist gebaut.**
 | Quelle | Was übernommen wird |
 |---|---|
 | Gespräch mit dem Nutzer, 2026-11-27 | die Samples als Grundlage, der Schnatz unbearbeitet, Felder mit Loris, RAVE oder beiden, Effekte am Rand, Verbinder an der Grenze |
-| Gespräche mit dem Nutzer, 2026-11-27 (`zaehlen\claude-log`, 22:30 bis 23:05) und 2026-12-30 | der Ring, die zwei Arbeiten als Pole, die Klangsignatur, die Mitte |
+| Gespräche mit dem Nutzer, 2026-11-27 (`zaehlen\claude-log`, 22:30 bis 23:05) und 2026-12-30 | der Ring, die zwei Arbeiten als Pole, die Mitte |
 | `specs\wwww-handy\steuerung.md` | Felder als Kugeln mit Radius, die Gewichte, das Zwischenraum-Preset |
 | `aufstieg.md` | das Allpass-Netz am Ende der Kette, die Säulen über den Arbeiten |
 | `specs\wwww-handy\welt.md`, „Sein Klang“ | die Körner des Schnatzes und die Karte, aus der sie kommen |
@@ -93,17 +93,18 @@ Die Felder folgen im Ring dem Tierkreis. Feuer und Luft wechseln sich mit Erde u
 |---|---|
 | **Gedicht des Zeichens** (`welt.md`, „Sein Klang“) | welche Samples klingen |
 | **Loris oder RAVE** (Regel 1) | wie sie bearbeitet werden |
-| **Abstand zu den Arbeiten** | wie stark jede Arbeit das Feld färbt |
 
-### Wie eine Arbeit färbt
+### Leere Felder
 
-**Jede Arbeit hat eine Klangsignatur aus zwei Teilen:** eine Loris-Analyse und einen Punkt im Latent-Raum von RAVE. Ein Loris-Feld morpht zur Analyse, ein RAVE-Feld verschiebt z1 bis z4 zum Punkt. So reicht ein RAVE-Modell für alle Arbeiten. Ein Feld mit Arbeit klingt nach ihr, ein leeres mischt die Arbeiten nach Abstand im Ring, mit der Equal-Power-Überblendung aus `specs\wwww-main\morphing.md`. In der Datenbank sind das zwei Spalten mehr pro Werk (`specs\wwww-netz\daten.md`).
+**Festgelegt vom Nutzer am 2026-12-30:** Jedes leere Feld hat ein eigenes Gedicht. Der Wechsel von Loris und RAVE geht von Feld zu Feld weiter, ob eine Arbeit darin steht oder nicht. **Ein Feld klingt nur in seiner Kugel und nur nach dem, was zu ihm gehört.** Zwei Felder treffen sich allein dort, wo sich ihre Kugeln überlappen.
+
+Verworfen: Die Arbeiten färben mit einer Klangsignatur auch die leeren Felder. Dann klänge ein Feld nach etwas, das nicht in ihm liegt.
 
 ### Wie sich der Ring füllt
 
 | Arbeiten | Was geschieht |
 |---|---|
-| 2 | Sie stehen gegenüber, die zehn leeren Felder mischen beide. |
+| 2 | Sie stehen gegenüber, die zehn leeren Felder klingen mit ihren eigenen Gedichten. |
 | 3 bis 12 | Eine neue Arbeit kommt in die größte Lücke, keine andere zieht um. |
 | ab 13 | Alle 2.160 Atemzüge, also alle zwei Stunden, wechselt genau ein Feld: Die Arbeit, die am längsten im Ring steht, geht in den Friedhof (`welt.md`, W3). Die am längsten wartende nimmt ihr Feld ein. |
 
