@@ -39,6 +39,7 @@ Stand 2026-12-30. **Nichts davon ist gebaut.**
 | Quelle | Was übernommen wird |
 |---|---|
 | Gespräch mit dem Nutzer, 2026-11-27 | die Samples als Grundlage, der Schnatz unbearbeitet, Felder mit Loris, RAVE oder beiden, Effekte am Rand, Verbinder an der Grenze |
+| Gespräche mit dem Nutzer, 2026-11-27 (`zaehlen\claude-log`, 22:30 bis 23:05) und 2026-12-30 | der Ring, die zwei Arbeiten als Pole, die Klangsignatur, die Mitte |
 | `specs\wwww-handy\steuerung.md` | Felder als Kugeln mit Radius, die Gewichte, das Zwischenraum-Preset |
 | `aufstieg.md` | das Allpass-Netz am Ende der Kette, die Säulen über den Arbeiten |
 | `specs\wwww-handy\welt.md`, „Sein Klang“ | die Körner des Schnatzes und die Karte, aus der sie kommen |
@@ -75,6 +76,52 @@ Stand 2026-12-30. **Nichts davon ist gebaut.**
 | **Loris** | Die Teiltöne der Samples sind vorab am PC analysiert. Das Handy spielt sie mit einer Oszillatorbank in RNBO. Loris kann selbst zwischen zwei Analysen morphen. |
 | **RAVE** | RAVE v1 als ONNX in onnxruntime-web. Der Weg geht RNBO → JS → RAVE → RNBO. |
 | **beide** | Die Zerlegung: Loris trennt jedes Sample am PC in einen Sinus-Teil und einen Rausch-Teil. Der Sinus-Teil spielt in der Oszillatorbank, der Rausch-Teil geht durch RAVE. Ein Feld mit beiden zählt als RAVE-Feld. |
+
+## Der Ring der Felder
+
+**Festgelegt vom Nutzer am 2026-12-30:** Es gibt zwölf Felder und zurzeit zwei Arbeiten, eine von Peter und eine von Johannes. Beide stehen in Feldern, einander gegenüber. Weitere Arbeiten füllen die anderen Felder, alle sind gleichberechtigt. Dass die beiden die Pole sind und der Ring erweiterbar bleibt, wollte er schon am 2026-11-27.
+
+**Alles Weitere in diesem Abschnitt ist ein Vorschlag von Claude,** aus den Gesprächen vom 2026-11-27 und 2026-12-30.
+
+Die Felder folgen im Ring dem Tierkreis. Feuer und Luft wechseln sich mit Erde und Wasser ab, Regel 1 ist damit erfüllt.
+
+### Was ein Feld von den anderen unterscheidet
+
+| Achse | Was sie bestimmt |
+|---|---|
+| **Gedicht des Zeichens** (`welt.md`, „Sein Klang“) | welche Samples klingen |
+| **Loris oder RAVE** (Regel 1) | wie sie bearbeitet werden |
+| **Abstand zu den Arbeiten** | wie stark jede Arbeit das Feld färbt |
+
+### Wie eine Arbeit färbt
+
+**Jede Arbeit hat eine Klangsignatur aus zwei Teilen:** eine Loris-Analyse und einen Punkt im Latent-Raum von RAVE. Ein Loris-Feld morpht zur Analyse, ein RAVE-Feld verschiebt z1 bis z4 zum Punkt. So reicht ein RAVE-Modell für alle Arbeiten. Ein Feld mit Arbeit klingt nach ihr, ein leeres mischt die Arbeiten nach Abstand im Ring, mit der Equal-Power-Überblendung aus `specs\wwww-main\morphing.md`. In der Datenbank sind das zwei Spalten mehr pro Werk (`specs\wwww-netz\daten.md`).
+
+### Wie sich der Ring füllt
+
+| Arbeiten | Was geschieht |
+|---|---|
+| 2 | Sie stehen gegenüber, die zehn leeren Felder mischen beide. |
+| 3 bis 12 | Eine neue Arbeit kommt in die größte Lücke, keine andere zieht um. |
+| ab 13 | Der Ring rückt alle 2.160 Atemzüge, also alle zwei Stunden, um ein Feld weiter. Eine Arbeit geht in den Friedhof (`welt.md`, W3), eine kommt zurück. Das Handy hält nie mehr als zwölf, dafür ist nicht jede Arbeit immer zu sehen. |
+
+### Der Tausch beim Aufstieg
+
+**Beim Durchgang durch eine Ebene tauschen alle Felder zugleich ihre Art:** Loris wird RAVE, RAVE wird Loris. Der Wechsel zwischen Nachbarn bleibt, und auf der Ebene ist es still (`aufstieg.md`). Gegenüberliegende Felder haben dieselbe Art. Über jeder Arbeit hört man so nacheinander beide. Offen ist, was im Spalt geschieht, denn dort gibt es keine Stille.
+
+### Die Mitte
+
+**Der Ring verwandelt, die Mitte lässt alle, wie sie sind.** Reicht keine Kugel bis in die Mitte, hält dort jede Arbeit leise einen gesungenen Ton aus ihrer Richtung. Er ersetzt an dieser Stelle das Zwischenraum-Preset. Mit zwei Arbeiten ist es ein Zweiklang, mit zwölf ein Chor. Der Blick hebt die Arbeit hervor, zu der man schaut, Lauschen lässt nur sie übrig.
+
+| Punkt | Wie |
+|---|---|
+| **Schleife** | Pro Arbeit eine fertige Mono-Schleife von einem Atemzug, 160.000 Samples bei 48 kHz. Der weiche Übergang ist am PC eingerechnet. |
+| **Atmen** | Jede Stimme schwillt einmal pro Atemzug an und ab, um 1/n Atemzug gegen die nächste versetzt. |
+| **Rechnen** | Pro Stimme ein Abspieler, eine Lautstärke und ein Stereo-Panorama, höchstens zwölf. Kein HRTF, keine Granularsynthese. Lautstärke geteilt durch √n. |
+| **Speicher** | 0,64 MB pro Stimme im Puffer (32 Bit), 7,7 MB bei zwölf. |
+| **Was ruht** | Loris, RAVE und FFT. RAVE startet schon am Rand der Mitte wieder, mit Hysterese, damit das nächste Feld nicht verspätet einsetzt. |
+
+Die Mitte ist damit vermutlich der billigste Ort der Welt. Gemessen ist es nicht.
 
 ## Drei Regeln
 
@@ -127,7 +174,14 @@ C, die Zerlegung in Sinus-Teil und Rausch-Teil, gilt schon in Feldern mit beiden
 
 ## Offen
 
-- **Die Reihenfolge der zwölf Arbeiten im Raum.** Sie entscheidet, welche Felder Nachbarn sind, und muss vor den Verbindern feststehen. Regel 1 verlangt, dass sich RAVE- und Loris-Felder abwechseln.
+- **Die Reihenfolge der zwölf Felder im Ring.** Vorschlag: der Tierkreis („Der Ring der Felder“). Regel 1 verlangt, dass sich RAVE- und Loris-Felder abwechseln.
+- **Woher eine Arbeit ihren Klang hat,** für Signatur und Mitte: aus einem Gedicht des Hefts, gesungen mit OpenUtau (Vorschlag), aus dem Bild gerechnet oder von den Künstlern aufgenommen.
+- Welche Tonhöhen die Stimmen der Mitte halten. Das entscheidet eine Hörprobe.
+- **AND und XOR zuerst als Hörprobe in Max,** mit einem Test-Sample aus OpenUtau und dem RAVE-Dummy. Sie zeigt, was zwischen Loris und RAVE wirklich übrig bleibt.
+- **Loris hat in der Reihenfolge keinen eigenen Schritt.** Vorher ist zu klären, welches Material analysiert wird.
+- **Ein leerer RNBO-Export auf einem echten Handy als allererste Messung,** vor dem ersten Klang. In `zaehlen\wwww-ausstellung\REIHENFOLGE.md` kommt die Messung erst mit Handy 5.
+- Das RAVE-Training dauert Tage und kann neben allem anderen laufen. Für die Samples reichen Name, Tags und eine Opus-Fassung, die Datenbank muss dafür nicht fertig sein.
+- Ob auch Loris aus der Karte des Schnatzes liest: Der Ort im Feld wählt dann, welche Teiltöne klingen.
 - Welches Feld welche Art bekommt.
 - Wie AND und XOR auf Beträgen genau rechnen: mit einer Schwelle pro Bin oder mit Minimum und Differenz.
 - Wie viele Teiltöne die Oszillatorbank auf dem Handy tragen kann.

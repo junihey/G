@@ -60,7 +60,9 @@ Festgelegt im Gespräch am 2026-09-27, Zeile für Zeile bestätigt. **Nichts dav
 
 In einem 3D-Koordinatensystem liegen Punkte des latenten Raums. Jeder Punkt trägt eine Position, einen Radius und ein RNBO-Preset als Vektor aus `normalizedValue`-Werten. Um jeden Punkt liegt ein kugelförmiges Feld.
 
-**Über den Arbeiten wird die Kugel zur Säule** mit demselben Radius, nach oben je Stockwerk ein Viertel leiser. Festgelegt am 2026-11-11 in `specs\wwww-handy\aufstieg.md`.
+**Die zwölf Felder liegen in einem Ring, die Arbeiten stehen in Feldern.** Zurzeit sind es zwei, Peter und Johannes, einander gegenüber; neue Arbeiten füllen die übrigen Felder (Nutzer, 2026-12-30). Wie sich der Ring füllt und was in der Mitte klingt, steht als Vorschlag in `netz.md`, „Der Ring der Felder“.
+
+**Über jedem Feld wird die Kugel zur Säule** mit demselben Radius, nach oben je Stockwerk ein Viertel leiser. Festgelegt am 2026-11-11 in `specs\wwww-handy\aufstieg.md`.
 
 **Sichtbar ist der Punkt, als schwaches Licht.** Die Hülle der Kugel leuchtet nur auf, wenn der Spieler eintritt oder das Echolot sie trifft.
 
