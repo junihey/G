@@ -11,7 +11,7 @@ updated: 2026-12-30
 Stand 2026-12-30. **Nichts davon ist gebaut oder gehört.** Die Zahlen sind gerechnet.
 
 > [!abstract] Jede Methode macht aus einer Grenze des Rasters einen Regler
-> Digitaler Klang hat zwei Raster: die Samplerate für die Zeit und die Bits für die Amplitude. Was über die halbe Samplerate reicht, faltet zurück, und dieses Aliasing ist hier das Hauptmaterial. Unten stehen zehn Artefakte und elf Methoden, jede mit einem Regler, dessen eines Ende sauber klingt. Festgelegt sind das Ziel, der Schwerpunkt und die Umgebungen, alles andere ist ein Vorschlag.
+> Digitaler Klang hat zwei Raster: die Samplerate für die Zeit und die Bits für die Amplitude. Was über die halbe Samplerate reicht, faltet zurück, und dieses Aliasing ist hier das Hauptmaterial. Unten stehen zehn Artefakte und elf Methoden, jede mit einem Regler, dessen eines Ende sauber klingt. Festgelegt sind das Ziel, der Schwerpunkt, die Umgebungen und die Orte in der Installation, alles andere ist ein Vorschlag.
 >
 > ```mermaid
 > flowchart TD
