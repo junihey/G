@@ -81,6 +81,8 @@ Stand 2026-12-30. **Nichts davon ist gebaut.**
 
 **Festgelegt vom Nutzer am 2026-12-30:** Es gibt zwölf Felder und zurzeit zwei Arbeiten, eine von Peter und eine von Johannes. Beide stehen in Feldern, einander gegenüber. Weitere Arbeiten füllen die anderen Felder, alle sind gleichberechtigt. Dass die beiden die Pole sind und der Ring erweiterbar bleibt, wollte er schon am 2026-11-27.
 
+**Der Klang einer Arbeit kommt aus einem Gedicht** (Nutzer, 2026-12-30). Der Nutzer wählt es für jede Arbeit aus dem Heft Kommentarspalte „Himmel“, vertont mit OpenUtau und den Werkzeugen danach. Die Zuordnung steht später in der Datenbank, die es in dieser Form noch nicht gibt.
+
 **Alles Weitere in diesem Abschnitt ist ein Vorschlag von Claude,** aus den Gesprächen vom 2026-11-27 und 2026-12-30.
 
 Die Felder folgen im Ring dem Tierkreis. Feuer und Luft wechseln sich mit Erde und Wasser ab, Regel 1 ist damit erfüllt.
@@ -175,7 +177,8 @@ C, die Zerlegung in Sinus-Teil und Rausch-Teil, gilt schon in Feldern mit beiden
 ## Offen
 
 - **Die Reihenfolge der zwölf Felder im Ring.** Vorschlag: der Tierkreis („Der Ring der Felder“). Regel 1 verlangt, dass sich RAVE- und Loris-Felder abwechseln.
-- **Woher eine Arbeit ihren Klang hat,** für Signatur und Mitte: aus einem Gedicht des Hefts, gesungen mit OpenUtau (Vorschlag), aus dem Bild gerechnet oder von den Künstlern aufgenommen.
+- **Welches Gedicht zu welcher Arbeit gehört.** Der Nutzer wählt es („Der Ring der Felder“).
+- **Wie die Datenbank das Gedicht zu einem Werk hält.** `specs\wwww-netz\daten.md` kennt Werke, aber keine Zuordnung von Werk und gesungenem Stück.
 - Welche Tonhöhen die Stimmen der Mitte halten. Das entscheidet eine Hörprobe.
 - **AND und XOR zuerst als Hörprobe in Max,** mit einem Test-Sample aus OpenUtau und dem RAVE-Dummy. Sie zeigt, was zwischen Loris und RAVE wirklich übrig bleibt.
 - **Loris hat in der Reihenfolge keinen eigenen Schritt.** Vorher ist zu klären, welches Material analysiert wird.
