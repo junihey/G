@@ -1,14 +1,14 @@
 ---
 tags: [spec, wwww-installation, fdn, gen]
 created: 2026-09-28
-updated: 2026-11-29
+updated: 2026-12-30
 topic: 'Das FDN auf dem Installationsrechner -- was entschieden, was vorgeschlagen und was offen ist; die Erklaerungen stehen in learning\max-msp\fdn-1 bis fdn-7'
-verification: 'Entscheidungen vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29, die Faenge vom Raummikrofon am 2026-10-15; zwei Netze, Netz A mit Fehlern und Limiter am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen; dass ein Fehler rueckwaerts mit 1/g waechst, gerechnet, nicht gemessen; Vorschlaege aus denselben Sitzungen, nicht bestaetigt; nichts gebaut. Quellen und was davon gelesen ist: Tabelle am Ende.'
+verification: 'Entscheidungen vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29, die Faenge vom Raummikrofon am 2026-10-15; zwei Netze, Netz A mit Fehlern und Limiter am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen; dass ein Fehler rueckwaerts mit 1/g waechst, gerechnet, nicht gemessen; dass es weniger Bits in der Installation nur in Netz A gibt, am 2026-12-30 vom Nutzer festgelegt, von Claude vorgeschlagen; Vorschlaege aus denselben Sitzungen, nicht bestaetigt; nichts gebaut. Quellen und was davon gelesen ist: Tabelle am Ende.'
 ---
 
 # FDN — das Netz auf dem Installationsrechner
 
-Stand 2026-11-29. **Nichts davon ist gebaut.**
+Stand 2026-12-30. **Nichts davon ist gebaut.**
 
 > [!abstract] Ein Netz in `gen~`, viele Varianten
 > Das FDN läuft auf dem Installationsrechner in Max, mit 16 Leitungen auf dem Hadamard-Weg. Alle Winkel des Butterfly sind `d` · 45°, ein einziger Regler führt also vom Hall bis zum Rauschen. Das Netz trägt den Teppich aus `teppich.md`. Beim Kollaps läuft eine Kopie, Netz A, mit Fehlern zurück und klingt auf einem vierten Lautsprecher. Der Aufbau im Bild ist ein Vorschlag.
@@ -94,6 +94,8 @@ Festgelegt am 2026-11-29. Ein Fehler heißt: Der Schritt zurück passt nicht gen
 | Quantisierung | weniger Bits | körnig, leise Details fehlen | `noise-invertierbarkeit.md` |
 | Clipping ohne Residuum | das Abgeschnittene wird nicht aufgehoben | Laute Stellen kommen falsch zurück. | Teil 4 §9 |
 | freier Zufall statt Hash bei den Vorzeichen | das Vorzeichenmuster stimmt rückwärts nicht | Der Rücklauf findet nicht zurück, es bleibt Rauschen. | Teil 4 §11 |
+
+**Weniger Bits gibt es in der Installation nur hier**, festgelegt am 2026-12-30. Sie heißen falsche Erinnerung. Die Echos in Netz B bekommen stattdessen Aliasing, das heißt Entfernung (`teppich.md`, „Aliasing am Abgriff“).
 
 **Warum nur kurz vor dem Ziel:** Rückwärts rechnet die Dämpfung mit `1/g` (Teil 4 §11) und verstärkt damit jeden Fehler bei jedem Umlauf. Bei 60 s Nachhallzeit wächst ein Fehler in 4 Minuten um 240 dB, in 10 s um 10 dB. Gerechnet, nicht gemessen.
 
@@ -182,7 +184,7 @@ Die Reihenfolge des Baus steht seit dem 2026-11-30 in `zaehlen\wwww-ausstellung\
 - **Wer Fangen und Zurückholen auslöst:** eine Geste, ein Zeitplan oder beides. „Zeit drehen“ ist in `specs\wwww-handy\steuerung.md` schon abgelehnt, das Drehen gehört dort Parameter 3.
 - **Welche Varianten die Installation zeigt und wann sie wechseln.**
 - **Ob `Data` in `gen~` 64 Bit speichert.** Davon hängt ab, wie genau der Rückwärtslauf ist.
-- **Ob `gen~` bitweise Operatoren hat.** Das Integer-Netz braucht sie.
+- **Ob `gen~` bitweise Operatoren hat.** Das Integer-Netz braucht sie für XOR mit einem Schlüssel. Ein einzelnes Bit lässt sich auch ohne sie umkehren, mit der Formel aus `artefakte-digital.md`, „Bits schalten“.
 - **Ob `gen~` im Runtime-Modus läuft**, offen in `specs\mac-mini\konzept.md`.
 
 ## Quellen

@@ -48,9 +48,9 @@ Aus der Liste des Nutzers vom 2026-11-05: „Bewegung des Aufsteigens, in dessen
 
 | Punkt | Festgelegt |
 |---|---|
-| **Wo die Arbeiten stehen** | alle zwölf auf einer Höhe, im untersten Stockwerk |
+| **Wo die Arbeiten stehen** | alle auf einer Höhe, im untersten Stockwerk, jede in einem der zwölf Felder. Zurzeit sind es zwei (Nutzer, 2026-12-30, `netz.md`). |
 | **Ebenen** | 3, alle über den Arbeiten |
-| **Felder über den Arbeiten** | Jede Kugel aus `steuerung.md` setzt sich nach oben als Säule mit demselben Radius fort. Man hört die Arbeit, über der man schwebt. |
+| **Säulen über den Feldern** | Jede Kugel aus `steuerung.md` setzt sich nach oben als Säule mit demselben Radius fort. Man hört das Feld, über dem man schwebt, auch wenn keine Arbeit darin steht. |
 | **Leiser nach oben** | je Stockwerk ein Viertel, wie das Licht in `welt.md` nach oben schwächer wird |
 | **Höhe gemessen** | von der gewölbten Ebene aus, nicht vom Boden. Die Stille liegt genau auf den Fäden. Wer geradeaus fliegt, kreuzt die Bögen und hört Klang, Stille, Klang. |
 

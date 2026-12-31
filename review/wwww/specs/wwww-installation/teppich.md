@@ -1,14 +1,14 @@
 ---
 tags: [spec, wwww-installation, fdn, teppich]
 created: 2026-09-28
-updated: 2026-12-10
+updated: 2026-12-30
 topic: 'Der Rauschteppich des Installationsrechners -- er entsteht aus den Antworten der Modelle auf die Handys, laesst jede einmal als erstes, zweites oder drittes Echo erklingen, verschluckt sie und umhuellt die Installation; die drei Genelec sind der Raum, ein vierter Lautsprecher ist die Zeit'
-verification: 'Zweck, Modelle, das Erklingen als Echo, die Wahl des Echos durch die Hoerweite und die Wiederkehr vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29 festgelegt. Der Raum als vierte Stimme statt ACE-Step am 2026-10-15. Aufteilung der Leitungen, Verschlucken und Zuordnung der Verfahren aus denselben Sitzungen, nicht bestaetigt. Raum und Zeit mit zwei Netzen und einem vierten Lautsprecher, die Fehler im Ruecklauf, die verfaelschte Wiederkehr und die Einspeisung ueber eine Rampe am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen. Dass ein Fehler rueckwaerts mit 1/g waechst, von Claude gerechnet, nicht gemessen. Die Trennung von Klang-Patch und Bild-Patch am 2026-12-10 vom Nutzer festgelegt, von Claude vorgeschlagen. Nichts gebaut, nichts gehoert.'
+verification: 'Zweck, Modelle, das Erklingen als Echo, die Wahl des Echos durch die Hoerweite und die Wiederkehr vom Nutzer im Gespraech am 2026-09-28 und 2026-09-29 festgelegt. Der Raum als vierte Stimme statt ACE-Step am 2026-10-15. Aufteilung der Leitungen, Verschlucken und Zuordnung der Verfahren aus denselben Sitzungen, nicht bestaetigt. Raum und Zeit mit zwei Netzen und einem vierten Lautsprecher, die Fehler im Ruecklauf, die verfaelschte Wiederkehr und die Einspeisung ueber eine Rampe am 2026-11-29 vom Nutzer festgelegt, von Claude vorgeschlagen. Dass ein Fehler rueckwaerts mit 1/g waechst, von Claude gerechnet, nicht gemessen. Die Trennung von Klang-Patch und Bild-Patch am 2026-12-10 vom Nutzer festgelegt, von Claude vorgeschlagen. Aliasing als Entfernung am Abgriff der Stimmen-Leitung am 2026-12-30 vom Nutzer festgelegt, von Claude vorgeschlagen; Takte und Tiefpaesse sind Startwerte. Nichts gebaut, nichts gehoert.'
 ---
 
 # Teppich — das Rauschen, das die Installation umhüllt
 
-Stand 2026-11-29. **Nichts davon ist gebaut.**
+Stand 2026-12-30. **Nichts davon ist gebaut.**
 
 > [!abstract] Der Teppich entsteht aus dem, was er verschluckt
 > Er hat keinen eigenen Rauschgenerator. Magenta RT2, AFTER und SA3 antworten auf die Handys, der Raum kommt in Fängen vom Mikrofon dazu. Jede Antwort erklingt einmal als Echo auf den drei Genelec und versinkt dort im Teppich, in Netz B. Beim Kollaps läuft eine Kopie, Netz A, auf einem vierten Lautsprecher zurück, holt eine Antwort verfälscht wieder und speist ihre zweite Fassung in Netz B ein. Die Aufteilung der 16 Leitungen im Bild ist ein Vorschlag.
@@ -75,6 +75,7 @@ Stand 2026-11-29. **Nichts davon ist gebaut.**
 | Maschine | das FDN aus `fdn.md`: Hadamard-Weg, 16 Leitungen, zwei Netze | 2026-09-28, geändert 2026-11-29 |
 | **Raum und Zeit** | Die drei Genelec sind der Raum, ein vierter Lautsprecher ist die Zeit. Siehe den Abschnitt unten. | 2026-11-29 |
 | **Klang getrennt vom Bild** | Der Teppich liegt im Klang-Patch, Jitter im Bild-Patch. Die beiden reden nur über OSC auf `127.0.0.1` miteinander (`bild-schleife.md`, „Was für den Bau gilt“). | 2026-12-10 |
+| **Aliasing heißt Entfernung** | Echo 1 klingt ohne Artefakt, Echo 2 und 3 bekommen Aliasing, Echo 3 mehr. Es sitzt am Abgriff der Stimmen-Leitung. Was im Netz weiterkreist, bleibt sauber. Weniger Bits gibt es nur in Netz A, dort heißen sie falsche Erinnerung (`fdn.md`). | 2026-12-30 |
 
 ### Raum und Zeit: zwei Netze, vier Lautsprecher
 
@@ -163,7 +164,7 @@ Das ist „3 in 1 in 3“: drei Teppich-Räume, einer pro Genelec, in der Mitte 
 Nach Teil 6 §6, Form „das `k`-te Echo“, für RT2, AFTER, SA3 und den Raum:
 
 1. **Hineinschreiben.** Die Antwort läuft in ihre Stimmen-Leitung. Die Leitung ist mindestens so lang wie die Antwort und wird nicht abgehört.
-2. **Das Echo `k`.** Die Hörweite wählt `k` = 1, 2 oder 3. Vorgeschlagen: das untere Drittel ihres Bereichs heißt 1, das mittlere 2, das obere 3. Bei RT2, das auf alle Handys an einem Punkt antwortet, zählt der Mittelwert der Hörweiten an diesem Punkt. Bei AFTER und SA3 zählt die Hörweite des Handys, das die Antwort ausgelöst hat. Einen Fang des Raums löst kein Handy aus; welches Echo er bekommt, ist offen. Nur während des Umlaufs `k` öffnet sich die Stimmen-Leitung, auf dem Genelec ihres Punkts. Bis dahin bleibt ihr `d` niedrig. Echo 1 ist die Antwort, wie sie hineinging. Echo 2 und 3 sind ein- oder zweimal durch Allpässe und Vorzeichen gelaufen und deshalb leicht verändert.
+2. **Das Echo `k`.** Die Hörweite wählt `k` = 1, 2 oder 3. Vorgeschlagen: das untere Drittel ihres Bereichs heißt 1, das mittlere 2, das obere 3. Bei RT2, das auf alle Handys an einem Punkt antwortet, zählt der Mittelwert der Hörweiten an diesem Punkt. Bei AFTER und SA3 zählt die Hörweite des Handys, das die Antwort ausgelöst hat. Einen Fang des Raums löst kein Handy aus; welches Echo er bekommt, ist offen. Nur während des Umlaufs `k` öffnet sich die Stimmen-Leitung, auf dem Genelec ihres Punkts. Bis dahin bleibt ihr `d` niedrig. Echo 1 ist die Antwort, wie sie hineinging. Echo 2 und 3 sind ein- oder zweimal durch Allpässe und Vorzeichen gelaufen und deshalb leicht verändert. Dazu kommt am Abgriff das Aliasing, siehe „Aliasing am Abgriff“.
 3. **Zerfließen und Versinken.** Nach dem Umlauf `k` steigen `d` und die Kopplung zum Teppich. Die Kopplung ist frequenzabhängig: Erst wandern die Höhen hinüber, dann die Tiefen.
 4. **Wiederkehr.** Beim Zurückholen läuft Netz A rückwärts bis in das Fenster, in dem die Antwort ganz in ihrer Leitung lag, aber noch nie gelesen war. Dort kehrt es um und öffnet die Stimmen-Leitung für einen Umlauf, auf dem vierten Lautsprecher. Die Antwort erklingt vorwärts, mit dem Teppich, der damals schon in der Leitung lag (Teil 4 §18). Trocken und unverändert ist sie nur bei `ε` = 0, siehe „Raum und Zeit“.
 
@@ -180,6 +181,21 @@ Nach Teil 6 §6, Form „das `k`-te Echo“, für RT2, AFTER, SA3 und den Raum:
 
 **Der Raum** bekommt die vierte Stimmen-Leitung, die bis zum 2026-10-15 ACE-Step gehörte. Ein Beispiel: Jemand lacht laut, der Raum-Anteil steigt über die Schwelle. Das Tor nimmt einen Atemzug vom Mikrofon auf, 3,33 s, roh oder durch RAVE v2. Die Leitung ist 3,33 s lang, also erklingt der Fang einen Atemzug später als Echo 1, und nur aus dem Netz (`specs\wwww-main\konzept.md`, „ein Atemzug hinterher“, seit 2026-12-02). Bis dahin stand hier eine Leitung von 4 s. Danach fängt das Tor erst wieder, wenn das Echo des Fangs verklungen ist, bei Echo 1 also nach knapp 7 s. Sonst fängt das Mikrofon sein eigenes Echo, und der Teppich schaukelt sich auf.
 
+### Aliasing am Abgriff
+
+Der Ort und die Bedeutung sind festgelegt, die Werte sind Startwerte. Der Abgriff ist die Stelle, an der das hörbare Echo aus der Stimmen-Leitung zum Genelec abzweigt. Dort wird der Takt gesenkt, ohne Filter davor, danach kommt ein Tiefpass (`artefakte-digital.md`, „Halten und Filter“).
+
+| Echo | Takt | Tiefpass danach |
+|---|---|---|
+| 1, nah | aus | aus |
+| 2 | 16 kHz | knapp unter 8 kHz |
+| 3, fern | 8 kHz | knapp unter 4 kHz |
+
+- **Die Tiefe folgt dem aufgezeichneten `k`**, nicht der Hörweite live. Ein laufendes Echo ändert sich also nicht mehr.
+- **Der Tiefpass macht die Ferne dumpf.** Ohne ihn kann Aliasing hell und damit nah klingen.
+- **Beide Takte teilen 48 kHz glatt.** Läuft Max mit einer anderen Rate, wird der Takt daraus neu gerechnet.
+- **Der Teppich auf demselben Genelec bleibt sauber.** Nur der kleine Teil, der in der Stimmen-Leitung mitläuft, bekommt das Aliasing ab.
+
 ### Umhüllen
 
 Die Energie der Antwort wandert selbst in den Teppich, und Teppich fließt an ihre Stelle. Man hört eine Schicht, die sich verwandelt. Reicht das nicht, kommt am Ausgang eine spektrale Kopplung dazu (Teil 6 §7).
@@ -192,7 +208,8 @@ Welches Verfahren wo sitzen kann, zeigt Teil 6 §4. Für wwww vorgeschlagen:
 |---|---|
 | Stimmen-Leitungen | Allpässe, Körner-Tausch, Vorzeichen, frequenzabhängige Kopplung zum Teppich |
 | Teppich-Leitungen | Butterfly nahe `d` = 1, Allpässe, bewegte Winkel; der Frequenzshift nur im komplexen Netz |
-| vor dem Netz, pro Antwort | nichts fest; Bit-XOR, Modulo-Folding oder Zeitverzerrung als Färbung möglich |
+| vor dem Netz, pro Antwort | nichts fest; Zeitverzerrung als Färbung möglich |
+| Abgriff der Stimmen-Leitungen | Aliasing nach dem Echo `k`, festgelegt am 2026-12-30 |
 | Ausgang | Lautheitskompensation, Limiter |
 
 ### Die Modelle als Stimmen
@@ -241,6 +258,7 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Das Raummikrofon geht nur in Fängen durchs Tor ins Netz, nie laufend** (`kommunikation.md`). Nach einem Fang fängt das Tor erst wieder, wenn sein letztes Echo verklungen ist.
 - **Netz B rechnet nie zurück.** Ein Kollaps läuft in seiner Kopie, Netz A.
 - **Fehler nur in Netz A**, nur beim Zurücklaufen, nur in den Teppich-Leitungen, nur in den letzten Sekunden vor dem Ziel.
+- **Das Aliasing sitzt am Abgriff der Stimmen-Leitung**, nie in der Schleife und nie auf dem ganzen Ausgang eines Genelec.
 - **Netz A geht nie laufend in Netz B**, nur einmal pro Kollaps über die Rampe, und das Umfüllen wird aufgezeichnet.
 - **Der Raum-Anteil rechnet auch den vierten Lautsprecher mit** (`kommunikation.md`). Sonst fängt das Tor Netz A.
 - **Der Klang-Patch kennt das Bild nur über OSC.** Er bekommt den Kamerawert für `d`, die Zahl der Personen und den Bild-Anteil und schickt Schnitt und Kollaps zurück. Ein Absturz im Bild-Patch darf den Teppich nicht anhalten.
@@ -253,6 +271,7 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 | ein Rauschgenerator als Quelle | Der Teppich soll nach dem Verschluckten klingen. |
 | Überblenden zwischen Antwort und Teppich | klingt nach zwei Schichten (Teil 6 §6) |
 | ein trockener Weg | Am 2026-09-29 entschieden: Die Antwort soll aus dem Netz kommen, als Echo. |
+| Bit-XOR und Modulo-Folding vor dem Netz | Der Teppich würde die Färbung mit verschlucken. Bits stehen außerdem für die Erinnerung in Netz A. Am 2026-12-30 entschieden. |
 | Audio von den Handys | Die Handys senden kein Audio (`kommunikation.md`). |
 | ACE-Step als Stimme | Mit mindestens 6 GB passt es nicht neben den Rest in die 16 GB des Mac mini. Am 2026-10-15 entschieden; es bleibt in der Vorproduktion. |
 
@@ -261,6 +280,7 @@ Mit einer Nachhallzeit von 60 s reicht der Rückweg etwa fünf Minuten weit (Tei
 - **Wo der vierte Lautsprecher steht.** In der Performance steht er außerhalb des Dreiecks der Genelec, hinter dem Saxophon-Mikrofon (`specs\wwww-performance\setup.md`).
 - **Ob der Mac mini zwei Netze zugleich schafft**, neben RT2, AFTER und SA3. Gemessen wird das in Schritt 6 des Bauplans in `fdn.md`.
 - **Wie stark `ε` ist, wie lang das Stück mit Fehlern vor dem Ziel und wie lang die Rampe.** Erst hörbar, wenn Netz A läuft.
+- **Ob Takt und Tiefpass der Echos 2 und 3 nach Ferne klingen.** Die Startwerte sind nicht gehört.
 - **Ob eine Antwort beim Versinken von ihrem Genelec in die anderen beiden wandert.** Mit einer festen Vertauschung geht das nicht, denn eine Stimmen-Leitung gehört einem Modell, nicht einem Punkt. Zwei Wege, beide mit einem Konflikt:
   - Die Stimmen-Leitung bleibt beim Versinken leise offen, und die Auskopplung führt sie vom Genelec ihres Punkts zu den anderen beiden. Die Auskopplung berührt den Zustand nicht, der Rücklauf bleibt also exakt (Teil 4 §12). Das bricht aber die Festlegung, dass nur ein Echo hörbar ist.
   - Die Winkel zwischen Stimme und Teppich hängen vom Punkt ab, den das Tor aufzeichnet. Das geht nur, solange eine Stimmen-Leitung nicht zwei Antworten von verschiedenen Punkten zugleich trägt.

@@ -69,7 +69,7 @@ Was jedes Motiv über den Doppelgänger sagt, steht in `motive.md`, Spalte „ü
 
 ## Das Heft als Ursprung
 
-Das Heft 25920 ist der Text, von dem die Arbeit ausgeht. Der Weg führt von den Gedichten und Wortfetzen über OpenUtau zu Samples, und die Samples sind die Grundlage für den Klang der Handys und die Struktur von AFTER. Die Gedichte gibt es noch nicht. AFTER behält die Klangfarbe des Saxophons: Das Gedicht klingt in einem fremden Körper.
+Das Heft 25920 ist der Text, von dem die Arbeit ausgeht. Der Weg führt von den Gedichten und Wortfetzen über OpenUtau zu Samples, und die Samples sind die Grundlage für den Klang der Handys und die Struktur von AFTER. Die Gedichte gibt es als Text, im Heft Kommentarspalte „Himmel“ und im Baustein `gesang`. Vollständig gesungen sind sie noch nicht. AFTER behält die Klangfarbe des Saxophons: Das Gedicht klingt in einem fremden Körper.
 
 Die 12 Punkte tragen die Namen oder Qualitäten der Tierkreiszeichen als feste Stil-Vorgaben für Magenta RT2, die 7 Bewegungen die der Planeten. Beide sind auch Thema im Heft. Die Besucher schreiben mit ihren ☉ hinein. Das Raummikrofon bleibt ausgenommen: Seine Fänge kommen aus dem Raum.
 
