@@ -758,6 +758,7 @@ Diese Tabellen legt Better Auth an. Die Felder stammen aus seinem Quelltext. Mit
 
 Bei einem Login über Discord hält Better Auth hier etwa den Zustand fest, bis Discord zurückmeldet.
 
+~~==Kann ich weitere Tabellen auch später hinzufügen und bzw. Vorhandene Tabellen, Zeilen, Werte und gegenseitige Beziehungen zwischen Tabellen auch später ändern, nachdem sie bereits erstellt sind==~~
 ### 6.8 · Jobs
 
 pg-boss legt beim ersten Start ein eigenes Postgres-Schema `pgboss` mit seinen Tabellen an. wwww liest sie nie direkt, nur über pg-boss. Darin liegt zum Beispiel der Job „Fassungen für `‹F1›` erzeugen“ mit seinem Zustand: wartend, läuft, fertig oder fehlgeschlagen.
@@ -826,6 +827,7 @@ where w.status = 'approved'
 | | `patch_fingerprint` | `process.patch_commit` |
 | | `parameter_setting` | `process.parameters`, als `jsonb` |
 | `data_dictionary.csv` | alle | entfällt, siehe 6.12 |
+~~==Was würdest du bei den Tabellen verbessern oder hinzufügen?==~~
 
 **Die Spalten des Formulars in `timecode.ods`:**
 
@@ -839,6 +841,10 @@ where w.status = 'approved'
 | `Timbre`, `Dynamics`, `Texture`, `Context` | je ein Tag aus einer festen Auswahl: `#harsh`, `#smooth`, `#lofi`, `#static` | `meta_geist`, mit der Gruppe der Spalte |
 | `Instruments`, `Techniques`, `Pattern` und die Spalten danach | in den ersten Zeilen Namen von Geistern, Notizen zur Ordnung | werden nicht importiert |
 | Wörter ohne `#` in den festen Spalten | in 40 Zeilen, etwa „glide“, „bass“, „filtersweep“, „cinematic“. Sie passen nicht zu ihrer Spalte. | werden nicht importiert, der Import nennt sie im Log |
+~~==Ich glaube hier stimmt einiges nicht. Die Einträge bitte blockfreie integrieren, damit ich es direkt blockiere kontrollieren kann ==~~
+
+~~==ich würde gerne erstmal nur für wwww die Datenbank füllen. Das heißt vocal samples, die ich selbst mit opentau aus den Zitaten der Veröffentlichung kommentarspalte Himmel gefüllt habe. Und Saxophon samples von anderen Künstlern, wovon ich viele in einer neueren Version von timecode.ods gesammelt habe==~~
+
 
 **Eine Zeile aus dem Formular, ganz durch den Import:**
 
@@ -895,6 +901,7 @@ union all
 select 'digitization', id, storage_key, created_at from digitizations where status = 'submitted'
 order by created_at;
 ```
+
 
 ### 6.12 · Das Datenwörterbuch entsteht aus `schema.ts`
 
@@ -1047,6 +1054,9 @@ Scheitert Schritt 5 in der Mitte, nimmt die Transaktion alles zurück. Die Daten
 | 14 Gruppen denken, verlinken, umordnen | ja: Notizen, Links zu Steiner, Bases | nein |
 | einen Track hören und eine Stelle markieren | nein: kein Ton, keine Zeitmarken | ja |
 | Tausende Abschnitte durchsehen | nein: erzeugte Notizen machten den Vault am 2026-11-04 unbrauchbar | ja |
+~~==Also Obsidian ist nur für Werte von Zellen, die einer festen Schematischen Sammlung entsprechen, wie Feste attributtypen eines Segments oder Tracks?==~~
+~~==Wie sehe ich dann einzelne Einträge, also Zeilen wie für Tracks oder Segments und kann da neue hinzufügen oder bearbeiten?==~~
+~~==Natürlich wäre da auch ein Audio Wellenform Editor Player gut, wie in Max, wo ich direkt die Segments markieren kann und zum Beispiel über Flugplatz oder andere Tools sichere Analyse steuern kann==~~
 
 ### 8.6 · Was später möglich ist
 
@@ -1065,35 +1075,37 @@ Scheitert Schritt 5 in der Mitte, nimmt die Transaktion alles zurück. Die Daten
 | Hono-Doku, RPC | Der Client bekommt die Typen über `AppType`. Beide Seiten brauchen `"strict": true`. Bei getrennten Ordnern empfiehlt sie einen gemeinsamen TypeScript-Aufbau. |
 | Lektion 26 aus Three.js Journey, in `learning\threejs\aufbau-einer-anwendung.md` | `Experience/` mit `Utils/` und `World/`, Singleton, drei Ereignisse |
 
-**Das Ergebnis:** Deine Struktur ist gut. Ihr three.js-Teil ist Lektion 26, und die ist das Bewährteste, was der Kurs hat. Ein offizieller Standard ist sie nicht, denn three.js schreibt keine Struktur vor. Vite ist der Weg, den die three.js-Doku selbst zeigt. Ändern würde ich die Teile, die nicht three.js sind: das Backend, den Vault und die Symlinks. Dazu kommen zwei Ordner, die der Kurs nicht kennt: `Sound\` und `Data\`.
+**Das Ergebnis:** Deine Struktur ist gut. Ihr three.js-Teil ist Lektion 26, und die ist das Bewährteste, was der Kurs hat. Ein offizieller Standard ist sie nicht, denn three.js schreibt keine Struktur vor. Vite ist der Weg, den die three.js-Doku selbst zeigt. Ändern würde ich die Teile, die nicht three.js sind: das Backend, den Vault und die Symlinks. Dazu kommen zwei Ordner, die der Kurs nicht kennt: `Sound\` und `Data\`. ~~==Verstehe ich gar nicht. Geht es hier um Datenbank Einträge von three js Objekten?==~~
 
 **Was am Singleton zu wissen ist:** Er macht `Experience` zu einer einzigen Instanz pro Seite. Für wwww passt das, denn jede Seite hat genau eine Szene. Er hat zwei bekannte Nachteile:
 
 - **Beim Entwickeln mit Vite.** Ändert sich eine Datei, lädt Vite das Modul neu, aber die alte Instanz bleibt. Dann siehst du die alte Szene. Ein Block mit `import.meta.hot.dispose()` in `Experience.ts` setzt die Instanz zurück.
 - **Bei Tests.** Eine einzige Instanz lässt sich schwer ersetzen. Für wwww ist das klein, denn getestet wird vor allem die API.
 
+~~==Gibt es hier bessere Lösungen wie mehrere Szenen? Schau dir dazu auch bitte meine neue Struktur in zaehlen/threejs-bausteine an.==~~
+
 ### 9.2 · Der Abgleich, Teil für Teil
 
-| Teil | Lektion 26 und die eingefügte Struktur | wwww | Warum |
-|---|---|---|---|
-| Bau | Vite | Vite, `root: 'src'`, `publicDir: '../static'`, wie in Lektion 26 | übernommen |
-| three.js | aus npm | aus npm, `0.187.0` fest | Heute liegt 0.160.0 von Hand in `vendor\`. Mit npm passen die Loader immer zur Version. |
-| Sprache | JavaScript | TypeScript | Die Typen von Hono reichen sonst nicht bis in die Szene. |
-| `Experience/`, `Utils/`, `World/` | | übernommen | Das ist der Teil, der in jedem Projekt gilt. |
-| `sources.js` | von Hand, oder ein Skript liest `static/models/` | `sources.ts` fragt `Data\` | Die Werke kommen aus der Datenbank. Niemand vergisst einen Eintrag, und es gibt keinen Ordner, der mit der Datenbank auseinanderläuft. |
-| `UI/` | `Overlay.js`, `Menu.js`, `Interaction.js` | übernommen, dazu `GalleryLabel.ts` | Das Galerie-Schild ist Oberfläche, nicht Szene. |
-| Klang | fehlt | `Sound\` | RNBO ist kein three.js. Es hört auf `tick` aus `Time`, wie die Welt. |
-| Daten | fehlt | `Data\` | Die Szene soll nicht wissen, ob sie online oder in der Installation läuft. |
-| `static/` und `assets/` | zwei Ordner | `static\` für Dateien mit fester Adresse. CSS, Schriften und UI-Bilder in `src\`. | Zwei Ordner für „Dateien“ führen zu der Frage, wohin eine neue gehört. Vites Regel beantwortet sie: Wird sie importiert, gehört sie nach `src\`. Fragt der Code sie zur Laufzeit über eine Adresse ab, gehört sie nach `static\`. |
-| Draco-Decoder in `static/draco/` | Draco | Meshopt als Modul aus three.js, nur der KTX2-Transcoder in `static\decoder\basis\` | Meshopt entpackt auf dem Handy schneller. Sein Decoder ist JavaScript und braucht keine eigene Datei. |
-| Shader | `vite-plugin-glsl` | `import vertex from './vertex.glsl?raw'` | Vite kann das selbst. Das Plugin lohnt erst, wenn ein Shader einen anderen mit `#include` einbindet. |
-| Backend | Express, SQLite, `schema/contentModel.js` | Hono, Postgres, Drizzle. Zod statt `contentModel.js`. | siehe Abschnitt 3 |
-| `export/obsidianSync.js`, `vaultParser.js` | in beide Richtungen | nur `werkzeug\vokabular-import.ts`, in eine Richtung | eine Quelle |
-| `vault/` mit `00_Inbox` bis `90_Templates` | ein zweiter Vault | entfällt | Du hast `C\`. Das Denken läge sonst an zwei Orten. |
-| Symlinks für Medien | `mklink /D` | entfällt | `docker build` folgt keinem Link aus dem Build-Ordner. Im Image läge ein toter Link. |
-| `.env` mit `VAULT_PATH` und `DB_URL` | | bleibt. `VAULT_PATH` braucht nur `vokabular-import` auf diesem PC. | |
-| Seiten | eine | drei: die Szene, `einordnen\`, `verwaltung\` | |
-| WebGL oder WebGPU | Lektion 26 ist WebGL | WebGL | `specs\wwww-threejs\welt.md` braucht kein WebGPU, und es fehlt auf älteren iPhones. Die Import-Zeile ist `from 'three'`, nie `three/webgpu`. |
+| Teil                                       | Lektion 26 und die eingefügte Struktur           | wwww                                                                               | Warum                                                                                                                                                                                                                             |
+| ------------------------------------------ | ------------------------------------------------ | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bau                                        | Vite                                             | Vite, `root: 'src'`, `publicDir: '../static'`, wie in Lektion 26                   | übernommen                                                                                                                                                                                                                        |
+| three.js                                   | aus npm                                          | aus npm, `0.187.0` fest                                                            | Heute liegt 0.160.0 von Hand in `vendor\`. Mit npm passen die Loader immer zur Version.                                                                                                                                           |
+| Sprache                                    | JavaScript                                       | TypeScript                                                                         | Die Typen von Hono reichen sonst nicht bis in die Szene.                                                                                                                                                                          |
+| `Experience/`, `Utils/`, `World/`          |                                                  | übernommen                                                                         | Das ist der Teil, der in jedem Projekt gilt.                                                                                                                                                                                      |
+| `sources.js`                               | von Hand, oder ein Skript liest `static/models/` | `sources.ts` fragt `Data\`                                                         | Die Werke kommen aus der Datenbank. Niemand vergisst einen Eintrag, und es gibt keinen Ordner, der mit der Datenbank auseinanderläuft.                                                                                            |
+| `UI/`                                      | `Overlay.js`, `Menu.js`, `Interaction.js`        | übernommen, dazu `GalleryLabel.ts`                                                 | Das Galerie-Schild ist Oberfläche, nicht Szene.                                                                                                                                                                                   |
+| Klang                                      | fehlt                                            | `Sound\`                                                                           | RNBO ist kein three.js. Es hört auf `tick` aus `Time`, wie die Welt.                                                                                                                                                              |
+| Daten                                      | fehlt                                            | `Data\`                                                                            | Die Szene soll nicht wissen, ob sie online oder in der Installation läuft.                                                                                                                                                        |
+| `static/` und `assets/`                    | zwei Ordner                                      | `static\` für Dateien mit fester Adresse. CSS, Schriften und UI-Bilder in `src\`.  | Zwei Ordner für „Dateien“ führen zu der Frage, wohin eine neue gehört. Vites Regel beantwortet sie: Wird sie importiert, gehört sie nach `src\`. Fragt der Code sie zur Laufzeit über eine Adresse ab, gehört sie nach `static\`. |
+| Draco-Decoder in `static/draco/`           | Draco                                            | Meshopt als Modul aus three.js, nur der KTX2-Transcoder in `static\decoder\basis\` | Meshopt entpackt auf dem Handy schneller. Sein Decoder ist JavaScript und braucht keine eigene Datei.                                                                                                                             |
+| Shader                                     | `vite-plugin-glsl`                               | `import vertex from './vertex.glsl?raw'`                                           | Vite kann das selbst. Das Plugin lohnt erst, wenn ein Shader einen anderen mit `#include` einbindet.                                                                                                                              |
+| Backend                                    | Express, SQLite, `schema/contentModel.js`        | Hono, Postgres, Drizzle. Zod statt `contentModel.js`.                              | siehe Abschnitt 3                                                                                                                                                                                                                 |
+| `export/obsidianSync.js`, `vaultParser.js` | in beide Richtungen                              | nur `werkzeug\vokabular-import.ts`, in eine Richtung                               | eine Quelle                                                                                                                                                                                                                       |
+| `vault/` mit `00_Inbox` bis `90_Templates` | ein zweiter Vault                                | entfällt                                                                           | Du hast `C\`. Das Denken läge sonst an zwei Orten.                                                                                                                                                                                |
+| Symlinks für Medien                        | `mklink /D`                                      | entfällt                                                                           | `docker build` folgt keinem Link aus dem Build-Ordner. Im Image läge ein toter Link.                                                                                                                                              |
+| `.env` mit `VAULT_PATH` und `DB_URL`       |                                                  | bleibt. `VAULT_PATH` braucht nur `vokabular-import` auf diesem PC.                 |                                                                                                                                                                                                                                   |
+| Seiten                                     | eine                                             | drei: die Szene, `einordnen\`, `verwaltung\`                                       |                                                                                                                                                                                                                                   |
+| WebGL oder WebGPU                          | Lektion 26 ist WebGL                             | WebGL                                                                              | `specs\wwww-threejs\welt.md` braucht kein WebGPU, und es fehlt auf älteren iPhones. Die Import-Zeile ist `from 'three'`, nie `three/webgpu`.                                                                                      |
 
 ### 9.3 · Jeder Ordner erklärt
 
@@ -1167,6 +1179,8 @@ Der Ablauf beim Start:
 7. **Spielen.** In der Szene fragt `Data` nach kyriotetes über 0,6. `dense` gehört zu kyriotetes, 0,8 ist über 0,6, also kommt `‹S2›` mit `‹F2›` zurück. `Sound` lädt die Opus-Datei in den Puffer `klang` und setzt `start_ms` 62000 und `end_ms` 71500.
 8. **Ausliefern.** `kopie-installation` schreibt `‹S2›` nach `abschnitte.json` und `‹F2›.opus` nach `buendel\daten\dateien\files\`. Das WAV bleibt auf dem VPS.
 
+~~==Wird im Browser analysiert und dann in die Datenbank geschrieben oder offline analysiert für jeden Track der in der Datenbank steht?==~~
+
 ### 9.6 · Der Weg eines Werks, ganz durch
 
 Ein ausgedachtes Werk von Peter:
@@ -1196,6 +1210,7 @@ Ein Vorschlag, wie sie sich bedient:
 | Speichern | legt Abschnitt und Einordnungen in einer Transaktion an |
 
 Das Google-Formular ließ jeden Tag frei zu. Daraus wurden 208 verschiedene. Die Vervollständigung macht aus „Sax“, „sax“ und „Saxophon“ einen Tag, bevor er gespeichert wird.
+~~==das klingt so, als würden wir doch alles im Browser machen? Was ist besser Audio Auswahl und Analyse in Max oder im Browser?==~~
 
 ### 9.8 · Welches Interface wofür
 
